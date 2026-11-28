@@ -625,3 +625,46 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
   f.addEventListener("change", function once() { f.removeEventListener("change", once); if (window.gtag) gtag("event", "calculator_used", { calculator: "bot-form" }); });
   calc();
 })();
+
+/* ---------- AI agent cost calculator (US dollars only) ---------- */
+(function () {
+  var f = document.getElementById("ag-form");
+  if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var money = function (n) {
+    var step = n >= 2000 ? 500 : n >= 200 ? 10 : 1;
+    return "$" + (Math.round(n / step) * step).toLocaleString("en-US");
+  };
+  var steps = { short: [2, 5], medium: [5, 15], long: [15, 40] };
+  var maint = { mcp: [2, 4], internal: [4, 8], ops: [8, 16], customer: [12, 24] };
+  function calc() {
+    var lo = 0, hi = 0, picked = [], voice = false;
+    var t = f.querySelector('input[name="agtype"]:checked');
+    var type = t ? t.value : "internal";
+    if (t) { lo += +t.dataset.lo; hi += +t.dataset.hi; picked.push(t.nextElementSibling.textContent.split(":")[0]); }
+    Array.prototype.forEach.call(f.querySelectorAll('input[name="agadd"]:checked'), function (c) {
+      lo += +c.dataset.lo; hi += +c.dataset.hi; picked.push(c.nextElementSibling.textContent);
+      if (c.value === "voice") voice = true;
+    });
+    var n = Math.max(0, Math.min(15, parseInt($("ag-tools").value, 10) || 0));
+    lo += n * 15; hi += n * 40;
+    var m = parseFloat($("ag-auto").value) || 1;
+    lo = Math.round(lo * m / 10) * 10; hi = Math.round(hi * m / 10) * 10;
+    $("ag-hours").textContent = lo.toLocaleString("en-US") + " to " + hi.toLocaleString("en-US");
+    var usd = money(lo * 50) + " to " + money(hi * 50);
+    $("ag-cost").textContent = usd;
+    var wlo = Math.max(1, Math.round(lo / 60)), whi = Math.max(2, Math.round(hi / 60));
+    $("ag-weeks").textContent = wlo + " to " + whi + " weeks";
+    var runs = Math.max(0, Math.min(1000000, parseInt($("ag-runs").value, 10) || 0));
+    var s = steps[$("ag-steps").value] || steps.medium;
+    var plo = s[0] * 0.002 + (voice ? 0.05 : 0), phi = s[1] * 0.02 + (voice ? 0.3 : 0);
+    $("ag-run").textContent = money(20 + runs * plo) + " to " + money(150 + runs * phi);
+    var mh = maint[type] || maint.internal;
+    $("ag-maint").textContent = money(mh[0] * 50) + " to " + money(mh[1] * 50);
+    var summary = "AI agent calculator estimate: " + $("ag-hours").textContent + " hours (" + usd + "), " + $("ag-weeks").textContent +
+      ".\nAgent and extras: " + picked.join(", ") + (n ? ". Extra tools or systems: " + n : "") + ". About " + runs.toLocaleString("en-US") + " runs a month.\n\nAbout my project: ";
+    try { localStorage.setItem("zawn-estimate", summary); } catch (e) {}
+  }
+  f.addEventListener("input", calc); f.addEventListener("change", calc);
+  calc();
+})();
