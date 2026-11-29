@@ -390,3 +390,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: owner rule 1 and indexing-first goal; these were the last service pages with Pakistan-rate wording. Evidence 30 Nov SERP 'hire wordpress developers' = Toptal, BairesDev, WP Engine, Elementor, HackerEarth, Upwork, Proxify, Arc, Lemon.io hire pages/guides; 'hire ui ux designer' = Upwork, Toptal, Dribbble hire pages.
 - No CSS/JS change. Sitemap lastmod 2026-11-30 for both. Checks: JSON-LD parses, Playwright 1280/390 no errors or overflow.
 - IndexNow pending https://www.zawntechnologies.com/wordpress-development.html https://www.zawntechnologies.com/ui-ux-design.html
+
+## AUDIT 2026-11-30 (daily technical SEO pass; Monday weekly extra)
+- Found (seo_audit.py + extended checks, 111 pages): no title/description length issues, dup titles/descriptions, pages under 3 inbound links, orphans, missing canonicals/H1/breadcrumbs, FAQ JSON-LD mismatches, noindex or image attribute gaps; robots.txt + sitemap.xml valid (110 URLs). seo_audit.py still flags /app/receptionist|campground|hoa/demo and /signup on 4 product pages as broken (server app routes, not static files).
+- Fixed: nothing needed this pass.
+- Remaining / acceptable: .html URLs in canonicals/sitemap/links consistent site-wide (as before). /app/* CTA links: still unconfirmed from the audit sandbox; needs Awais to check they are live.
+- Weekly CWV (10 heaviest HTML incl. inline): /crypto-trading-bot-development 44 KB, / 40, /ai-agent-development 32, /mvp-development 32, /ai-chatbot-development 32, /tradingview-webhook-bot-development 31, /bot-development 31, /bot-cost-calculator 31, /telegram-discord-bot-development 30, /trade-copier-development 30. All far under 300 KB.
+- No pages changed: no 390px render or IndexNow needed.
