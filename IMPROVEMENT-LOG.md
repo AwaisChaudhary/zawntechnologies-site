@@ -383,3 +383,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: owner rule 1 and indexing-first goal. Evidence 29 Nov SERP 'hire ios developers' = Toptal, Upwork, BairesDev, Innowise, Proxify, ScienceSoft, Arc, Lemon.io hire pages; 'hire node.js developers' = Toptal, BairesDev, Upwork, Proxify, Lemon.io, ScienceSoft, Mindinventory, Arc.
 - No CSS/JS change. Sitemap lastmod 2026-11-29 for both. Checks: JSON-LD parses, Playwright 1280/390 no errors or overflow.
 - IndexNow pending https://www.zawntechnologies.com/ios-app-development.html https://www.zawntechnologies.com/nodejs-development.html
+
+## 2026-11-30 run 1 (improvement run, indexing-first: improve existing pages, no new page): WordPress + UI/UX hire sections US$ only
+- wordpress-development.html: Hire H2 (#hire) without 'in Pakistan'; new H3 'What to check before you hire a WordPress developer' (6 points); Pakistan-rate FAQ replaced with US$-only cost FAQ (owner rule 1); maintenance FAQ expanded; +2 FAQs (build time, taking over a site); visible FAQs = JSON-LD.
+- ui-ux-design.html: Hire H2 (#hire) without 'in Pakistan'; new H3 'What to check before you hire a UI/UX designer' (6 points); Pakistan-rate FAQ replaced with US$-only cost FAQ; 2 thin FAQs expanded; +2 FAQs (what to send, accessibility); visible FAQs = JSON-LD.
+- Why: owner rule 1 and indexing-first goal; these were the last service pages with Pakistan-rate wording. Evidence 30 Nov SERP 'hire wordpress developers' = Toptal, BairesDev, WP Engine, Elementor, HackerEarth, Upwork, Proxify, Arc, Lemon.io hire pages/guides; 'hire ui ux designer' = Upwork, Toptal, Dribbble hire pages.
+- No CSS/JS change. Sitemap lastmod 2026-11-30 for both. Checks: JSON-LD parses, Playwright 1280/390 no errors or overflow.
+- IndexNow pending https://www.zawntechnologies.com/wordpress-development.html https://www.zawntechnologies.com/ui-ux-design.html
