@@ -668,3 +668,24 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
   f.addEventListener("input", calc); f.addEventListener("change", calc);
   calc();
 })();
+/* ---------- fixed-quote forms: prefill from calculator estimate, track submits ---------- */
+(function () {
+  var forms = document.querySelectorAll("form[data-lead]");
+  if (!forms.length) return;
+  Array.prototype.forEach.call(forms, function (form) {
+    var t = form.querySelector("textarea[data-prefill]"), edited = false;
+    if (t) {
+      var fill = function () {
+        if (edited) return;
+        try { var s = localStorage.getItem("zawn-estimate"); if (s) t.value = s; } catch (e) {}
+      };
+      t.addEventListener("input", function () { edited = true; });
+      document.addEventListener("input", function (e) { if (e.target.closest && e.target.closest(".calc-form")) fill(); });
+      document.addEventListener("change", function (e) { if (e.target.closest && e.target.closest(".calc-form")) fill(); });
+      fill();
+    }
+    form.addEventListener("submit", function () {
+      if (form.checkValidity() && window.gtag) gtag("event", "quote_form_submit", { method: form.getAttribute("data-lead") });
+    });
+  });
+})();
