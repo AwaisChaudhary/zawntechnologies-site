@@ -54,7 +54,7 @@
 <div class="calc-big" id="c-cost">$0</div>
 <dl class="calc-dl"><div><dt>Hours</dt><dd id="c-hours">0</dd></div><div><dt>Timeline</dt><dd id="c-weeks">0</dd></div></dl>
 <p class="small">At our rate of $50 per hour, including 20% for testing, project management and launch. Hosting and domain not included. A planning range, not a quote.<span id="c-fx"></span></p>
-<a class="btn btn-primary" id="c-cta" href="contact.html">Get an exact estimate</a>
+<a class="btn btn-primary" id="c-cta" href="#quote">Get a fixed quote in 24 hours</a>
 <p class="small c-note">We reply within one business day with a milestone-by-milestone quote.</p>
 </aside></div>
 <article class="prose calc-prose">
@@ -73,11 +73,21 @@
 <p>Need more than a website? Try the <a href="app-cost-calculator.html">app development cost calculator</a>, or see our <a href="website-development.html">website development</a>, <a href="wordpress-development.html">WordPress</a> and <a href="shopify-development.html">Shopify</a> services.</p>
 <h2>Questions about website costs</h2>
 <div class="faq"><details><summary>How much does a website cost in 2026?</summary><p>At our rate of $50 an hour, a simple landing page is roughly $1,000 to $2,000, a 5 to 8 page business website about $2,500 to $4,500, a WordPress site with a blog about $4,000 to $8,000, and an online store $4,000 to $16,000 depending on whether it is Shopify or custom. Agencies in the US and UK usually charge more per hour, so compare the hours as well as the price.</p></details><details><summary>How long does it take to build a website?</summary><p>A landing page takes about a week. A business website takes 2 to 4 weeks. Online stores and portals take 4 to 12 weeks, mostly depending on how quickly content and products are ready.</p></details><details><summary>Does the estimate include hosting and domain?</summary><p>No. Hosting, domain names, paid themes, plugins and app subscriptions are separate running costs. For most small business sites they are a few hundred dollars a year or less.</p></details><details><summary>What hourly rate does the calculator use?</summary><p>Our own rate of $50 per hour, including 20 percent for testing, project management and launch. You can use the hours figure to compare with other teams' rates.</p></details></div>
-</article></div></section><section class="cta"><div class="wrap">
-<h2>Have a project that needs a reliable engineering team?</h2>
-<div><p>Tell us what you want to build. You will get a reply within one business day, with questions or a rough estimate.</p>
-<a class="btn btn-primary" href="contact.html">Start a project</a></div>
-</div></section>
+</article></div></section><section class="cta cta-form" id="quote"><div class="wrap">
+<div class="cta-copy"><span class="eyebrow">Free, no obligation</span><h2>Get a fixed quote in 24 hours</h2><p>Send this estimate with a few lines about your website. We reply within 24 hours on business days with a fixed price per milestone, or with the short list of questions we need answered before we can fix one.</p>
+<ul class="cta-points"><li>Prices in US dollars at $50 per hour</li><li>Fixed price per milestone</li><li>Domain, hosting, code and content are yours</li></ul>
+<p class="small">Prefer email? <a href="mailto:hello@zawntechnologies.com">hello@zawntechnologies.com</a></p></div>
+<form class="form quick js-form" action="send.php" method="post" data-lead="website_calculator">
+<input type="hidden" name="form_ts" value="0">
+<div class="two"><label for="qq-name">Your name<input id="qq-name" name="name" required autocomplete="name"></label>
+<label for="qq-email">Email<input id="qq-email" type="email" name="email" required autocomplete="email"></label></div>
+<div class="two"><label for="qq-service">Project type<select id="qq-service" name="service"><option selected>Website design and development</option><option>WordPress development</option><option>Shopify development</option><option>React and Next.js development</option><option>Web and SaaS development</option><option>Something else</option></select></label>
+<label for="qq-budget">Budget in US dollars<select id="qq-budget" name="budget"><option>Not sure yet</option><option>Under $5,000</option><option>$5,000 to $15,000</option><option>$15,000 to $50,000</option><option>Over $50,000</option></select></label></div>
+<label for="qq-msg">About your project<textarea id="qq-msg" name="message" required data-prefill="1" placeholder="Your estimate appears here. Add what the site is for, how many pages, any shop or booking features, and when you need it."></textarea></label>
+<label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+<button class="btn btn-primary" type="submit">Get my fixed quote</button>
+<p class="notice form-note" role="status" hidden></p>
+</form></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
