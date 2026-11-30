@@ -1,3 +1,6 @@
+## WEEKLY FOCUS 2026-11-30 (Monday scorecard) - READ FIRST
+Last 7 days 63 sessions vs 0; impressions ~90-130/day and rising. Dec target 5 enquiries; 0 so far. ONE CHANGE THIS WEEK: lead capture. Add a clear 'Get a fixed quote in 24h' form (email + project type + budget in USD) to the bot, AI agent and chatbot cost calculators' results and to the 5 service pages with the most impressions. No ads ever; no betting; USD only; Lahore, Pakistan.
+
 # ZAWN demand queue
 
 ## GOAL (Awais, 29 Nov 2026) - READ FIRST
