@@ -452,3 +452,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: SERP 'hire discord bot developer cost custom' (Fiverr cost guide, Toptal, Upwork, Freelancer, Uplers, Braintrust, Flexiple hire pages, latenode 'how much to pay' threads); SERP 'hire crypto arbitrage bot developer' (~14 Fiverr arbitrage gigs, Upwork + Workana + MQL5 jobs).
 - Checks: JSON-LD parses; Playwright 1280/390 no page errors, no overflow; forms present.
 - IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/arbitrage-bot-development.html
+
+## 2026-12-01 AUDIT (daily technical SEO pass, 04:36 PKT)
+- Found (seo_audit.py + extended checks, 114 pages, 113 sitemap URLs): 0 new issues. No titles over 60, descriptions outside 120-160, dup titles/descriptions, orphans, pages under 3 links in, missing canonicals/H1/breadcrumbs, FAQ JSON-LD mismatches, noindex or image attribute gaps; robots.txt + sitemap.xml valid.
+- Fixed: nothing needed.
+- Remaining / acceptable: .html URLs in canonicals/sitemap/links consistent site-wide (as before). seo_audit.py "broken links" = /app/receptionist/demo|signup (/ai-receptionist, /ai-dental-receptionist), /app/campground/demo|signup, /app/hoa/demo|signup: server app routes not in this repo; still unconfirmed from the audit sandbox (requests do not reach the live site) - needs Awais to check they load.
+- IndexNow pending: none (no page changed).
