@@ -444,3 +444,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: weekly focus = lead capture (0 enquiries), and both are buying-intent 'hire' searches. Evidence 30 Nov SERP 'hire MT5 expert advisor developer cost fixed price' = ~15 MQL5.com EA job specs, Upwork MQL5 hire page, Fiverr EA gig; 'hire n8n automation developer cost workflow' = Contra, Freelancer, Bacancy, Weblineindia, Suffescom, Dreamztech hire pages, Upwork/Fiverr n8n services, n8n community fixed-price and 'what should I look for' threads.
 - No CSS/JS change (existing quote IIFE handles form[data-lead]). Sitemap lastmod 2026-11-30 for both. Checks: JSON-LD parses, visible FAQs = JSON-LD (8/8, 11/11), Playwright 1280/390 no page errors or overflow.
 - IndexNow pending https://www.zawntechnologies.com/mt5-expert-advisor-development.html https://www.zawntechnologies.com/business-automation.html
+
+## 2026-12-01 (improvement run 1)
+- telegram-discord-bot-development.html: H3 'Hiring a Discord bot developer: what to check' (6 points), 2 new FAQs (HTML + FAQPage JSON-LD: cost to hire a Discord bot developer at $50/h; fixing an existing bot), 'Get a fixed quote in 24 hours' form (#quote, data-lead telegram_discord_page) replacing the generic CTA; aside button -> #quote.
+- arbitrage-bot-development.html: H2 renamed 'Hire a crypto arbitrage bot developer' (#hire) + 6-point what-to-check H3 (no profit promises, fees/depth, trade-only keys, paper test, limits, readable code), 2 new FAQs (review/fix an existing bot; no profit share or custody), quote form (#quote, data-lead arbitrage_page).
+- Why: weekly focus (lead capture on bot pages) + buying-intent 'hire' searches; indexing-first, so no new page. sitemap lastmod 2026-12-01 for both.
+- Demand evidence: SERP 'hire discord bot developer cost custom' (Fiverr cost guide, Toptal, Upwork, Freelancer, Uplers, Braintrust, Flexiple hire pages, latenode 'how much to pay' threads); SERP 'hire crypto arbitrage bot developer' (~14 Fiverr arbitrage gigs, Upwork + Workana + MQL5 jobs).
+- Checks: JSON-LD parses; Playwright 1280/390 no page errors, no overflow; forms present.
+- IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/arbitrage-bot-development.html
