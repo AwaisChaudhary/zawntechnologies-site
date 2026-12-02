@@ -458,3 +458,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Fixed: nothing needed.
 - Remaining / acceptable: .html URLs in canonicals/sitemap/links consistent site-wide (as before). seo_audit.py "broken links" = /app/receptionist/demo|signup (/ai-receptionist, /ai-dental-receptionist), /app/campground/demo|signup, /app/hoa/demo|signup: server app routes not in this repo; still unconfirmed from the audit sandbox (requests do not reach the live site) - needs Awais to check they load.
 - IndexNow pending: none (no page changed).
+
+## 2026-12-03 AUDIT (daily technical SEO pass, 04:16 PKT)
+- Found (seo_audit.py + extended checks, 115 files / 114 indexable, sitemap 114 URLs): 0 new issues. No titles over 60, descriptions outside 120-160, dup titles/descriptions, orphans, pages under 3 links in, missing canonicals/H1/breadcrumbs, FAQ JSON-LD mismatches, images missing alt/width/height, invalid JSON-LD, noindex pages in the sitemap or canonical/sitemap URL mismatches; robots.txt + sitemap.xml valid.
+- Fixed: nothing needed. Fresh build.py run matched the committed output (only cache-busting ?v= / regenerated binaries differed; not committed).
+- Remaining / acceptable: .html URLs in canonicals/sitemap/links consistent site-wide (as before). seo_audit.py 'broken links' = /app/receptionist/demo|signup, /app/campground/demo|signup, /app/hoa/demo|signup: server app routes not in this repo; still unconfirmed from the audit sandbox - needs Awais to check they load.
+- Checked 390px render: /blog-power-bi-vs-custom-dashboard, /blog: no JS errors, no horizontal overflow.
+- IndexNow pending: none (no page changed).
