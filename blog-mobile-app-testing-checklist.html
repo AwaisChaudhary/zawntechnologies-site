@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090D">
+<title>How to Test a Mobile App Before Launch: QA Checklist | ZAWN</title>
+<meta name="description" content="A pre-launch QA checklist for mobile apps: which devices to test, edge cases, TestFlight and Google Play closed testing, store review traps and QA cost.">
+<link rel="canonical" href="https://www.zawntechnologies.com/blog-mobile-app-testing-checklist.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Test a Mobile App Before Launch: QA Checklist | ZAWN">
+<meta property="og:description" content="A pre-launch QA checklist for mobile apps: which devices to test, edge cases, TestFlight and Google Play closed testing, store review traps and QA cost.">
+<meta property="og:url" content="https://www.zawntechnologies.com/blog-mobile-app-testing-checklist.html">
+<meta property="og:site_name" content="ZAWN Technologies">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"%3E%3Crect width="32" height="32" rx="8" fill="%2308090D"/%3E%3Cpath d="M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6" fill="none" stroke="%23F3F4F7" stroke-width="2.5"/%3E%3Ccircle cx="16" cy="16" r="4.5" fill="%23FF3D47"/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css?v=20261130quote">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.zawntechnologies.com/#org", "name": "ZAWN Technologies", "url": "https://www.zawntechnologies.com/", "logo": "https://www.zawntechnologies.com/assets/logo.svg", "foundingDate": "2014", "email": "hello@zawntechnologies.com", "founder": {"@type": "Person", "name": "Awais Chaudhry", "jobTitle": "Founder and CEO", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Lancaster University"}, {"@type": "CollegeOrUniversity", "name": "COMSATS Institute of Information Technology"}], "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry"]}, "numberOfEmployees": {"@type": "QuantitativeValue", "value": 25}, "knowsAbout": ["Artificial intelligence", "AI chatbots", "Computer vision", "Mobile app development", "Flutter", "Web development", "SaaS", "IoT", "Embedded systems", "Unity"], "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"}, "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry", "https://clutch.co/profile/zawn-technologies", "https://www.goodfirms.co/company/zawn-technologies", "https://contra.com/awais_karamat_nfj1a6m1", "https://www.upwork.com/agencies/1387448656505974784/", "https://www.upwork.com/freelancers/muhammadawaiskaramat", "https://www.fiverr.com/awaisch540"], "description": "Software engineering company building AI, computer vision, mobile, web, Unity and IoT software for clients worldwide since 2014."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zawntechnologies.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.zawntechnologies.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "How to test a mobile app before launch: a QA checklist", "item": "https://www.zawntechnologies.com/blog-mobile-app-testing-checklist.html"}]}, {"@type": "BlogPosting", "headline": "How to test a mobile app before launch: a QA checklist", "description": "A pre-launch QA checklist for mobile apps: which devices to test, edge cases, TestFlight and Google Play closed testing, store review traps and QA cost.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@type": "Person", "name": "Awais Chaudhry"}, "publisher": {"@id": "https://www.zawntechnologies.com/#org"}, "mainEntityOfPage": "https://www.zawntechnologies.com/blog-mobile-app-testing-checklist.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many devices should I test my app on before launch?", "acceptedAnswer": {"@type": "Answer", "text": "For most business apps, five to eight real devices are enough if they are chosen well: the oldest and newest OS versions you support on both iOS and Android, a small and a large screen, and at least one low-end Android phone. Add a tablet if you support tablets, and use a cloud device farm to fill gaps."}}, {"@type": "Question", "name": "Do I need 12 testers to publish on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you have a personal Google Play developer account created after 13 November 2023. Those accounts must run a closed test with at least 12 opted-in testers for 14 days in a row before applying for production access. Organisation accounts do not have this requirement, but a closed test is still a good idea."}}, {"@type": "Question", "name": "How much does it cost to test an app before launch?", "acceptedAnswer": {"@type": "Answer", "text": "At $50 per hour, pre-launch QA usually takes 20 to 40 hours for a simple app, 60 to 120 hours for a business app with log-in and an API, and 120 to 200 hours for a marketplace or subscription app with payments. Fixing the bugs found is separate development time."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8QFZRL758B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8QFZRL758B');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<nav class="nav" aria-label="Main"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html" aria-current=page>Blog</a><a class="btn btn-primary" href="contact.html">Start a project</a></nav>
+<details class="menu"><summary>Menu</summary><div class="menu-panel"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div></details>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="blog.html">Blog</a> / How to test a mobile app before launch: a QA checklist</nav>
+<h1>How to test a mobile app before launch: a QA checklist</h1><p class="meta">By Awais Chaudhry, 4 December 2026</p></div></section>
+<div class="wrap content"><article class="prose"><p>Most apps that struggle after launch were not short of features. They crashed on a phone nobody tested, lost a user's work when the signal dropped, or got rejected by App Review a week before a marketing date. All of that is cheaper to find before launch than after. This guide is the pre-launch QA checklist we work through with clients: what to test, on which devices, how to run a beta through TestFlight and Google Play, the store review traps that delay launches, and how much time to budget. It applies whether your app is native, <a href="flutter-app-development.html">Flutter</a> or React Native, and whether you test it yourself or hand it to a <a href="qa-testing.html">QA and testing team</a>.</p>
+<h2>How to test a mobile app before launch: the short version</h2>
+<ol><li><strong>Write down the critical paths</strong>: sign-up, log-in, the one core action the app exists for, and payment if there is one. These get tested on every build.</li>
+<li><strong>Pick a device matrix</strong> of real phones covering old and new OS versions, small and large screens, and at least one low-memory Android device.</li>
+<li><strong>Run functional, edge-case and interruption tests</strong> on that matrix, then performance, security and accessibility checks.</li>
+<li><strong>Run a real beta</strong> through TestFlight and Google Play testing tracks, with crash reporting switched on.</li>
+<li><strong>Do a store-readiness pass</strong> against App Store and Google Play rules before you submit.</li>
+<li><strong>Agree a launch gate</strong>: no open crash or data-loss bugs, all critical paths passing on every device in the matrix.</li></ol>
+<p>The rest of this article goes through each step in detail.</p>
+<h2>Step 1: list the critical paths and write simple test cases</h2>
+<p>A test case does not need special software. A shared sheet with the steps, the expected result and a pass or fail column per device is enough for most apps. Start with the journeys that lose you users or money if they break:</p>
+<ul><li>Install, first open, permissions prompts and onboarding</li>
+<li>Sign-up, email or phone verification, log-in, log-out, password reset and account deletion</li>
+<li>The core action (booking, posting, ordering, recording, whatever your app is for)</li>
+<li>Payments, subscriptions, restore purchases and refunds</li>
+<li>Push notifications: received, tapped, and opening the right screen</li>
+<li>Deep links and links from emails</li></ul>
+<p>Twenty to forty well-written cases usually cover a business app's critical paths. Keep them; they become your regression suite for every future update, which is a large part of keeping <a href="app-maintenance-support.html">maintenance costs</a> down later.</p>
+<h2>Step 2: choose which devices to test on</h2>
+<p>You cannot test every phone, so test the ones that represent your users. If you already have a website or an older app, its analytics will tell you which devices and OS versions your audience uses. If not, a reasonable starting matrix looks like this:</p>
+<div class="table-wrap"><table><thead><tr><th>Slot</th><th>iOS</th><th>Android</th></tr></thead><tbody>
+<tr><td>Oldest OS you support</td><td>An older iPhone on your minimum iOS version</td><td>A phone on your minimum Android version</td></tr>
+<tr><td>Current OS</td><td>A recent iPhone on the latest iOS</td><td>A Pixel or Samsung on the latest Android</td></tr>
+<tr><td>Small screen</td><td>iPhone SE or similar</td><td>A compact or budget phone</td></tr>
+<tr><td>Large screen or tablet</td><td>A Pro Max model or iPad if you support it</td><td>A large phone, foldable or tablet if you support it</td></tr>
+<tr><td>Low-end hardware</td><td>Usually covered by the oldest iPhone</td><td>A budget phone with 3 to 4 GB of RAM</td></tr></tbody></table></div>
+<p>Android needs more attention than iOS because manufacturers change system behaviour, especially battery saving that kills background work. Emulators and simulators are fine for quick checks during development, but do the launch pass on real devices; cloud device farms such as Firebase Test Lab or BrowserStack fill gaps when you do not own a model.</p>
+<h2>Step 3: functional and edge-case testing</h2>
+<p>Functional testing checks that each feature does what the specification says. Edge-case testing checks what happens when real life gets in the way, and it is where most launch bugs hide. Work through this list on every device in the matrix:</p>
+<h3>Network conditions</h3>
+<ul><li>Turn on airplane mode in the middle of saving, uploading or paying. Nothing should be lost or charged twice.</li>
+<li>Use a slow connection (both iOS and Android developer settings can simulate one). Every loading state should show a spinner or skeleton, not a frozen screen.</li>
+<li>Switch from Wi-Fi to mobile data mid-session.</li></ul>
+<h3>Interruptions and app lifecycle</h3>
+<ul><li>Take a phone call, receive a notification, or lock the screen during the core action.</li>
+<li>Send the app to the background for an hour and come back: is the user still logged in, and is the screen state sensible?</li>
+<li>Force-quit and reopen. Rotate the screen if rotation is allowed.</li></ul>
+<h3>Permissions</h3>
+<ul><li>Deny camera, location, photos, notifications or microphone, then try the feature. The app should explain why it needs the permission and how to turn it on, not crash or loop.</li>
+<li>Grant "only this time" or approximate location and check the feature still behaves.</li></ul>
+<h3>Input and content</h3>
+<ul><li>Very long names, emojis, accented characters and right-to-left text if you serve those markets.</li>
+<li>Empty states: a new user with no data should see helpful screens, not blank ones.</li>
+<li>Large text and display zoom settings: buttons and labels should not overlap or get cut off.</li>
+<li>Dates and times across time zones, and number and currency formats in other locales.</li></ul>
+<h3>Payments</h3>
+<p>Test in-app purchases with Apple's sandbox accounts and Google Play licence testers, including cancellation, renewal, a failed card and restore purchases on a fresh install. If you take card payments for physical goods or services through <a href="stripe-payment-integration.html">Stripe</a>, test 3D Secure and declined cards with Stripe's test cards.</p>
+<h2>Step 4: performance, battery and stability</h2>
+<ul><li><strong>Start-up time</strong>: measure cold start on your slowest device. If it takes several seconds, users notice.</li>
+<li><strong>Scrolling and animations</strong> on long lists and image-heavy screens, on the low-end Android phone.</li>
+<li><strong>Memory</strong>: use the app for twenty minutes moving between screens. Xcode Instruments and Android Studio's profiler show leaks that cause crashes later.</li>
+<li><strong>Battery and data use</strong>: watch for location, polling or uploads that keep running in the background.</li>
+<li><strong>App size</strong>: large downloads put people off, especially on mobile data. Compress images and remove unused libraries.</li>
+<li><strong>Backend load</strong>: if you expect a launch spike, load-test the API too. A fast app with a server that falls over at 500 users still fails on launch day.</li></ul>
+<h2>Step 5: security and privacy checks</h2>
+<ul><li>No API keys, secrets or admin endpoints hard-coded in the app. Anything in the app bundle can be extracted.</li>
+<li>Tokens stored in the Keychain on iOS and the Keystore or encrypted storage on Android, not in plain preferences.</li>
+<li>All traffic over HTTPS. The server, not the app, checks that a user can only see and change their own data; test this by changing IDs in API requests.</li>
+<li>Log-out and account deletion actually remove access and data. Apple requires apps that let users create an account to let them delete it from inside the app.</li>
+<li>Your privacy policy, App Store privacy labels and Google Play Data safety form match what the app and its SDKs really collect.</li>
+<li>Crash and analytics logs do not contain passwords, payment details or personal data.</li></ul>
+<p>The OWASP Mobile Application Security Verification Standard (MASVS) is a good free reference if your app handles health, financial or other sensitive data.</p>
+<h2>Step 6: accessibility basics</h2>
+<p>Turn on VoiceOver (iOS) and TalkBack (Android) and try the critical paths. Buttons should be announced with clear labels, not "button" or an image file name. Check colour contrast, tap targets that are big enough for a thumb, and that nothing important is communicated only by colour. Accessibility is a legal requirement for many businesses and it also catches layout bugs that affect everyone.</p>
+<h2>Step 7: run a beta with real users</h2>
+<p>Internal testing finds bugs; a beta finds the problems you did not think to test. Both stores have built-in tools:</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>Apple TestFlight</th><th>Google Play testing tracks</th></tr></thead><tbody>
+<tr><td>Who can test</td><td>Up to 100 internal testers from your team, and up to 10,000 external testers by email or public link</td><td>Internal testing (up to 100 testers), closed testing with email lists or groups, and open testing</td></tr>
+<tr><td>Review before testers get it</td><td>The first build for external testers goes through beta app review</td><td>Closed and open tracks go through Play review</td></tr>
+<tr><td>Build lifetime</td><td>Each build can be tested for 90 days</td><td>No fixed expiry</td></tr>
+<tr><td>Launch requirement</td><td>None, but strongly recommended</td><td>New personal developer accounts must run a closed test with at least 12 opted-in testers for 14 days in a row before they can publish to production</td></tr></tbody></table></div>
+<p>That Google Play rule catches many first-time publishers, because it adds at least two weeks to the launch plan. Organisation accounts are not subject to it, but a closed test is still worth running. Switch on crash reporting (Firebase Crashlytics or Sentry) before the beta, give testers a simple way to send feedback with screenshots, and ask them to do specific tasks rather than "have a look around".</p>
+<h2>Step 8: store-readiness checklist</h2>
+<p>Rejections are rarely about code quality. They are usually about missing information. Before you submit:</p>
+<ul><li>A working demo account and clear review notes if any feature needs a log-in, special hardware or a location.</li>
+<li>No placeholder text, broken links, "coming soon" screens or test content.</li>
+<li>Privacy policy URL, support URL and contact details that work.</li>
+<li>Digital goods and subscriptions sold through the store's in-app purchase system where the store's rules require it.</li>
+<li>Permission prompts with honest, specific explanations of why each permission is needed.</li>
+<li>Screenshots and descriptions that match what the current build actually does.</li>
+<li>In-app account deletion if users can create an account.</li>
+<li>The build meets the current minimum SDK (Apple) and target API level (Google Play) rules.</li></ul>
+<p>Plan for at least one rejection-and-resubmit cycle in the schedule, and do not fix a hard launch date until the build is approved.</p>
+<h2>Manual testing or automated testing?</h2>
+<p>Before a first launch, most of the testing is manual, because the app is still changing and people find usability problems that scripts do not. Automate the parts you will repeat on every release: unit tests for business logic, and a handful of end-to-end tests for the critical paths using tools such as XCTest and Espresso for native apps, Flutter integration tests, or Detox or Appium for React Native. A build pipeline that runs those tests on every change pays for itself within the first few updates.</p>
+<h2>How long does pre-launch app testing take, and what does it cost?</h2>
+<p>A common planning figure is to spend 20 to 30 percent of the development effort on testing and fixing. These are the ranges we start from at $50 per hour, before we have seen the app:</p>
+<div class="table-wrap"><table><thead><tr><th>Type of app</th><th>Pre-launch QA</th><th>At $50 per hour</th></tr></thead><tbody>
+<tr><td>Simple app with no backend of its own</td><td>20 to 40 hours</td><td>$1,000 to $2,000</td></tr>
+<tr><td>Business app with log-in, an API and an admin panel</td><td>60 to 120 hours</td><td>$3,000 to $6,000</td></tr>
+<tr><td>Marketplace, booking or subscription app with payments</td><td>120 to 200 hours</td><td>$6,000 to $10,000</td></tr></tbody></table></div>
+<p>Fixing the bugs QA finds is separate development time. Add the calendar time too: a week or two of beta testing, Google's 14-day closed test if it applies to your account, and a few days for store review. To see where testing sits in the whole budget, try our <a href="app-cost-calculator.html">app cost calculator</a>.</p>
+<h2>The launch gate: when is the app ready?</h2>
+<p>Agree the criteria before testing starts so the launch decision is not made on gut feel. A sensible gate for a first release: every critical path passes on every device in the matrix; no open crash, data-loss, payment or security bugs; crash-free sessions in the beta are high and stable over the last builds; store listing, privacy forms and demo account are complete. Minor cosmetic bugs can ship with a fix scheduled for the first update.</p>
+<h2>How we help</h2>
+<p>We have been building and testing software since 2014 from Lahore, Pakistan, and we are a Preferred Freelancer on Freelancer.com with a 4.9 average from 356 reviews, 95% of projects on time and 99% on budget. We test apps we build and apps built by other teams, on real <a href="ios-app-development.html">iOS</a> and <a href="android-app-development.html">Android</a> devices, and we can set up TestFlight and Google Play testing, crash reporting and automated tests for your critical paths as part of our <a href="mobile-app-development.html">mobile app development</a> work.</p>
+<h2>Questions clients ask</h2>
+<div class="faq"><details><summary>How many devices should I test my app on before launch?</summary><p>For most business apps, five to eight real devices are enough if they are chosen well: the oldest and newest OS versions you support on both iOS and Android, a small and a large screen, and at least one low-end Android phone. Add a tablet if you support tablets, and use a cloud device farm to fill gaps.</p></details><details><summary>Do I need 12 testers to publish on Google Play?</summary><p>Only if you have a personal Google Play developer account created after 13 November 2023. Those accounts must run a closed test with at least 12 opted-in testers for 14 days in a row before applying for production access. Organisation accounts do not have this requirement, but a closed test is still a good idea.</p></details><details><summary>How much does it cost to test an app before launch?</summary><p>At $50 per hour, pre-launch QA usually takes 20 to 40 hours for a simple app, 60 to 120 hours for a business app with log-in and an API, and 120 to 200 hours for a marketplace or subscription app with payments. Fixing the bugs found is separate development time.</p></details></div>
+<h2>Get your app tested before launch</h2>
+<p>Tell us what the app does, which platforms it runs on, what it is built with and your target launch date. We reply within one business day with questions or a test plan and a fixed estimate at $50 per hour. <a href="contact.html">Start a project</a>, or <a href="https://www.freelancer.com/affiliates/email/11081971/" rel="noopener" target="_blank">hire us on Freelancer</a>, where clients pay 0% commission through this link.</p></article>
+<aside class="aside"><div class="box"><h3>Launching an app soon?</h3><p class="small">Get a pre-launch test plan on real iOS and Android devices with a fixed quote at $50 per hour.</p><a class="btn btn-primary" href="contact.html">Start a project</a></div><div class="box"><h3>Estimate your budget</h3><p class="small">Pick platforms and features, get hours and cost in seconds.</p><a class="btn btn-ghost" href="app-cost-calculator.html">Open the cost calculator</a></div></aside></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div class="f-brand"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<p>Software engineering for AI, mobile, web, games and IoT. Building for clients worldwide since 2014, from Pakistan.</p>
+<p><a href="mailto:hello@zawntechnologies.com">hello@zawntechnologies.com</a></p>
+<div class="f-hire"><h4>Hire us on</h4>
+<a class="f-fl" href="https://www.freelancer.com/affiliates/email/11081971/" rel="noopener" target="_blank"><b>Freelancer.com</b><small>Preferred Freelancer &middot; 4.9 from 356 reviews</small></a>
+<div class="f-more"><a href="https://www.upwork.com/agencies/1387448656505974784/" rel="noopener" target="_blank">Upwork agency</a><a href="https://www.upwork.com/freelancers/muhammadawaiskaramat" rel="noopener" target="_blank">Upwork profile</a><a href="https://www.fiverr.com/awaisch540" rel="noopener" target="_blank">Fiverr</a></div></div></div>
+<div><h4>AI and vision</h4><ul><li><a href="ai-llm-integration.html">AI and LLM integration</a></li><li><a href="ai-agent-development.html">AI agent development</a></li><li><a href="mcp-server-development.html">MCP server development</a></li><li><a href="ai-chatbot-development.html">AI chatbot development</a></li><li><a href="whatsapp-chatbot-development.html">WhatsApp chatbot development</a></li><li><a href="generative-ai-development.html">Generative AI development</a></li><li><a href="machine-learning-development.html">Machine learning development</a></li><li><a href="computer-vision-development.html">Computer vision development</a></li><li><a href="sports-analytics-app-development.html">Sports analytics and motion analysis</a></li><li><a href="voice-ai-development.html">Voice AI and speech apps</a></li></ul></div>
+<div><h4>Apps and software</h4><ul><li><a href="mobile-app-development.html">Mobile app development</a></li><li><a href="ios-app-development.html">iOS app development</a></li><li><a href="android-app-development.html">Android app development</a></li><li><a href="flutter-app-development.html">Flutter app development</a></li><li><a href="react-native-development.html">React Native development</a></li><li><a href="web-saas-development.html">Web and SaaS development</a></li><li><a href="nextjs-react-development.html">React and Next.js development</a></li><li><a href="website-development.html">Website design and development</a></li><li><a href="custom-business-software.html">Custom business software</a></li><li><a href="dashboard-development.html">Dashboards and business intelligence</a></li></ul></div>
+<div><h4>Engineering and automation</h4><ul><li><a href="python-development.html">Python development</a></li><li><a href="nodejs-development.html">Node.js development</a></li><li><a href="php-laravel-development.html">PHP and Laravel development</a></li><li><a href="api-integration.html">API development and integration</a></li><li><a href="microservices-development.html">Microservices development</a></li><li><a href="bot-development.html">Bot development</a></li><li><a href="trading-bot-development.html">Trading bot development</a></li><li><a href="crypto-trading-bot-development.html">Crypto trading bots</a></li><li><a href="arbitrage-bot-development.html">Crypto arbitrage bots</a></li><li><a href="mt5-expert-advisor-development.html">MT5 Expert Advisors</a></li><li><a href="telegram-discord-bot-development.html">Telegram and Discord bots</a></li><li><a href="ecommerce-automation-bots.html">Ecommerce automation bots</a></li><li><a href="iot-embedded-development.html">IoT and embedded systems</a></li><li><a href="embedded-firmware-development.html">Embedded firmware development</a></li><li><a href="raspberry-pi-development.html">Raspberry Pi and hardware prototyping</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="services.html">All 54 services</a></li><li><a href="app-cost-calculator.html">App cost calculator</a></li><li><a href="website-cost-calculator.html">Website cost calculator</a></li><li><a href="ai-chatbot-cost-calculator.html">AI chatbot cost calculator</a></li><li><a href="ai-agent-cost-calculator.html">AI agent cost calculator</a></li><li><a href="bot-cost-calculator.html">Bot cost calculator</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#reviews">Client reviews</a></li></ul></div>
+</div>
+<div class="f-all"><h4>More services</h4><p><a href="mvp-development.html">MVP development</a><a href="ui-ux-design.html">UI/UX design</a><a href="business-automation.html">Business automation</a><a href="stripe-payment-integration.html">Stripe and payments</a><a href="web-scraping-services.html">Web scraping</a><a href="shopify-development.html">Shopify</a><a href="wordpress-development.html">WordPress</a><a href="bubble-development.html">Bubble.io</a><a href="chrome-extension-development.html">Chrome extensions</a><a href="desktop-app-development.html">Desktop apps</a><a href="drupal-development.html">Drupal</a><a href="unity-game-development.html">Unity and 3D</a><a href="blockchain-web3-development.html">Blockchain and Web3</a><a href="cloud-devops.html">Cloud and DevOps</a><a href="linux-server-administration.html">Linux servers</a><a href="qa-testing.html">QA and testing</a><a href="app-maintenance-support.html">App maintenance</a><a href="farm-management-software.html">Farm management software</a><a href="tree-service-estimating-app.html">Tree service estimating apps</a></p></div>
+<div class="base"><span>&copy; 2014&ndash;2026 ZAWN Technologies</span><span><a href="privacy.html">Privacy policy</a> &nbsp; <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<script src="assets/main.js?v=20261130quote" defer></script>
+</body>
+</html>
