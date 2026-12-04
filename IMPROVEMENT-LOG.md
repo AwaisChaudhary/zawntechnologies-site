@@ -530,3 +530,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: two of the thinnest service pages, both with buying-intent hire/cost searches; weekly focus is lead capture; improves existing pages instead of adding new ones. Evidence 5 Dec SERP 'hire generative ai developer cost custom LLM app' (Upwork, BairesDev, TechAhead, Appinventiv, Flexiple, IMG Global cost guides) and 'hire raspberry pi developer custom project cost' (Freelancer, Upwork US/UK/state pages, Toptal, Twine, Contra). Facts: Raspberry Pi price rises (raspberrypi.com news Feb 2026, Tom's Hardware), Raspberry Pi Connect (raspberrypi.com docs).
 - No CSS/JS change. Sitemap lastmod 2026-12-05 for both. Checks: JSON-LD parses, visible FAQs = JSON-LD (6/6 each), titles 53/55 chars, metas 156/157, Playwright 1280/390 no page errors, no horizontal overflow.
 - IndexNow pending https://www.zawntechnologies.com/generative-ai-development.html https://www.zawntechnologies.com/raspberry-pi-development.html
+
+## 2026-12-05 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (seo_audit.py + extended checks, 119 files / 119 indexable, sitemap 118 URLs): 0 new issues. No dup titles/descriptions, orphans, pages under 3 links in, titles over 60, descriptions outside 120-160, missing canonicals/H1/breadcrumbs, invalid JSON-LD, FAQ JSON-LD/visible FAQ mismatches, images missing alt/width/height, noindex pages in the sitemap, sitemap URLs without a file; robots.txt has a Sitemap line and no Disallow-all; sitemap.xml parses; canonicals self-referencing (.html URLs, consistent with sitemap and internal links); ZATCA en/ar hreflang pair reciprocal with x-default.
+- Fixed: no page changes needed.
+- Tooling: seo_audit.py now accepts a bare `--json` (prints JSON to stdout; it used to crash with IndexError), reads only the first <title> (inline SVG <title> tooltips ignored) and skips the google*.html Search Console verification file.
+- Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links show as 'broken' in the static audit (served by the app server, not static files).
+- IndexNow pending: none (no page changed).
