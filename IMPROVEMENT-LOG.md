@@ -565,3 +565,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: two of the thinnest service pages with strong buying-intent cost/hire searches; weekly focus is lead capture; improves existing pages instead of adding new ones. Evidence 6 Dec SERP 'hire website developer cost small business website' (Fiverr, Thumbtack, WP Engine 2026, websitesetup 2026, DesignRush, FitSmallBusiness) and 'hire app maintenance developer cost monthly app support services' (Proxify, DZone, Tekrevol 2026, Litslink, Aalpha calculator, ScienceSoft, Contra retainers).
 - No CSS/JS change. Sitemap lastmod 2026-12-06 for both. Checks: JSON-LD parses, visible FAQs = JSON-LD (6/6 each), internal links resolve, titles 50/54 chars, metas 154/148, Playwright 1280/390 no page errors, no horizontal overflow.
 - IndexNow pending https://www.zawntechnologies.com/website-development.html https://www.zawntechnologies.com/app-maintenance-support.html
+
+## 2026-12-06 AUDIT (daily technical SEO pass, 04:20 PKT)
+- Found (seo_audit.py + extended checks, 120 files / 119 indexable, sitemap 119 URLs): 0 new issues. No descriptions outside 120-160, pages under 3 internal links in. No dup titles/descriptions, orphans, titles over 60, missing canonicals/H1/breadcrumbs, invalid JSON-LD, FAQ JSON-LD/visible FAQ mismatches, images missing alt/width/height, noindex pages in the sitemap, sitemap URLs without a file, og:url/canonical mismatches; robots.txt has a Sitemap line and no Disallow-all; sitemap.xml parses; canonicals clean and match sitemap URLs. ZATCA en/ar hreflang pair reciprocal.
+- Fixed: no page changes needed.
+- Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links show as 'broken' in the static audit (served by the app server, not static files).
+- IndexNow pending: none (no page changed).
