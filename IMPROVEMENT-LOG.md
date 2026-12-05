@@ -537,3 +537,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Tooling: seo_audit.py now accepts a bare `--json` (prints JSON to stdout; it used to crash with IndexError), reads only the first <title> (inline SVG <title> tooltips ignored) and skips the google*.html Search Console verification file.
 - Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links show as 'broken' in the static audit (served by the app server, not static files).
 - IndexNow pending: none (no page changed).
+
+## 2026-12-05 run 2 (improvement run, indexing-first: no new page): cost, hire and quote sections on Bubble.io and Stripe pages
+- bubble-development.html (~430 -> ~1,400 words): H2 #cost planning table at $50/h + Bubble plan/workload/Stripe fee note; H2 #hire 'Hire Bubble.io developers' (Australia marketplace), H3 what to send, H3 6-point what-to-check; +3 FAQs (visible + JSON-LD, now 6/6); 'Get a fixed quote in 24 hours' form #quote (data-lead bubble_page) replaces the generic CTA; aside button -> #quote.
+- stripe-payment-integration.html (~380 -> ~1,260 words): H2 #cost table at $50/h + Stripe fees note; H2 #hire 'Hire a Stripe integration developer', H3 what to send, H3 6-point what-to-check; +3 FAQs (6/6); quote form #quote (data-lead stripe_page); aside button -> #quote.
+- Why: two of the thinnest service pages with buying-intent hire/cost searches; weekly focus is lead capture; improves existing pages instead of adding new ones. Evidence 5 Dec SERP 'hire bubble.io developer cost' (Fiverr cost guide, Flexiple, Upwork, Lemon.io, Bacancy, Twine, ProCoders) and 'hire stripe integration developer cost' (Fiverr, Upwork, Contra, Toptal, Flexiple, projectcostestimator Stripe cost 2026, Echobind, Mageplaza).
+- No CSS/JS change. Sitemap lastmod 2026-12-05 for both. Checks: JSON-LD parses, visible FAQs = JSON-LD (6/6 each), Playwright 1280/390 no page errors, no horizontal overflow.
+- IndexNow pending https://www.zawntechnologies.com/bubble-development.html https://www.zawntechnologies.com/stripe-payment-integration.html
