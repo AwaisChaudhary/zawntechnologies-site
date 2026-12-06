@@ -585,3 +585,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: next two thinnest service pages on the queue, both with buying-intent cost/hire searches; Drupal 10 end of life on 9 Dec 2026 is a time-critical search spike (Pantheon, Acquia, elest.io, Vardot all ranking with EOL guides); improves existing pages instead of adding new ones (today's 1 new page was the Drupal 7 blog). Evidence: see DEMAND.md B69/B70.
 - No CSS/JS change. Sitemap lastmod 2026-12-06 for both. Checks: JSON-LD parses, visible FAQs = JSON-LD (6/6 each), internal links resolve, titles 56/57 chars, metas 153/156, Playwright 1280/390 no page errors, no horizontal overflow.
 - IndexNow pending https://www.zawntechnologies.com/drupal-development.html https://www.zawntechnologies.com/blockchain-web3-development.html
+
+## 2026-12-06 run 4 (improvement run, page cap reached: no new page)
+- machine-learning-development.html: added how-an-ML-project-runs steps, cost table at $50/h (matches ML cost blog), Hire ML engineers H2 with what to send and what to check, +3 FAQs (HTML + FAQPage JSON-LD), fixed-quote form (data-lead ml_page), new title/meta. Page went from ~450 to ~1,550 words in main.
+- custom-business-software.html: added build-vs-buy table, cost table at $50/h, Hire custom software developers H2 with what to send and what to check, vague cost FAQ replaced with real ranges, +3 FAQs (HTML + JSON-LD), fixed-quote form (data-lead business_software_page), new title/meta.
+- Why: these were the last two thin service pages without cost/hire/quote; buyers search 'hire machine learning engineer cost' and 'custom software development cost 2026' (Upwork, Flexiple, Lemon.io, Clutch, ~12 2026 cost guides on page one).
+- sitemap.xml lastmod 2026-12-06 for both. Checks: JSON-LD parses, internal links resolve, Playwright 1280/390 no errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/machine-learning-development.html https://www.zawntechnologies.com/custom-business-software.html
