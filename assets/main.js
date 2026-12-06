@@ -689,3 +689,46 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
     });
   });
 })();
+/* ---------- app maintenance cost calculator: ZAWN planning ranges, US dollars at $50/hour ---------- */
+(function () {
+  var f = document.getElementById("mc-form");
+  if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = function (n) { var step = n >= 1000 ? 50 : 10; return "$" + (Math.round(n / step) * step).toLocaleString("en-US"); };
+  var num = function (id, max) { return Math.max(0, Math.min(max, parseFloat($(id).value) || 0)); };
+  var pair = function (id) { var p = $(id).value.split("|"); return [+p[0], +p[1]]; };
+  function calc() {
+    var lo = 0, hi = 0, picked = [];
+    var t = f.querySelector('input[name="mc-type"]:checked');
+    if (t) { lo += +t.dataset.lo; hi += +t.dataset.hi; picked.push(t.nextElementSibling.textContent); }
+    var p = f.querySelector('input[name="mc-plat"]:checked'), m = p ? +p.dataset.m : 1;
+    if (p) picked.push(p.nextElementSibling.textContent);
+    lo *= m; hi *= m;
+    var n = Math.round(num("mc-int", 10));
+    lo += n; hi += n * 2;
+    Array.prototype.forEach.call(f.querySelectorAll('input[name="mc-ext"]:checked'), function (c) {
+      lo += +c.dataset.lo; hi += +c.dataset.hi; picked.push(c.nextElementSibling.textContent);
+    });
+    var fe = pair("mc-feat"); lo += fe[0]; hi += fe[1];
+    lo = Math.max(1, Math.round(lo)); hi = Math.max(lo + 1, Math.round(hi));
+    $("mc-hours").textContent = lo + " to " + hi;
+    var month = usd(lo * 50) + " to " + usd(hi * 50), year = usd(lo * 600) + " to " + usd(hi * 600);
+    $("mc-month").textContent = month + " a month";
+    $("mc-year").textContent = year;
+    var w = pair("mc-who"), once = w[1] ? "One-off handover review: " + w[0] + " to " + w[1] + " hours (" + usd(w[0] * 50) + " to " + usd(w[1] * 50) + ")." : "";
+    $("mc-once").textContent = once;
+    var run = num("mc-run", 100000);
+    $("mc-total").textContent = run ? "With your hosting and services ($" + Math.round(run).toLocaleString("en-US") + " a month): " + usd(lo * 600 + run * 12) + " to " + usd(hi * 600 + run * 12) + " a year in total." : "";
+    var b = num("mc-build", 10000000);
+    $("mc-rule").textContent = b ? "Rule of thumb, 15 to 20% of build cost a year: " + usd(b * 0.15) + " to " + usd(b * 0.2) + " a year." : "";
+    var summary = "Maintenance calculator estimate: " + lo + " to " + hi + " hours a month (" + month + " a month, " + year + " a year)." +
+      (once ? "\n" + once : "") + "\nApp: " + picked.join(", ") + (n ? ". Outside services: " + n : "") + ". New features: " + $("mc-feat").selectedOptions[0].textContent + ".\n\nAbout my app: ";
+    try { localStorage.setItem("zawn-estimate", summary); } catch (e) {}
+  }
+  var used = false;
+  f.addEventListener("input", calc);
+  f.addEventListener("change", function () { calc(); if (!used && window.gtag) { used = true; gtag("event", "calculator_used", { calculator: "mc-form" }); } });
+  calc();
+  var ta = document.querySelector("#quote textarea[data-prefill]");
+  if (ta) try { ta.value = localStorage.getItem("zawn-estimate") || ""; } catch (e) {}
+})();
