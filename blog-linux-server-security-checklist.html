@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090D">
+<title>Linux Server Security Checklist for Small Businesses | ZAWN</title>
+<meta name="description" content="A practical Linux server security checklist for small businesses: SSH keys, updates, firewall, backups and monitoring, plus hardening cost at $50 per hour.">
+<link rel="canonical" href="https://www.zawntechnologies.com/blog-linux-server-security-checklist.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Linux Server Security Checklist for Small Businesses | ZAWN">
+<meta property="og:description" content="A practical Linux server security checklist for small businesses: SSH keys, updates, firewall, backups and monitoring, plus hardening cost at $50 per hour.">
+<meta property="og:url" content="https://www.zawntechnologies.com/blog-linux-server-security-checklist.html">
+<meta property="og:site_name" content="ZAWN Technologies">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"%3E%3Crect width="32" height="32" rx="8" fill="%2308090D"/%3E%3Cpath d="M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6" fill="none" stroke="%23F3F4F7" stroke-width="2.5"/%3E%3Ccircle cx="16" cy="16" r="4.5" fill="%23FF3D47"/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"><noscript><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript></noscript>
+<link rel="stylesheet" href="assets/style.css?v=20261207maint">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.zawntechnologies.com/#org", "name": "ZAWN Technologies", "url": "https://www.zawntechnologies.com/", "logo": "https://www.zawntechnologies.com/assets/logo.svg", "foundingDate": "2014", "email": "hello@zawntechnologies.com", "founder": {"@type": "Person", "name": "Awais Chaudhry", "jobTitle": "Founder and CEO", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Lancaster University"}, {"@type": "CollegeOrUniversity", "name": "COMSATS Institute of Information Technology"}], "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry"]}, "numberOfEmployees": {"@type": "QuantitativeValue", "value": 25}, "knowsAbout": ["Artificial intelligence", "AI chatbots", "Computer vision", "Mobile app development", "Flutter", "Web development", "SaaS", "IoT", "Embedded systems", "Unity"], "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"}, "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry", "https://clutch.co/profile/zawn-technologies", "https://www.goodfirms.co/company/zawn-technologies", "https://contra.com/awais_karamat_nfj1a6m1", "https://www.upwork.com/agencies/1387448656505974784/", "https://www.upwork.com/freelancers/muhammadawaiskaramat", "https://www.fiverr.com/awaisch540"], "description": "Software engineering company building AI, computer vision, mobile, web, Unity and IoT software for clients worldwide since 2014."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zawntechnologies.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.zawntechnologies.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Linux server security checklist for small businesses", "item": "https://www.zawntechnologies.com/blog-linux-server-security-checklist.html"}]}, {"@type": "BlogPosting", "headline": "Linux server security checklist for small businesses", "description": "A practical Linux server security checklist for small businesses: SSH keys, updates, firewall, backups and monitoring, plus hardening cost at $50 per hour.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Awais Chaudhry"}, "publisher": {"@id": "https://www.zawntechnologies.com/#org"}, "mainEntityOfPage": "https://www.zawntechnologies.com/blog-linux-server-security-checklist.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the most important Linux server security step?", "acceptedAnswer": {"@type": "Answer", "text": "Keeping the system patched on a supported release, followed closely by SSH key-only logins with root login disabled. Together they stop most automated attacks. Tested off-site backups are the safety net for everything else."}}, {"@type": "Question", "name": "Is changing the SSH port enough to secure a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. A different port reduces noise in the logs, but scanners find it quickly. Use SSH keys only, disable root and password logins, limit which users and IP addresses can connect, and run fail2ban or CrowdSec."}}, {"@type": "Question", "name": "How much does it cost to harden a Linux server?", "acceptedAnswer": {"@type": "Answer", "text": "At $50 per hour, hardening one existing Ubuntu or Debian server usually takes 6 to 16 hours ($300 to $800), and a security audit with a written report 4 to 10 hours ($200 to $500). Ongoing management is typically 2 to 8 hours a month ($100 to $400)."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8QFZRL758B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8QFZRL758B');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<nav class="nav" aria-label="Main"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html" aria-current=page>Blog</a><a class="btn btn-primary" href="contact.html">Start a project</a></nav>
+<details class="menu"><summary>Menu</summary><div class="menu-panel"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div></details>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="blog.html">Blog</a> / Linux server security checklist for small businesses</nav>
+<h1>Linux server security checklist for small businesses</h1><p class="meta">By Awais Chaudhry, 7 December 2026</p></div></section>
+<div class="wrap content"><article class="prose"><p>Most small business servers are not hacked by a clever, targeted attacker. They are found by automated scanners that try common passwords over SSH, probe for an old plugin or an outdated package, and move on to the next IP address within seconds. A newly created server with a public IP address usually sees its first login attempts within minutes. The good news is that a short list of well-known settings stops almost all of this traffic. This checklist covers what to set up on an Ubuntu or Debian server running a website, an API, a bot or a small business application, in the order we work through it when we take over a server, with rough hours and costs at our rate of $50 per hour.</p>
+<h2>The short version</h2>
+<ul><li><strong>Run a supported release</strong> and install security updates automatically.</li>
+<li><strong>Log in with SSH keys only</strong>, never with passwords, and never directly as root.</li>
+<li><strong>Close every port you do not need</strong> with a firewall.</li>
+<li><strong>Keep backups off the server</strong> and test a restore regularly.</li>
+<li><strong>Watch the server</strong>: uptime checks, disk space, failed logins and certificate expiry.</li>
+<li><strong>Keep secrets out of code</strong> and give each app its own user with the least access it needs.</li></ul>
+<h2>1. Start from a supported operating system</h2>
+<p>Every other item on this list assumes the operating system still receives security fixes. Check the release with <code>cat /etc/os-release</code> and compare it with the vendor's support dates:</p>
+<div class="table-wrap"><table><thead><tr><th>Release</th><th>Free security updates</th><th>What to do in December 2026</th></tr></thead><tbody>
+<tr><td>CentOS 7</td><td>Ended 30 June 2024</td><td>Move to a supported distribution now</td></tr>
+<tr><td>Ubuntu 20.04 LTS</td><td>Standard support ended May 2025</td><td>Upgrade, or use Ubuntu Pro (ESM) only as a bridge</td></tr>
+<tr><td>Ubuntu 22.04 LTS</td><td>Standard support until April 2027</td><td>Plan the upgrade in the next few months</td></tr>
+<tr><td>Debian 12</td><td>Now in LTS, security updates to mid-2028</td><td>Fine for now; plan the move to Debian 13</td></tr>
+<tr><td>Ubuntu 24.04 LTS / Debian 13</td><td>Supported for years</td><td>Good choice for new servers</td></tr></tbody></table></div>
+<p>An end-of-life server does not stop working, it just stops getting fixes, and security questionnaires and cyber insurance forms increasingly ask about it. Upgrading in place is possible, but for an old server it is often cleaner to build a new one, move the application across and switch DNS.</p>
+<h2>2. Patch automatically, reboot on a schedule</h2>
+<p>On Ubuntu and Debian, install and enable <code>unattended-upgrades</code> so security updates are applied every day without anyone remembering to log in. Two details are often missed:</p>
+<ul><li><strong>Kernel and library updates need a reboot</strong> (or at least a service restart) to take effect. Check for <code>/var/run/reboot-required</code> and reboot in a quiet window each week or month, or enable automatic reboots at a set time if the application tolerates it.</li>
+<li><strong>Software outside the package manager is not covered.</strong> WordPress and its plugins, Node.js or Python dependencies, Docker images and anything installed from a tarball need their own update routine. This is where most real compromises start.</li></ul>
+<h2>3. Lock down SSH</h2>
+<p>SSH is the front door of the server, and it is the first thing bots try. In <code>/etc/ssh/sshd_config</code> (or a file in <code>sshd_config.d</code>):</p>
+<ul><li><strong>Use keys, not passwords.</strong> Create an Ed25519 key for each person, add it to their own account, confirm it works in a second session, then set <code>PasswordAuthentication no</code> and <code>KbdInteractiveAuthentication no</code>.</li>
+<li><strong>Disable root login</strong> with <code>PermitRootLogin no</code>. People log in as themselves and use <code>sudo</code>, so the logs show who did what.</li>
+<li><strong>Limit who can log in</strong> with <code>AllowUsers</code> or <code>AllowGroups</code>.</li>
+<li><strong>Restrict by IP where you can.</strong> If your team has fixed addresses or a VPN, only allow port 22 from those. Changing the SSH port reduces log noise but is not a security control on its own.</li>
+<li><strong>Add fail2ban or CrowdSec</strong> to block addresses that keep failing to log in.</li></ul>
+<p>Keep one session open while you change SSH settings and test from a new terminal before closing it. Locking yourself out of a cloud server is common and, depending on the provider, annoying to fix.</p>
+<h2>4. Users, sudo and least privilege</h2>
+<ul><li>One named account per person. No shared logins, and remove the account the day someone leaves.</li>
+<li>Give <code>sudo</code> only to people who administer the server.</li>
+<li>Run each application under its own system user with no shell and no sudo. A bug in the web app should not be able to read your other apps or change system files.</li>
+<li>Do not run web apps, bots or databases as root, including inside Docker containers where you can avoid it.</li>
+<li>Check file permissions on configuration and key files: <code>.env</code> files and private keys should be readable only by the app user.</li></ul>
+<h2>5. Firewall: close everything you do not need</h2>
+<p>Run <code>ss -tulpn</code> to see what is listening. A typical web server only needs ports 22 (SSH, ideally restricted), 80 and 443 open to the internet. With <code>ufw</code> that is a deny-by-default policy plus three allow rules. Databases (MySQL, PostgreSQL, Redis, MongoDB) should listen on localhost or a private network, never on a public IP; exposed databases and Redis instances are a constant source of data leaks.</p>
+<p>Two traps catch people. <strong>Docker publishes ports by editing iptables directly</strong>, which can bypass ufw rules, so bind published ports to 127.0.0.1 unless they really need to be public. And <strong>use the cloud provider's firewall as well</strong> (AWS security groups, DigitalOcean or Hetzner cloud firewalls) so a mistake on the server is not the only layer.</p>
+<h2>6. Web server and TLS</h2>
+<ul><li>Serve everything over HTTPS with automatic Let's Encrypt renewal, and monitor expiry anyway; renewals fail silently more often than people expect.</li>
+<li>Allow TLS 1.2 and 1.3 only, redirect HTTP to HTTPS and add security headers such as HSTS and <code>X-Content-Type-Options</code>.</li>
+<li>Hide version numbers (<code>server_tokens off</code> in Nginx) and remove default pages, phpMyAdmin and test scripts from public paths.</li>
+<li>Put admin panels behind an IP allow-list, VPN or extra authentication.</li>
+<li>Add rate limiting on login and API endpoints, and consider a CDN or web application firewall in front of busy sites.</li></ul>
+<h2>7. Secrets and application settings</h2>
+<p>API keys, database passwords and exchange or payment keys belong in environment files or a secrets manager with tight permissions, never in the Git repository. If a key was ever committed, rotate it; deleting the file does not remove it from Git history. Give every key the smallest scope the provider allows. For example, a trading bot's exchange key should not have withdrawal permission, and a payment integration's key should be restricted where the provider supports it. Our guide to <a href="blog-telegram-trading-bot-security.html">building a Telegram trading bot safely</a> covers this for bots in detail.</p>
+<h2>8. Backups you have actually restored</h2>
+<p>Ransomware and simple mistakes (a deleted table, a bad migration) are more likely than a dramatic break-in, and the only real fix is a backup. Follow the 3-2-1 idea: three copies, on two kinds of storage, one off-site. Practically:</p>
+<ul><li>Dump databases with their own tools (<code>pg_dump</code>, <code>mysqldump</code>) rather than copying live data files.</li>
+<li>Store backups with a different provider or account from the server, encrypted, with tools such as restic or BorgBackup.</li>
+<li>Make backups append-only or versioned so an attacker on the server cannot delete them.</li>
+<li>Restore to a test server on a schedule. A backup that has never been restored is a hope, not a plan.</li>
+<li>Provider snapshots are useful, but they live in the same account as the server, so they do not count as your off-site copy.</li></ul>
+<h2>9. Logging, monitoring and alerts</h2>
+<p>You cannot respond to what you cannot see. At minimum, set up an external uptime check, alerts for disk space, memory and certificate expiry, and a way to review authentication logs. Send logs off the server (to a log service or a central server) so they survive if the machine is compromised or rebuilt. On larger setups, Prometheus and Grafana give metrics and dashboards, and <code>auditd</code> records changes to sensitive files. Make sure alerts reach a person, by email, Slack or Telegram, rather than a mailbox nobody reads.</p>
+<h2>10. Check your work</h2>
+<p>Run <a href="https://cisofy.com/lynis/" rel="noopener" target="_blank">Lynis</a>, a free open-source auditing tool, for a quick hardening score and a list of suggestions. The CIS Benchmarks for Ubuntu and Debian are the detailed reference if a customer or auditor asks for a recognised standard. Scan from outside too: <code>nmap</code> against your own IP shows what the internet sees. Repeat the check after major changes and at least every quarter.</p>
+<h2>A one-page checklist</h2>
+<ol><li>Supported OS release, with an upgrade date in the calendar.</li>
+<li>Automatic security updates on, reboots scheduled.</li>
+<li>Application dependencies, CMS plugins and Docker images updated on a routine.</li>
+<li>SSH: keys only, no root login, allowed users listed, fail2ban or CrowdSec running.</li>
+<li>Named accounts per person; leavers removed the same day.</li>
+<li>Each app runs as its own non-root user.</li>
+<li>Firewall deny-by-default; only 80, 443 and restricted 22 open; cloud firewall too.</li>
+<li>Databases and Redis not listening on public IPs; Docker ports checked.</li>
+<li>HTTPS everywhere, certificate expiry monitored, admin panels restricted.</li>
+<li>Secrets out of Git, minimum-scope API keys, leaked keys rotated.</li>
+<li>Encrypted off-site backups, restore tested on a schedule.</li>
+<li>Uptime, disk and log alerts that reach a real person.</li>
+<li>Lynis or CIS check run and repeated quarterly.</li>
+<li>A short runbook: who has access, where backups live, how to restore.</li></ol>
+<h2>What Linux server hardening costs</h2>
+<p>If you would rather hand this to someone, these are typical ranges at $50 per hour for a single Ubuntu or Debian server. Several servers, containers or compliance paperwork add time.</p>
+<div class="table-wrap"><table><thead><tr><th>Work</th><th>Typical hours</th><th>Cost at $50/h</th></tr></thead><tbody>
+<tr><td>Security audit with a written report and fix list</td><td>4 to 10</td><td>$200 to $500</td></tr>
+<tr><td>Hardening an existing server (SSH, firewall, updates, fail2ban, permissions)</td><td>6 to 16</td><td>$300 to $800</td></tr>
+<tr><td>Off-site backups with a tested restore</td><td>4 to 10</td><td>$200 to $500</td></tr>
+<tr><td>Moving off an end-of-life release to a new server</td><td>12 to 40</td><td>$600 to $2,000</td></tr>
+<tr><td>Ongoing management: updates, monitoring, restore tests</td><td>2 to 8 a month</td><td>$100 to $400 a month</td></tr></tbody></table></div>
+<p>The server, backup storage and any paid monitoring are billed by their providers. For a wider project budget, try our <a href="app-cost-calculator.html">app cost calculator</a>, and see <a href="blog-app-maintenance-cost-per-year.html">how much app maintenance costs per year</a> for what to set aside after launch.</p>
+<h2>How we help</h2>
+<p>We have run production servers for client websites, SaaS products, bots and IoT backends since 2014, including secure remote access for Raspberry Pi devices for a US client. Our <a href="linux-server-administration.html">Linux server administration</a> service covers audits, hardening, upgrades and monthly management. For containers, CI/CD and cloud setups, see <a href="cloud-devops.html">cloud and DevOps</a>, and for keeping the application itself patched, our <a href="app-maintenance-support.html">app maintenance and support</a> plans. If your servers run connected devices, our <a href="raspberry-pi-development.html">Raspberry Pi development</a> team applies the same rules in the field.</p>
+<h2>Questions small businesses ask</h2>
+<div class="faq"><details><summary>What is the most important Linux server security step?</summary><p>Keeping the system patched on a supported release, followed closely by SSH key-only logins with root login disabled. Together they stop most automated attacks. Tested off-site backups are the safety net for everything else.</p></details><details><summary>Is changing the SSH port enough to secure a server?</summary><p>No. A different port reduces noise in the logs, but scanners find it quickly. Use SSH keys only, disable root and password logins, limit which users and IP addresses can connect, and run fail2ban or CrowdSec.</p></details><details><summary>How much does it cost to harden a Linux server?</summary><p>At $50 per hour, hardening one existing Ubuntu or Debian server usually takes 6 to 16 hours ($300 to $800), and a security audit with a written report 4 to 10 hours ($200 to $500). Ongoing management is typically 2 to 8 hours a month ($100 to $400).</p></details></div>
+<h2>Get your server checked</h2>
+<p>Tell us what runs on your server and which release it uses. We reply within one business day and can start with a fixed-price audit. <a href="contact.html">Start a project</a>, or <a href="https://www.freelancer.com/affiliates/email/11081971/" rel="noopener" target="_blank">hire us on Freelancer</a> (0% commission for clients through this link), where we are a Preferred Freelancer with a 4.9 average from 356 reviews.</p></article>
+<aside class="aside"><div class="box"><h3>Worried about a server?</h3><p class="small">Get a fixed-price security audit and a clear fix list for your Linux server.</p><a class="btn btn-primary" href="contact.html">Start a project</a></div></aside></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div class="f-brand"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<p>Software engineering for AI, mobile, web, games and IoT. Building for clients worldwide since 2014, from Pakistan.</p>
+<p><a href="mailto:hello@zawntechnologies.com">hello@zawntechnologies.com</a></p>
+<div class="f-hire"><h4>Hire us on</h4>
+<a class="f-fl" href="https://www.freelancer.com/affiliates/email/11081971/" rel="noopener" target="_blank"><b>Freelancer.com</b><small>Preferred Freelancer &middot; 4.9 from 356 reviews</small></a>
+<div class="f-more"><a href="https://www.upwork.com/agencies/1387448656505974784/" rel="noopener" target="_blank">Upwork agency</a><a href="https://www.upwork.com/freelancers/muhammadawaiskaramat" rel="noopener" target="_blank">Upwork profile</a><a href="https://www.fiverr.com/awaisch540" rel="noopener" target="_blank">Fiverr</a></div></div></div>
+<div><h4>AI and vision</h4><ul><li><a href="ai-llm-integration.html">AI and LLM integration</a></li><li><a href="ai-agent-development.html">AI agent development</a></li><li><a href="mcp-server-development.html">MCP server development</a></li><li><a href="ai-chatbot-development.html">AI chatbot development</a></li><li><a href="whatsapp-chatbot-development.html">WhatsApp chatbot development</a></li><li><a href="generative-ai-development.html">Generative AI development</a></li><li><a href="machine-learning-development.html">Machine learning development</a></li><li><a href="computer-vision-development.html">Computer vision development</a></li><li><a href="sports-analytics-app-development.html">Sports analytics and motion analysis</a></li><li><a href="voice-ai-development.html">Voice AI and speech apps</a></li></ul></div>
+<div><h4>Apps and software</h4><ul><li><a href="mobile-app-development.html">Mobile app development</a></li><li><a href="ios-app-development.html">iOS app development</a></li><li><a href="android-app-development.html">Android app development</a></li><li><a href="flutter-app-development.html">Flutter app development</a></li><li><a href="react-native-development.html">React Native development</a></li><li><a href="web-saas-development.html">Web and SaaS development</a></li><li><a href="nextjs-react-development.html">React and Next.js development</a></li><li><a href="website-development.html">Website design and development</a></li><li><a href="custom-business-software.html">Custom business software</a></li><li><a href="dashboard-development.html">Dashboards and business intelligence</a></li></ul></div>
+<div><h4>Engineering and automation</h4><ul><li><a href="python-development.html">Python development</a></li><li><a href="nodejs-development.html">Node.js development</a></li><li><a href="php-laravel-development.html">PHP and Laravel development</a></li><li><a href="api-integration.html">API development and integration</a></li><li><a href="microservices-development.html">Microservices development</a></li><li><a href="bot-development.html">Bot development</a></li><li><a href="trading-bot-development.html">Trading bot development</a></li><li><a href="crypto-trading-bot-development.html">Crypto trading bots</a></li><li><a href="arbitrage-bot-development.html">Crypto arbitrage bots</a></li><li><a href="mt5-expert-advisor-development.html">MT5 Expert Advisors</a></li><li><a href="telegram-discord-bot-development.html">Telegram and Discord bots</a></li><li><a href="ecommerce-automation-bots.html">Ecommerce automation bots</a></li><li><a href="iot-embedded-development.html">IoT and embedded systems</a></li><li><a href="embedded-firmware-development.html">Embedded firmware development</a></li><li><a href="raspberry-pi-development.html">Raspberry Pi and hardware prototyping</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="services.html">All 54 services</a></li><li><a href="app-cost-calculator.html">App cost calculator</a></li><li><a href="app-maintenance-cost-calculator.html">App maintenance cost calculator</a></li><li><a href="website-cost-calculator.html">Website cost calculator</a></li><li><a href="ai-chatbot-cost-calculator.html">AI chatbot cost calculator</a></li><li><a href="ai-agent-cost-calculator.html">AI agent cost calculator</a></li><li><a href="bot-cost-calculator.html">Bot cost calculator</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#reviews">Client reviews</a></li></ul></div>
+</div>
+<div class="f-all"><h4>More services</h4><p><a href="mvp-development.html">MVP development</a><a href="ui-ux-design.html">UI/UX design</a><a href="business-automation.html">Business automation</a><a href="stripe-payment-integration.html">Stripe and payments</a><a href="web-scraping-services.html">Web scraping</a><a href="shopify-development.html">Shopify</a><a href="wordpress-development.html">WordPress</a><a href="bubble-development.html">Bubble.io</a><a href="chrome-extension-development.html">Chrome extensions</a><a href="desktop-app-development.html">Desktop apps</a><a href="drupal-development.html">Drupal</a><a href="unity-game-development.html">Unity and 3D</a><a href="blockchain-web3-development.html">Blockchain and Web3</a><a href="cloud-devops.html">Cloud and DevOps</a><a href="linux-server-administration.html">Linux servers</a><a href="qa-testing.html">QA and testing</a><a href="app-maintenance-support.html">App maintenance</a><a href="farm-management-software.html">Farm management software</a><a href="tree-service-estimating-app.html">Tree service estimating apps</a></p></div>
+<div class="base"><span>&copy; 2014&ndash;2026 ZAWN Technologies</span><span><a href="privacy.html">Privacy policy</a> &nbsp; <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<script src="assets/main.js?v=20261207maint" defer></script>
+</body>
+</html>
