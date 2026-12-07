@@ -1,3 +1,7 @@
+## WEEKLY FOCUS 2026-12-07 (Monday scorecard) - READ FIRST
+Goal (Awais 7 Dec): >= 5,000 visitors a month on every site (see /home/claude/GOALS.md).
+Add proof to the ZATCA page: our test invoice passed ZATCA's sandbox compliance check on 7 Dec (simplified invoice, PASS/REPORTED, compliance certificate issued). Use it in the Gulf LinkedIn pitches.
+
 ## PERMANENT QUALITY RULES (Awais 30 Nov 2026 18:40: "Make sure anything like this doesn't happen again") - apply to EVERY run, on top of anything below
 Why: NeonCoast, DayOneDrop and Pitchside lost ~99% of Google impressions from 25 Nov 2026 after publishing dozens of fast, thin pages a day; the slower, tool-based sites kept growing.
 1. PAGE CAP: at most 3 NEW pages per site per day across ALL scheduled runs combined (check `git log --since=midnight --diff-filter=A -- '*.html'` before building; if 3 already, improve instead). Never bulk-generate templated pages (location/type/game/team/city stubs).
