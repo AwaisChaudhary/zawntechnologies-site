@@ -10,14 +10,26 @@
   window.addEventListener("pointermove", function (e) { mouse.x = e.clientX; mouse.y = e.clientY; mouse.active = true; }, { passive: true });
   document.addEventListener("pointerleave", function () { mouse.active = false; });
 
+  /* canvas loops: start after the page has loaded (keeps the main thread free for the first paint),
+     run at 30 fps on desktop and 20 fps on touch screens, pause when off screen or in a hidden tab */
+  var FRAME_MS = fine ? 33 : 50;
+  function afterLoad(fn) {
+    function go() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn, { timeout: 1500 }); }
+    if (document.readyState === "complete") go(); else window.addEventListener("load", go, { once: true });
+  }
   function runWhenVisible(el, loop) {
-    var raf = null;
-    function tick() { loop(); raf = requestAnimationFrame(tick); }
-    if (!("IntersectionObserver" in window)) { tick(); return; }
-    new IntersectionObserver(function (e) {
-      if (e[0].isIntersecting) { if (!raf) tick(); }
-      else if (raf) { cancelAnimationFrame(raf); raf = null; }
-    }).observe(el);
+    var raf = null, last = 0, seen = false;
+    function tick(now) {
+      raf = requestAnimationFrame(tick);
+      if (document.hidden || now - last < FRAME_MS) return;
+      last = now; loop();
+    }
+    function start() { if (!raf) raf = requestAnimationFrame(tick); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+    afterLoad(function () {
+      if (!("IntersectionObserver" in window)) { start(); return; }
+      new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (seen) start(); else stop(); }).observe(el);
+    });
   }
   function fit(canvas, ctx) {
     var r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -83,7 +95,7 @@
       fctx.fillText("x " + Math.round(cur.x).toString().padStart(4, "0") + "  y " + Math.round(cur.y).toString().padStart(4, "0"), bx, by + bs + 16);
       fctx.globalAlpha = 1;
       }
-      ft += 1 / 60;
+      ft += FRAME_MS / 1000;
     }
     if (reduce) drawField(); else runWhenVisible(field, drawField);
   }
@@ -156,7 +168,7 @@
       // speed bar
       ctx.fillStyle = "rgba(255,255,255,.08)"; ctx.fillRect(W - 98, 34, 80, 3);
       ctx.fillStyle = CORAL; ctx.fillRect(W - 98, 34, 80 * (spd - 30) / 35, 3);
-      t += 1 / 60; frame++;
+      t += FRAME_MS / 1000; frame++;
     }
     window.addEventListener("resize", function () { S = fit(canvas, ctx); if (reduce) still(); });
     function still() { trail = []; for (var i = 0; i < 30; i++) { t = 1.1 + i * 0.03; draw(); } }
@@ -248,11 +260,13 @@
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("rv-in"); e.target.classList.remove("rv-wait"); io.unobserve(e.target); } });
     }, { rootMargin: "0px 0px -8% 0px" });
     var groups = new Map();
-    Array.prototype.forEach.call(document.querySelectorAll(sel), function (el) {
-      if (el.getBoundingClientRect().top < innerHeight) return;
-      var n = groups.get(el.parentNode) || 0; groups.set(el.parentNode, n + 1);
-      el.style.setProperty("--d", Math.min(n % 6, 5) * 70 + "ms");
-      el.classList.add("rv-wait"); io.observe(el);
+    afterLoad(function () { /* after load: the layout reads below no longer delay the first paint */
+      Array.prototype.forEach.call(document.querySelectorAll(sel), function (el) {
+        if (el.getBoundingClientRect().top < innerHeight) return;
+        var n = groups.get(el.parentNode) || 0; groups.set(el.parentNode, n + 1);
+        el.style.setProperty("--d", Math.min(n % 6, 5) * 70 + "ms");
+        el.classList.add("rv-wait"); io.observe(el);
+      });
     });
   }
 

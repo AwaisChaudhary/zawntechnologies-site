@@ -93,8 +93,7 @@
 <div class="f-all"><h4>More services</h4><p><a href="mvp-development.html">MVP development</a><a href="ui-ux-design.html">UI/UX design</a><a href="business-automation.html">Business automation</a><a href="stripe-payment-integration.html">Stripe and payments</a><a href="web-scraping-services.html">Web scraping</a><a href="shopify-development.html">Shopify</a><a href="wordpress-development.html">WordPress</a><a href="bubble-development.html">Bubble.io</a><a href="chrome-extension-development.html">Chrome extensions</a><a href="desktop-app-development.html">Desktop apps</a><a href="drupal-development.html">Drupal</a><a href="unity-game-development.html">Unity and 3D</a><a href="blockchain-web3-development.html">Blockchain and Web3</a><a href="cloud-devops.html">Cloud and DevOps</a><a href="linux-server-administration.html">Linux servers</a><a href="qa-testing.html">QA and testing</a><a href="app-maintenance-support.html">App maintenance</a><a href="farm-management-software.html">Farm management software</a><a href="tree-service-estimating-app.html">Tree service estimating apps</a></p></div>
 <div class="base"><span>&copy; 2014&ndash;2026 ZAWN Technologies</span><span><a href="privacy.html">Privacy policy</a> &nbsp; <a href="terms.html">Terms</a></span></div>
 </div></footer>
-<script src="assets/main.js?v=20261207maint" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="assets/main.js?v=20261207speed" defer></script>
 <script>
 (function(){
 var c=document.getElementById('zt-check');if(!c)return;var ar=c.getAttribute('data-lang')==='ar';
@@ -127,7 +126,7 @@ var xml='<?xml version="1.0" encoding="UTF-8"?>\n<Invoice xmlns="urn:oasis:names
 var r=b.querySelector('.zt-res');r.hidden=false;
 b.querySelector('.zt-dl').innerHTML='<dt>Invoice</dt><dd>'+id+' (simplified, demo)</dd><dt>VAT 15%</dt><dd>SAR '+tax.toFixed(2)+'</dd><dt>Total</dt><dd>SAR '+tot.toFixed(2)+'</dd>';
 b.querySelector('.zt-tlv').textContent=payload;b.querySelector('.zt-xml').textContent=xml;
-var q=b.querySelector('.zt-qr');q.innerHTML='';if(window.QRCode)new QRCode(q,{text:payload,width:150,height:150});
+var q=b.querySelector('.zt-qr');q.innerHTML='';var mk=function(){new QRCode(q,{text:payload,width:150,height:150})};if(window.QRCode)mk();else{var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';s.onload=mk;document.head.appendChild(s)}
 try{var h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(xml));b.querySelector('.zt-hash').textContent='Demo SHA-256 hash of this XML (Phase 2 chains each invoice to the previous one by hash): '+b64(new Uint8Array(h))}catch(e){}
 });
 })();
