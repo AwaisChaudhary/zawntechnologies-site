@@ -680,3 +680,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: see DEMAND.md B85/B86 (Acquaint Laravel upgrade cost, Upwork Laravel upgrade service, cost-to-hire guides; Fiverr/Clutch/Elementor WordPress cost guides; WordPress 7.0 PHP guides from make.wordpress.org and hosts).
 - Checks: JSON-LD parses, no duplicate ids, internal links resolve, Playwright 1280/390 no errors and no overflow. sitemap lastmod 2026-12-08.
 - IndexNow pending https://www.zawntechnologies.com/php-laravel-development.html https://www.zawntechnologies.com/wordpress-development.html
+
+## 2026-12-09 run 1 (improvement run, no new page)
+- shopify-development.html: quick answer, cost table at $50/h (7 job types), new H2 'Shopify Scripts have ended: moving discounts and checkout rules to Shopify Functions' (official dates 15 Apr / 30 Jun 2026, replacement table, 5-step flow diagram), +3 FAQs (JSON-LD), 24h quote form (data-lead shopify_page), new title/meta. Why: buyers search Shopify developer cost and Scripts-to-Functions help; page had no table, diagram or form.
+- ui-ux-design.html: quick answer, cost table at $50/h (6 job types), market-rate context (Upwork, Clutch) and why quotes differ, H2 #process 5-step flow diagram, +3 FAQs (JSON-LD), 24h quote form (data-lead uiux_page), new title/meta.
+- Demand evidence: see DEMAND.md B87, B88 (SERPs 9 Dec).
+- sitemap lastmod 2026-12-09 for both. Checks: JSON-LD parses, 1280/390 render, no page errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/shopify-development.html https://www.zawntechnologies.com/ui-ux-design.html
