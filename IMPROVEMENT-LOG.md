@@ -672,3 +672,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: see DEMAND.md B83/B84 (SERPs 8 Dec).
 - Checks: JSON-LD parses, 1280/390 render with no errors or overflow. sitemap lastmod 2026-12-08.
 - IndexNow pending https://www.zawntechnologies.com/nextjs-react-development.html https://www.zawntechnologies.com/python-development.html
+
+## 2026-12-08 run 4 (site improvement)
+- php-laravel-development.html: quick answer, #cost table ($50/h), #upgrade section (PHP 8.2 end of life 31 Dec 2026, Laravel 10-13 support table, Laravel 13 needs PHP 8.3, 5-step upgrade flow, what Laravel 13 adds), +3 FAQs (HTML + FAQPage JSON-LD), quote form (laravel_page), new title/description, Related reading link.
+- wordpress-development.html: quick answer, #cost table ($50/h), #wordpress-7 section (WordPress 7.0 released 20 May 2026, PHP 7.4 minimum / 8.3 recommended, what changed, PHP 8.2 end of life, 5-step staging update flow), +3 FAQs, quote form (wordpress_page), new title/description; fixed hours that did not match prices (84-156 h -> 80-160 h for $4,000-$8,000; 168-312 -> 170-310).
+- Why: both pages were ~1,260 words with no cost table or quote form; PHP 8.2 security support ends in 3 weeks and buyers search Laravel upgrade cost / WordPress 7.0 PHP requirements now. Improves existing pages (no new page).
+- Demand evidence: see DEMAND.md B85/B86 (Acquaint Laravel upgrade cost, Upwork Laravel upgrade service, cost-to-hire guides; Fiverr/Clutch/Elementor WordPress cost guides; WordPress 7.0 PHP guides from make.wordpress.org and hosts).
+- Checks: JSON-LD parses, no duplicate ids, internal links resolve, Playwright 1280/390 no errors and no overflow. sitemap lastmod 2026-12-08.
+- IndexNow pending https://www.zawntechnologies.com/php-laravel-development.html https://www.zawntechnologies.com/wordpress-development.html
