@@ -664,3 +664,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why / demand evidence: 8 Dec SERP 'hire QA automation engineers Playwright test automation services cost' = DevIQA Playwright cost breakdown, Upwork test-automation hire pages, Flexiple, Leanware, Bacancy, lemon.io hire-Playwright pages, ThinkSys in-house vs outsource; 8 Dec SERP 'embedded firmware development cost hire firmware developer ESP32 STM32' = Upwork/Freelancer/Fiverr hire firmware, ESP32, STM32, embedded C pages and gigs, SunTec hire firmware engineers. CRA dates checked against EU Commission (11 Sep 2026 news), CMS, Skadden, PwC.
 - No CSS/JS change. Sitemap lastmod 2026-12-08 for both pages. Checks: JSON-LD parses, visible FAQs = JSON-LD (9/9 each), internal links resolve, Playwright 1280/390 no page errors, no horizontal overflow.
 - IndexNow pending https://www.zawntechnologies.com/qa-testing.html https://www.zawntechnologies.com/embedded-firmware-development.html
+
+## 2026-12-08 run 3 (improvement run, no new page)
+- nextjs-react-development.html: quick answer, cost table at $50/h (#cost), Pages Router to App Router section (#app-router) with 5-step flow diagram and what-changes table, +3 FAQs (visible + FAQPage JSON-LD), quote form (#quote, data-lead nextjs_page), aside CTA to #quote, new title/meta.
+- python-development.html: quick answer, cost table (#cost), Django vs FastAPI vs Flask table (#frameworks), Python 3.10 end-of-life upgrade section (#upgrade) with version table and 5-step flow, +3 FAQs (visible + JSON-LD), quote form (#quote, data-lead python_page), aside CTA to #quote, new title/meta.
+- Why: both were thin (~920-980 words) with no cost table or quote form; buyers search 'hire <tech> developer cost' and Python 3.10 EOL / App Router migration are time-sensitive upgrade jobs we can quote.
+- Demand evidence: see DEMAND.md B83/B84 (SERPs 8 Dec).
+- Checks: JSON-LD parses, 1280/390 render with no errors or overflow. sitemap lastmod 2026-12-08.
+- IndexNow pending https://www.zawntechnologies.com/nextjs-react-development.html https://www.zawntechnologies.com/python-development.html
