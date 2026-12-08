@@ -346,19 +346,30 @@
     });
     document.addEventListener("pointerdown", function () { vc.style.filter = "drop-shadow(0 0 12px rgba(255,61,71,1))"; });
     document.addEventListener("pointerup", function () { vc.style.filter = ""; });
-    (function follow() {
+    /* runs only while the box is still moving towards its target, then sleeps (9 Dec speed fix) */
+    var fraf = null, lw = 0, lh = 0;
+    function follow() {
+      fraf = null;
       var tx, ty, tw, th;
       if (lockEl && document.contains(lockEl)) {
         var r = lockEl.getBoundingClientRect(), p = 6;
         tx = r.left - p; ty = r.top - p; tw = r.width + p * 2; th = r.height + p * 2;
       } else { tw = th = 28; tx = mouse.x - 14; ty = mouse.y - 14; }
-      box.x += (tx - box.x) * 0.22; box.y += (ty - box.y) * 0.22;
-      box.w += (tw - box.w) * 0.22; box.h += (th - box.h) * 0.22;
+      var k = 0.35;
+      box.x += (tx - box.x) * k; box.y += (ty - box.y) * k;
+      box.w += (tw - box.w) * k; box.h += (th - box.h) * k;
       vc.style.transform = "translate(" + box.x.toFixed(1) + "px," + box.y.toFixed(1) + "px)";
-      vc.style.width = box.w.toFixed(1) + "px"; vc.style.height = box.h.toFixed(1) + "px";
+      if (Math.abs(box.w - lw) > 0.4 || Math.abs(box.h - lh) > 0.4) {
+        lw = box.w; lh = box.h; vc.style.width = lw.toFixed(1) + "px"; vc.style.height = lh.toFixed(1) + "px";
+      }
       vc.classList.toggle("on", mouse.active);
-      requestAnimationFrame(follow);
-    })();
+      if (Math.abs(tx - box.x) + Math.abs(ty - box.y) + Math.abs(tw - box.w) + Math.abs(th - box.h) > 0.6) wake();
+    }
+    function wake() { if (!fraf && !document.hidden) fraf = requestAnimationFrame(follow); }
+    window.addEventListener("pointermove", wake, { passive: true });
+    document.addEventListener("pointerover", wake);
+    document.addEventListener("pointerleave", wake);
+    window.addEventListener("scroll", function () { if (lockEl) wake(); }, { passive: true });
     // hide over the hero canvas, where the field draws its own lock box
     var fieldEl = document.getElementById("field");
     if (fieldEl) {

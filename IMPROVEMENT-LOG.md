@@ -693,3 +693,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Fixed: nothing needed.
 - Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links (served by the app server). Canonicals/hreflang use the site's .html URLs consistently with sitemap (by design for this hand-written site). Still NEEDS AWAIS: real screenshots for the 28 portfolio projects + 6 case-study galleries (see 7 Dec AUDIT).
 - Checks: Playwright 390px / and /shopify-development (changed in run 1 today): no page errors, no horizontal overflow.
+
+## 2026-12-09 SPEED (Awais: "ZAWN site is still slow, fix speed")
+- Measured live: PageSpeed mobile 95 (FCP 0.9 s, LCP 2.9 s = hero H1), desktop 99; LiteSpeed + brotli + 7-day cache already fine. Slowness was runtime jank, not download size.
+- Vision cursor (all pages): its requestAnimationFrame loop ran every frame forever and forced a layout read/write each frame; now it only runs while the box is moving and sleeps when idle (idle frames on /work and /services: 0). Snappier follow (0.22 -> 0.35).
+- Hero/page-head entrance: removed the filter:blur from the "rise" animation, shortened word stagger 70->35 ms and durations (local LCP 724 ms mobile / 308 ms desktop).
+- Removed backdrop-filter blur over the animated tracker canvas caption and on every portfolio thumb label (.pf-cat); header blur 18px+saturate -> 12px.
+- Portfolio thumbs: new thumb-480.webp for 37 projects (1,512 KB -> 482 KB) with srcset/sizes on all pages; cache-bust v=20261209speed on style.css, portfolio.css, main.js (189 pages).
+- Checks: node --check; Playwright /, /work, /services at 390 + 1280: no errors, no overflow.
