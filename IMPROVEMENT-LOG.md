@@ -687,3 +687,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: see DEMAND.md B87, B88 (SERPs 9 Dec).
 - sitemap lastmod 2026-12-09 for both. Checks: JSON-LD parses, 1280/390 render, no page errors, no overflow.
 - IndexNow pending https://www.zawntechnologies.com/shopify-development.html https://www.zawntechnologies.com/ui-ux-design.html
+
+## 2026-12-09 AUDIT (daily technical SEO pass, 04:30 PKT)
+- Found (seo_audit.py + extended checks, 189 files / 127 indexable, sitemap 127 URLs): 0 new issues. No duplicate titles/descriptions, no titles over 60, no pages with fewer than 3 internal links in, no images missing alt/width/height, FAQPage JSON-LD questions all visible, BreadcrumbList on every indexable page except home, robots.txt + sitemap.xml valid, no noindex on a sitemap URL, canonicals clean and on the right host, no broken internal links (incl. subfolders). hreflang en/ar pair on /zatca-e-invoicing-integration is reciprocal with x-default.
+- Fixed: nothing needed.
+- Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links (served by the app server). Canonicals/hreflang use the site's .html URLs consistently with sitemap (by design for this hand-written site). Still NEEDS AWAIS: real screenshots for the 28 portfolio projects + 6 case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px / and /shopify-development (changed in run 1 today): no page errors, no horizontal overflow.
