@@ -715,3 +715,12 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: see DEMAND.md B91, B92 (SERPs 9 Dec).
 - No CSS/JS change. sitemap lastmod 2026-12-09 for the 3 pages. Checks: JSON-LD parses, visible FAQs = JSON-LD, no duplicate ids, internal links resolve, Playwright 1280/390 no page errors, no overflow.
 - IndexNow pending https://www.zawntechnologies.com/microservices-development.html https://www.zawntechnologies.com/ai-chatbot-development.html https://www.zawntechnologies.com/ai-agent-development.html
+
+## 2026-12-09 run 4 (improvement run, no new page)
+- voice-ai-development.html: H2 #how-it-works 5-step call loop diagram; H3 #cost-per-minute (Vapi/Retell advertised vs real all-in $0.10-0.31/min from Fora Soft + CloudTalk, monthly bill table by call volume, when a custom pipeline pays off, Upwork market rates); existing cost H3 gets id="cost"; +3 FAQs (visible + JSON-LD); title/meta 'AI Voice Agent Development & Cost per Minute'.
+- flutter-app-development.html: H2 #flutterflow 'Hire a FlutterFlow developer: fix, extend or move to Flutter code' (situation table, 5-step migration flow, hours table at $50/h, market rates); +3 FAQs (visible + JSON-LD); FlutterFlow tag; title/meta 'Hire Flutter & FlutterFlow Developers: Cost'.
+- Internal links: ai-receptionist #cost -> voice #cost-per-minute; mvp-development -> flutter #flutterflow.
+- Why: both answer buying-intent searches with real numbers (cost per minute, FlutterFlow migration hours) that the pages lacked; FlutterFlow had zero coverage.
+- Demand evidence: see DEMAND.md B93, B94 (SERPs 9 Dec).
+- No CSS/JS change. sitemap lastmod 2026-12-09 for 4 pages. Checks: JSON-LD parses, no duplicate ids, internal links resolve, Playwright 1280/390 no page errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/voice-ai-development.html https://www.zawntechnologies.com/flutter-app-development.html https://www.zawntechnologies.com/ai-receptionist.html https://www.zawntechnologies.com/mvp-development.html
