@@ -67,6 +67,7 @@
 <tr><td>Microsoft Agent Framework</td><td>Teams on Azure and .NET (it succeeds AutoGen and Semantic Kernel)</td><td>Best fit inside the Microsoft stack</td></tr>
 <tr><td>Plain code, no framework</td><td>One clear workflow with a few tools, where you want the least to maintain</td><td>You build tracing, retries and approval steps yourself</td></tr></tbody></table>
 <p>For many business agents we start with plain code or a light SDK, and move to LangGraph when the workflow needs durable state and human approval in the middle. We also build <strong>MCP servers</strong> (Model Context Protocol) so assistants such as Claude or ChatGPT can use your systems through a small, permissioned set of tools. See <a href="mcp-server-development.html">MCP server development</a> for how we design, secure and price them.</p>
+<p><strong>Agent built on the OpenAI Assistants API?</strong> That API was shut down on 26 August 2026, so agents using Assistants, Threads and Runs need moving to the Responses API (or to one of the SDKs above). See the <a href="ai-llm-integration.html#assistants-migration">Assistants API migration steps</a>; a typical move is 16 to 60 hours.</p>
 
 <h2>AI agent development cost at $50/hour</h2>
 <p>Planning ranges for a single business. Your quote depends on how many tools the agent uses, how clean your data is and how strict the accuracy needs are. Try the <a href="ai-agent-cost-calculator.html">AI agent cost calculator</a> for your own range and monthly running cost.</p>

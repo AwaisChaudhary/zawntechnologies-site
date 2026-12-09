@@ -708,3 +708,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: see DEMAND.md B89, B90 (SERPs 9 Dec).
 - sitemap lastmod 2026-12-09 for both. Checks: JSON-LD parses, no duplicate ids, internal links resolve, Playwright 1280/390 no page errors, no overflow.
 - IndexNow pending https://www.zawntechnologies.com/cloud-devops.html https://www.zawntechnologies.com/ai-llm-integration.html
+
+## 2026-12-09 run 3 (improvement run, no new page)
+- microservices-development.html: H2 #migration 'Monolith to microservices migration, step by step' (5-step flow diagram, stage-length table, data-ownership note), what-to-send paragraph in the Hire section, +2 FAQs (HTML + FAQPage JSON-LD), 24h quote form replacing the generic CTA (data-lead microservices_page), aside CTA to #quote, new title/og:title. Why: page had cost and hire sections but no migration walkthrough or quote form; buyers search 'monolith to microservices migration' and 'hire microservices developer cost'.
+- ai-chatbot-development.html: H2 #assistants-api for chatbots still on the retired OpenAI Assistants API (shut down 26 Aug 2026), 5-step move, 16-60 h at $50/h, link to ai-llm-integration#assistants-migration, +1 FAQ (JSON-LD). ai-agent-development.html: one paragraph linking the same migration section. Why: chatbots built on Assistants now fail; adds internal links into the new migration section.
+- Demand evidence: see DEMAND.md B91, B92 (SERPs 9 Dec).
+- No CSS/JS change. sitemap lastmod 2026-12-09 for the 3 pages. Checks: JSON-LD parses, visible FAQs = JSON-LD, no duplicate ids, internal links resolve, Playwright 1280/390 no page errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/microservices-development.html https://www.zawntechnologies.com/ai-chatbot-development.html https://www.zawntechnologies.com/ai-agent-development.html
