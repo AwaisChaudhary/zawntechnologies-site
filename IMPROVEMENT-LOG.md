@@ -701,3 +701,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Removed backdrop-filter blur over the animated tracker canvas caption and on every portfolio thumb label (.pf-cat); header blur 18px+saturate -> 12px.
 - Portfolio thumbs: new thumb-480.webp for 37 projects (1,512 KB -> 482 KB) with srcset/sizes on all pages; cache-bust v=20261209speed on style.css, portfolio.css, main.js (189 pages).
 - Checks: node --check; Playwright /, /work, /services at 390 + 1280: no errors, no overflow.
+
+## 2026-12-09 run 2 (improvement run, no new page)
+- cloud-devops.html: H2 #pipeline 5-step CI/CD flow diagram, H2 #hire 'Hire DevOps engineers' (market rates from Upwork and Fiverr for context, our $50/h, what to send, 6-point what-to-check), +3 FAQs (HTML + FAQPage JSON-LD), 24h quote form (data-lead devops_page), new title/meta. Why: page had a cost table but no diagram, hire section or quote form; 'hire DevOps engineer cost' SERP is all cost guides and marketplaces.
+- ai-llm-integration.html: quick answer, H2 #cost LLM integration table at $50/h, H2 #assistants-migration (OpenAI Assistants API shut down 26 Aug 2026; old-to-new mapping table; 5-step migration flow; history caveat), H2 #hire 'Hire LLM developers', +3 FAQs (JSON-LD), 24h quote form (data-lead llm_page), new title/meta. Why: apps still on the Assistants API now fail; buyers search for migration help and LLM integration cost.
+- Demand evidence: see DEMAND.md B89, B90 (SERPs 9 Dec).
+- sitemap lastmod 2026-12-09 for both. Checks: JSON-LD parses, no duplicate ids, internal links resolve, Playwright 1280/390 no page errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/cloud-devops.html https://www.zawntechnologies.com/ai-llm-integration.html
