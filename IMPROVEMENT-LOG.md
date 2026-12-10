@@ -736,3 +736,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Fixed: nothing needed.
 - Remaining / acceptable: /app/receptionist, /app/campground, /app/hoa demo/signup links (served by the app server). Canonicals/hreflang use the site's .html URLs consistently with sitemap (by design for this hand-written site). Still NEEDS AWAIS: real screenshots for the 28 portfolio projects + 6 case-study galleries (see 7 Dec AUDIT).
 - Checks: Playwright 390px / and /cloud-devops (changed yesterday): no page errors, no horizontal overflow.
+
+## 2026-12-10 run 2 (improvement run)
+- nodejs-development.html: H2 #upgrade (Node.js 20 EOL 30 Apr 2026, version status table 18-26, Node 27 yearly release model, 5-step upgrade flow), upgrade row in cost table, what-to-send + market rate note, +3 FAQs (HTML + FAQPage JSON-LD), 24h quote form (nodejs_page), aside CTA to #quote, new title/meta. Why: buying-intent 'hire Node.js developers' + Node 20 EOL upgrade demand; page had no quote form.
+- mvp-development.html: H2 #ai-built 'Built your MVP with Lovable, Bolt or Cursor? We make it production-ready' (problem table, 5-step takeover flow, honest $50/h ranges), +3 FAQs, quote form (mvp_page), new title/meta. Linked from nextjs-react-development and bubble-development Related services. Why: very strong 2026 demand for fixing vibe-coded apps (20 Fiverr gigs on one SERP), nothing on the site covered it.
+- Demand evidence: see DEMAND.md B97, B98. sitemap lastmod updated for 4 pages. Checks: JSON-LD parses, internal links resolve, no page errors or overflow at 1280/390.
+- IndexNow pending https://www.zawntechnologies.com/nodejs-development.html https://www.zawntechnologies.com/mvp-development.html
