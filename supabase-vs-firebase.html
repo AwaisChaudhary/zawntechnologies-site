@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090D">
+<title>Supabase vs Firebase for SaaS and Apps (2026) | ZAWN</title>
+<meta name="description" content="Supabase vs Firebase in 2026: data model, Row Level Security vs rules, offline and real-time, pricing shape, lock-in, and build or migration costs at $50/hour.">
+<link rel="canonical" href="https://www.zawntechnologies.com/supabase-vs-firebase.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Supabase vs Firebase for SaaS and Apps (2026) | ZAWN">
+<meta property="og:description" content="Supabase vs Firebase in 2026: data model, Row Level Security vs rules, offline and real-time, pricing shape, lock-in, and build or migration costs at $50/hour.">
+<meta property="og:url" content="https://www.zawntechnologies.com/supabase-vs-firebase.html">
+<meta property="og:site_name" content="ZAWN Technologies">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"%3E%3Crect width="32" height="32" rx="8" fill="%2308090D"/%3E%3Cpath d="M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6" fill="none" stroke="%23F3F4F7" stroke-width="2.5"/%3E%3Ccircle cx="16" cy="16" r="4.5" fill="%23FF3D47"/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.zawntechnologies.com/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"><noscript><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript></noscript>
+<link rel="stylesheet" href="assets/style.css?v=20261209speed">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.zawntechnologies.com/#org", "name": "ZAWN Technologies", "url": "https://www.zawntechnologies.com/", "logo": "https://www.zawntechnologies.com/assets/logo.svg", "foundingDate": "2014", "email": "hello@zawntechnologies.com", "founder": {"@type": "Person", "name": "Awais Chaudhry", "jobTitle": "Founder and CEO", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Lancaster University"}, {"@type": "CollegeOrUniversity", "name": "COMSATS Institute of Information Technology"}], "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry"]}, "numberOfEmployees": {"@type": "QuantitativeValue", "value": 25}, "knowsAbout": ["Artificial intelligence", "AI chatbots", "Computer vision", "Mobile app development", "Flutter", "Web development", "SaaS", "IoT", "Embedded systems", "Unity"], "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"}, "sameAs": ["https://www.freelancer.com/u/AwaisChaudhry", "https://clutch.co/profile/zawn-technologies", "https://www.goodfirms.co/company/zawn-technologies", "https://contra.com/awais_karamat_nfj1a6m1", "https://www.upwork.com/agencies/1387448656505974784/", "https://www.upwork.com/freelancers/muhammadawaiskaramat", "https://www.fiverr.com/awaisch540"], "description": "Software engineering company building AI, computer vision, mobile, web, Unity and IoT software for clients worldwide since 2014."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zawntechnologies.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.zawntechnologies.com/services.html"}, {"@type": "ListItem", "position": 3, "name": "Web and SaaS development", "item": "https://www.zawntechnologies.com/web-saas-development.html"}, {"@type": "ListItem", "position": 4, "name": "Supabase vs Firebase", "item": "https://www.zawntechnologies.com/supabase-vs-firebase.html"}]}, {"@type": "TechArticle", "headline": "Supabase vs Firebase for a SaaS or app back end", "description": "Supabase vs Firebase in 2026: data model, Row Level Security vs rules, offline and real-time, pricing shape, lock-in, and build or migration costs at $50/hour.", "url": "https://www.zawntechnologies.com/supabase-vs-firebase.html", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "author": {"@id": "https://www.zawntechnologies.com/#org"}, "publisher": {"@id": "https://www.zawntechnologies.com/#org"}, "about": ["Supabase", "Firebase", "Web and SaaS development"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Supabase better than Firebase?", "acceptedAnswer": {"@type": "Answer", "text": "Not overall. Supabase is usually the better base for SaaS products with relational data, reports and permissions, because it is PostgreSQL. Firebase is usually better for offline-first mobile apps with simple live data. Pick the one whose data model matches your product."}}, {"@type": "Question", "name": "Is Supabase cheaper than Firebase?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how your app reads data. Supabase cost grows mostly with database size and compute; Firestore charges per document read, write and delete, so read-heavy screens cost more as users grow. For an MVP both are cheap; the engineering hours cost far more than either bill."}}, {"@type": "Question", "name": "Can you migrate my app from Firebase to Supabase?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We map collections to tables, import Auth users with their password hashes, rewrite Security Rules as RLS policies, replace Cloud Functions and run both side by side before switching. A small app is usually 60 to 150 hours ($3,000 to $7,500) at $50 per hour."}}, {"@type": "Question", "name": "Is Supabase secure enough for production?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if Row Level Security is enabled and tested on every table the browser can reach and the service-role key never leaves your server. Most Supabase data leaks come from missing or wrong policies, not from the platform."}}, {"@type": "Question", "name": "Can Firebase use SQL now?", "acceptedAnswer": {"@type": "Answer", "text": "Firebase Data Connect lets a Firebase app use PostgreSQL through Google Cloud SQL. It is newer and less widely used than Firestore or Supabase, so check that its features cover your case before you build on it."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8QFZRL758B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8QFZRL758B');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<nav class="nav" aria-label="Main"><a href="services.html" aria-current=page>Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a class="btn btn-primary" href="contact.html">Start a project</a></nav>
+<details class="menu"><summary>Menu</summary><div class="menu-panel"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div></details>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / <a href="web-saas-development.html">Web and SaaS development</a> / Supabase vs Firebase</nav>
+<h1>Supabase vs Firebase for a SaaS or app back end</h1><p class="lede">An engineer's comparison for founders choosing a back end in 2026: the data model, security, offline and real-time behaviour, pricing shape, lock-in, and what it costs at $50/hour to build on each or move between them.</p></div></section>
+<div class="wrap content">
+<article class="prose">
+<h2>The short answer</h2>
+<p>Choose by the shape of your data and your app, not by which one is trending.</p>
+<ul>
+<li><strong>Supabase</strong> suits most B2B SaaS products: users, teams, subscriptions, invoices, reports and permissions are relational data, and Supabase gives you a full PostgreSQL database with SQL, joins, foreign keys and Row Level Security.</li>
+<li><strong>Firebase</strong> suits mobile-first apps that must work offline and sync live: chat, field-work, fitness or delivery apps where the phone keeps working without signal and catches up later. Its SDKs, push notifications, Crashlytics and Analytics are hard to beat on Android and iOS.</li>
+<li><strong>Either works</strong> for a small MVP. What matters more is that the security rules are written and tested before launch, which is where most AI-built apps fail.</li>
+</ul>
+
+<h2>Side-by-side comparison</h2>
+<table><thead><tr><th></th><th>Supabase</th><th>Firebase</th></tr></thead><tbody>
+<tr><td>Database</td><td>PostgreSQL: tables, SQL, joins, transactions, extensions such as pgvector</td><td>Firestore (document database); Data Connect adds PostgreSQL through Google Cloud SQL</td></tr>
+<tr><td>Queries</td><td>Anything SQL can do, plus views and database functions</td><td>Simple queries per collection; joins and reports are done in code or by duplicating data</td></tr>
+<tr><td>Security</td><td>Row Level Security policies in the database, using the signed-in user's id</td><td>Security Rules in a separate rules file; the Admin SDK on a server bypasses them</td></tr>
+<tr><td>Authentication</td><td>Email, magic links, phone and common OAuth providers; SAML on paid plans</td><td>Email, phone and a wide set of providers; mature mobile SDKs</td></tr>
+<tr><td>Real-time</td><td>Database change streams, Broadcast and Presence channels; needs some setup</td><td>Built into Firestore listeners, with automatic syncing</td></tr>
+<tr><td>Offline</td><td>No offline cache in the SDK; you build it in the app if you need it</td><td>Offline cache and sync built into the mobile and web SDKs</td></tr>
+<tr><td>Server code</td><td>Edge Functions (Deno, TypeScript) and database functions</td><td>Cloud Functions (Node.js, Python)</td></tr>
+<tr><td>Pricing shape</td><td>Free tier, then a Pro plan from $25 a month per organisation plus usage (compute size, storage, bandwidth)</td><td>Free Spark plan, then pay-as-you-go Blaze; Firestore bills per document read, write and delete</td></tr>
+<tr><td>Self-hosting and lock-in</td><td>Open-source stack you can self-host; the data is standard PostgreSQL you can dump and move</td><td>Google-hosted only; Firestore data and rules must be reshaped to move elsewhere</td></tr>
+</tbody></table>
+<p class="small">Plans, quotas and prices change often. Check <a href="https://supabase.com/pricing" rel="noopener" target="_blank">Supabase pricing</a> and <a href="https://firebase.google.com/pricing" rel="noopener" target="_blank">Firebase pricing</a> before you commit.</p>
+
+<h2>How the choice usually goes</h2>
+<ol class="flow" style="--n:4" aria-label="Choosing between Supabase and Firebase, in four questions">
+<li><b>Relational data?</b>Teams, roles, billing, reports and admin screens: start with Supabase</li>
+<li><b>Offline mobile?</b>The app must work without signal and sync later: start with Firebase</li>
+<li class="hot"><b>Heavy reads?</b>Feeds or dashboards reading many documents per screen: model Firestore costs first</li>
+<li><b>Must own the stack?</b>Self-hosting, data residency or an exit plan: Supabase or plain PostgreSQL</li>
+</ol>
+<p class="flow-note">Most of the SaaS projects we are asked to quote fit Supabase or plain PostgreSQL. We recommend Firebase when offline mobile behaviour or Google's mobile tooling clearly outweighs SQL.</p>
+
+<h2>Cost: the bill is shaped differently</h2>
+<p>Supabase bills mainly for the size of the database server and storage, so cost grows with data and compute, not with each request. Firebase bills Firestore per operation: a screen that lists 50 documents costs 50 reads every time it loads. Using the published Blaze prices of about $0.06 per 100,000 reads and $0.18 per 100,000 writes, a dashboard that 2,000 users open 10 times a day, reading 50 documents each time, is about 30 million reads a month, or roughly $18 in reads alone. The same pattern with a feed that reads 500 documents per load is ten times that. Neither bill is large for an MVP; the difference is that Firestore cost follows your screen design, so it needs watching as you grow.</p>
+<p>The bigger cost on either platform is engineering time. Planning ranges at $50/hour:</p>
+<table><thead><tr><th>Project</th><th>Typical hours</th><th>Typical cost</th></tr></thead><tbody>
+<tr><td>Review of an existing Supabase or Firebase back end (rules or RLS, keys, indexes, costs)</td><td>6&ndash;16 h</td><td>$300&ndash;$800</td></tr>
+<tr><td>Fix security: write and test RLS policies or Security Rules for every table or collection</td><td>15&ndash;50 h</td><td>$750&ndash;$2,500</td></tr>
+<tr><td>New SaaS back end on Supabase: schema, RLS, auth, Stripe webhooks, Edge Functions</td><td>60&ndash;160 h</td><td>$3,000&ndash;$8,000</td></tr>
+<tr><td>New mobile back end on Firebase: Firestore model, rules, auth, Cloud Functions, push</td><td>50&ndash;140 h</td><td>$2,500&ndash;$7,000</td></tr>
+<tr><td>Move a small Firebase app to Supabase (data, auth users, rules to RLS, app code)</td><td>60&ndash;150 h</td><td>$3,000&ndash;$7,500</td></tr>
+<tr><td>Move a mid-size Firebase app with Cloud Functions and live features</td><td>150&ndash;400 h</td><td>$7,500&ndash;$20,000</td></tr>
+</tbody></table>
+<p>The first three rows match the <a href="web-saas-development.html#supabase">Supabase developer section</a> on our SaaS page. For a whole-app estimate, use the <a href="app-cost-calculator.html">app cost calculator</a>.</p>
+
+<h2>When Supabase is the right base</h2>
+<ul>
+<li>Your product has accounts, teams, roles, plans and records that point at each other.</li>
+<li>You need reports, exports, search or admin screens that are natural in SQL.</li>
+<li>You want AI features on your own data: pgvector keeps embeddings next to the rows they describe.</li>
+<li>You may want to self-host later, or move to any managed PostgreSQL host without a rewrite.</li>
+</ul>
+<p>Watch out for: Row Level Security must be enabled and tested on every table exposed to the browser; only the public (anon or publishable) key belongs in front-end code, never the service-role key; and free projects can be paused when inactive, so production apps belong on a paid plan.</p>
+
+<h2>When Firebase is the right base</h2>
+<ul>
+<li>A mobile app that must keep working offline and sync when the signal returns.</li>
+<li>Live, simple data such as chat messages, presence or delivery status.</li>
+<li>You want push notifications, Crashlytics, Remote Config and Analytics from one console. See our <a href="flutter-app-development.html">Flutter</a> and <a href="react-native-development.html">React Native</a> pages.</li>
+</ul>
+<p>Watch out for: Security Rules left in test mode (open to anyone), data duplicated across collections that drifts out of sync, and per-read costs from screens that load more documents than they show.</p>
+
+<h2>Moving from Firebase to Supabase, or back</h2>
+<ol>
+<li><strong>Map the data.</strong> Turn each Firestore collection into tables, decide what becomes a foreign key and what stays as JSON.</li>
+<li><strong>Move users.</strong> Export Firebase Auth users with their password hashes and import them so people keep their logins; plan for social logins to be reconnected.</li>
+<li><strong>Rewrite security.</strong> Translate every Security Rule into RLS policies and test them with real user roles.</li>
+<li><strong>Replace server code.</strong> Cloud Functions become Edge Functions, database functions or a small API service.</li>
+<li><strong>Switch over.</strong> Copy data, run both in parallel for a short window, then cut over with a rollback plan.</li>
+</ol>
+<p>Moving the other way is rarer and usually harder, because relational data has to be flattened into documents. If you only need SQL reports on Firebase data, exporting to BigQuery or adding Data Connect can be cheaper than a full move.</p>
+
+<h2>Built with Lovable, Bolt or Cursor?</h2>
+<p>Many AI-built apps ship on Supabase or Firebase with the database open to anyone who reads the front-end code. Before you launch, have someone check RLS or Security Rules, keys, payments and authorisation on every route. Our <a href="web-saas-development.html#ai-built-audit">AI-built SaaS security check</a> and <a href="mvp-development.html#ai-built">MVP clean-up service</a> cover this.</p>
+
+<h2>Questions clients ask</h2><div class="faq">
+<details><summary>Is Supabase better than Firebase?</summary><p>Not overall. Supabase is usually the better base for SaaS products with relational data, reports and permissions, because it is PostgreSQL. Firebase is usually better for offline-first mobile apps with simple live data. Pick the one whose data model matches your product.</p></details>
+<details><summary>Is Supabase cheaper than Firebase?</summary><p>It depends on how your app reads data. Supabase cost grows mostly with database size and compute; Firestore charges per document read, write and delete, so read-heavy screens cost more as users grow. For an MVP both are cheap; the engineering hours cost far more than either bill.</p></details>
+<details><summary>Can you migrate my app from Firebase to Supabase?</summary><p>Yes. We map collections to tables, import Auth users with their password hashes, rewrite Security Rules as RLS policies, replace Cloud Functions and run both side by side before switching. A small app is usually 60 to 150 hours ($3,000 to $7,500) at $50 per hour.</p></details>
+<details><summary>Is Supabase secure enough for production?</summary><p>Yes, if Row Level Security is enabled and tested on every table the browser can reach and the service-role key never leaves your server. Most Supabase data leaks come from missing or wrong policies, not from the platform.</p></details>
+<details><summary>Can Firebase use SQL now?</summary><p>Firebase Data Connect lets a Firebase app use PostgreSQL through Google Cloud SQL. It is newer and less widely used than Firestore or Supabase, so check that its features cover your case before you build on it.</p></details>
+</div>
+</article>
+<aside class="aside">
+<div class="box"><h3>Talk to an engineer</h3><p class="small">Tell us what your app does and which back end you use, if any. Reply within one business day.</p><a class="btn btn-primary" href="contact.html">Start a project</a><p class="small c-note">Want a number first? Try the <a href="app-cost-calculator.html">app cost calculator</a>.</p></div>
+<div class="box"><h3>Tools compared</h3><ul class="tags"><li>Supabase</li><li>PostgreSQL</li><li>Row Level Security</li><li>Edge Functions</li><li>Firebase</li><li>Firestore</li><li>Cloud Functions</li><li>Data Connect</li></ul></div>
+<div class="box"><h3>Related services</h3><ul><li><a href="web-saas-development.html">Web and SaaS development</a></li><li><a href="mvp-development.html">MVP development</a></li><li><a href="flutter-app-development.html">Flutter app development</a></li><li><a href="react-native-development.html">React Native development</a></li><li><a href="mobile-app-development.html">Mobile app development</a></li><li><a href="nextjs-react-development.html">React and Next.js development</a></li></ul></div>
+</aside>
+</div>
+<section class="cta"><div class="wrap">
+<h2>Have a project that needs a reliable engineering team?</h2>
+<div><p>Tell us what you want to build. You will get a reply within one business day, with questions or a rough estimate.</p>
+<a class="btn btn-primary" href="contact.html">Start a project</a></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div class="f-brand"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#FF3D47"/></svg>ZAWN Technologies</a>
+<p>Software engineering for AI, mobile, web, games and IoT. Building for clients worldwide since 2014, from Pakistan.</p>
+<p><a href="mailto:hello@zawntechnologies.com">hello@zawntechnologies.com</a></p>
+<div class="f-hire"><h4>Hire us on</h4>
+<a class="f-fl" href="https://www.freelancer.com/affiliates/email/11081971/" rel="noopener" target="_blank"><b>Freelancer.com</b><small>Preferred Freelancer &middot; 4.9 from 356 reviews</small></a>
+<div class="f-more"><a href="https://www.upwork.com/agencies/1387448656505974784/" rel="noopener" target="_blank">Upwork agency</a><a href="https://www.upwork.com/freelancers/muhammadawaiskaramat" rel="noopener" target="_blank">Upwork profile</a><a href="https://www.fiverr.com/awaisch540" rel="noopener" target="_blank">Fiverr</a></div></div></div>
+<div><h4>AI and vision</h4><ul><li><a href="ai-llm-integration.html">AI and LLM integration</a></li><li><a href="ai-agent-development.html">AI agent development</a></li><li><a href="mcp-server-development.html">MCP server development</a></li><li><a href="ai-chatbot-development.html">AI chatbot development</a></li><li><a href="whatsapp-chatbot-development.html">WhatsApp chatbot development</a></li><li><a href="generative-ai-development.html">Generative AI development</a></li><li><a href="machine-learning-development.html">Machine learning development</a></li><li><a href="computer-vision-development.html">Computer vision development</a></li><li><a href="sports-analytics-app-development.html">Sports analytics and motion analysis</a></li><li><a href="voice-ai-development.html">Voice AI and speech apps</a></li></ul></div>
+<div><h4>Apps and software</h4><ul><li><a href="mobile-app-development.html">Mobile app development</a></li><li><a href="ios-app-development.html">iOS app development</a></li><li><a href="android-app-development.html">Android app development</a></li><li><a href="flutter-app-development.html">Flutter app development</a></li><li><a href="react-native-development.html">React Native development</a></li><li><a href="web-saas-development.html">Web and SaaS development</a></li><li><a href="nextjs-react-development.html">React and Next.js development</a></li><li><a href="website-development.html">Website design and development</a></li><li><a href="custom-business-software.html">Custom business software</a></li><li><a href="dashboard-development.html">Dashboards and business intelligence</a></li></ul></div>
+<div><h4>Engineering and automation</h4><ul><li><a href="python-development.html">Python development</a></li><li><a href="nodejs-development.html">Node.js development</a></li><li><a href="php-laravel-development.html">PHP and Laravel development</a></li><li><a href="api-integration.html">API development and integration</a></li><li><a href="microservices-development.html">Microservices development</a></li><li><a href="bot-development.html">Bot development</a></li><li><a href="trading-bot-development.html">Trading bot development</a></li><li><a href="crypto-trading-bot-development.html">Crypto trading bots</a></li><li><a href="arbitrage-bot-development.html">Crypto arbitrage bots</a></li><li><a href="mt5-expert-advisor-development.html">MT5 Expert Advisors</a></li><li><a href="telegram-discord-bot-development.html">Telegram and Discord bots</a></li><li><a href="ecommerce-automation-bots.html">Ecommerce automation bots</a></li><li><a href="iot-embedded-development.html">IoT and embedded systems</a></li><li><a href="embedded-firmware-development.html">Embedded firmware development</a></li><li><a href="raspberry-pi-development.html">Raspberry Pi and hardware prototyping</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="services.html">All 54 services</a></li><li><a href="app-cost-calculator.html">App cost calculator</a></li><li><a href="app-maintenance-cost-calculator.html">App maintenance cost calculator</a></li><li><a href="website-cost-calculator.html">Website cost calculator</a></li><li><a href="ai-chatbot-cost-calculator.html">AI chatbot cost calculator</a></li><li><a href="ai-agent-cost-calculator.html">AI agent cost calculator</a></li><li><a href="bot-cost-calculator.html">Bot cost calculator</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#reviews">Client reviews</a></li></ul></div>
+</div>
+<div class="f-all"><h4>More services</h4><p><a href="mvp-development.html">MVP development</a><a href="ui-ux-design.html">UI/UX design</a><a href="business-automation.html">Business automation</a><a href="stripe-payment-integration.html">Stripe and payments</a><a href="web-scraping-services.html">Web scraping</a><a href="shopify-development.html">Shopify</a><a href="wordpress-development.html">WordPress</a><a href="bubble-development.html">Bubble.io</a><a href="chrome-extension-development.html">Chrome extensions</a><a href="desktop-app-development.html">Desktop apps</a><a href="drupal-development.html">Drupal</a><a href="unity-game-development.html">Unity and 3D</a><a href="blockchain-web3-development.html">Blockchain and Web3</a><a href="cloud-devops.html">Cloud and DevOps</a><a href="linux-server-administration.html">Linux servers</a><a href="qa-testing.html">QA and testing</a><a href="app-maintenance-support.html">App maintenance</a><a href="farm-management-software.html">Farm management software</a><a href="tree-service-estimating-app.html">Tree service estimating apps</a></p></div>
+<div class="base"><span>&copy; 2014&ndash;2026 ZAWN Technologies</span><span><a href="privacy.html">Privacy policy</a> &nbsp; <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<script src="assets/main.js?v=20261210vc" defer></script>
+</body>
+</html>
