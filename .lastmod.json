@@ -8,32 +8,32 @@
 "2026-11-27"
 ],
 "ai-agent-cost-calculator.html": [
-"ccbee43472def77f",
-"2026-11-29"
+"6735e8f237c049f9",
+"2026-11-30"
 ],
 "ai-agent-development.html": [
-"05bdf41c2a7dd433",
-"2026-11-29"
+"4363db0bc097bd81",
+"2026-12-11"
 ],
 "ai-chatbot-cost-calculator.html": [
-"48824e49f0032e47",
-"2026-11-29"
+"62a37fafcad6b515",
+"2026-12-10"
 ],
 "ai-chatbot-development.html": [
-"b2e0ec1ef6e81524",
-"2026-11-29"
+"bd7761a8d4f73633",
+"2026-12-09"
 ],
 "ai-dental-receptionist.html": [
-"1bdf9a792a1fbd05",
-"2026-11-29"
+"0ffced293b22641d",
+"2026-12-08"
 ],
 "ai-llm-integration.html": [
-"113210dd020fa24e",
-"2026-11-29"
+"7f713605c56008c0",
+"2026-12-09"
 ],
 "ai-receptionist.html": [
-"45953f285f44b008",
-"2026-11-29"
+"fba38c40e13a00a0",
+"2026-12-09"
 ],
 "ai-trading-bot-with-claude.html": [
 "0673738a9311cb0a",
@@ -44,28 +44,36 @@
 "2026-11-29"
 ],
 "android-app-development.html": [
-"94a7bacc0878bacb",
-"2026-11-26"
+"540757bb593ec8cd",
+"2026-12-07"
 ],
 "api-integration.html": [
-"298f02f70a2495a4",
-"2026-11-27"
+"0ab4677c3ecd6d92",
+"2026-12-07"
 ],
 "app-cost-calculator.html": [
-"38b8dd7e38c51d76",
-"2026-11-27"
+"be6b071a1198453c",
+"2026-11-30"
+],
+"app-maintenance-cost-calculator.html": [
+"b3c97c26e4ec8386",
+"2026-12-07"
 ],
 "app-maintenance-support.html": [
-"d473b6cc0504d33c",
-"2026-11-24"
+"a31eb56c1e7c7fe9",
+"2026-12-07"
 ],
 "arbitrage-bot-development.html": [
-"07bcb6761cc3a6d9",
-"2026-11-28"
+"90e84d85826ac474",
+"2026-12-01"
 ],
 "blockchain-web3-development.html": [
-"280b90c3026f342a",
-"2026-11-21"
+"6305821ee29118ac",
+"2026-12-07"
+],
+"blog-ai-agents-vs-chatbots-vs-rpa.html": [
+"fddcb498326e0139",
+"2026-11-30"
 ],
 "blog-ai-chatbot-cost-2026.html": [
 "392dbfdfc647f3b5",
@@ -74,6 +82,10 @@
 "blog-app-development-cost-2026.html": [
 "cb5a44955f2c6256",
 "2026-11-25"
+],
+"blog-app-maintenance-cost-per-year.html": [
+"be96e11baa2264fc",
+"2026-12-07"
 ],
 "blog-bubble-vs-custom-code.html": [
 "af69868c443383f3",
@@ -91,8 +103,20 @@
 "91db226a15fef2b9",
 "2026-11-27"
 ],
+"blog-desktop-app-vs-web-app.html": [
+"c73a2b7b69aa4ecd",
+"2026-12-08"
+],
 "blog-discord-bot-development-cost.html": [
 "81fc723b58ad114e",
+"2026-11-29"
+],
+"blog-drupal-7-migration.html": [
+"3d7d257d2bdd53dd",
+"2026-12-06"
+],
+"blog-ecommerce-automation-bots.html": [
+"96795d76db626d1d",
 "2026-11-29"
 ],
 "blog-flutter-vs-react-native-2026.html": [
@@ -123,9 +147,17 @@
 "300319be072d7b7d",
 "2026-11-20"
 ],
+"blog-linux-server-security-checklist.html": [
+"62547507b682ff7e",
+"2026-12-07"
+],
 "blog-machine-learning-development-cost.html": [
 "558f70590af28dd5",
 "2026-11-21"
+],
+"blog-mobile-app-testing-checklist.html": [
+"33805bbef5538146",
+"2026-12-04"
 ],
 "blog-mt5-ea-prop-firm-rules.html": [
 "085ac5d241695dca",
@@ -136,12 +168,28 @@
 "2026-11-22"
 ],
 "blog-nextjs-vs-wordpress.html": [
-"fe50e8404b8d603a",
-"2026-11-26"
+"35975385499622f5",
+"2026-12-11"
+],
+"blog-ota-firmware-updates.html": [
+"de49fed1f95f8adb",
+"2026-12-10"
+],
+"blog-power-bi-vs-custom-dashboard.html": [
+"39d24befdb35f436",
+"2026-12-02"
 ],
 "blog-python-vs-nodejs-backend.html": [
 "ebcfe6ea450ab44d",
 "2026-11-24"
+],
+"blog-raspberry-pi-in-production.html": [
+"4040fe4bd482faa5",
+"2026-12-09"
+],
+"blog-shopify-vs-woocommerce.html": [
+"947765d4a5d6bd71",
+"2026-11-30"
 ],
 "blog-sports-motion-analysis-app.html": [
 "df193e90b7008e34",
@@ -159,269 +207,301 @@
 "31f4088e703f5835",
 "2026-11-27"
 ],
+"blog-ui-ux-design-mvp-process.html": [
+"dad716d9dfcaf417",
+"2026-12-05"
+],
 "blog-whatsapp-chatbot-cost-2026.html": [
 "ee1e3afe39546ba0",
 "2026-11-25"
 ],
 "blog.html": [
-"3905a6e5497dd74f",
-"2026-11-29"
+"cb5ca73e3c66a084",
+"2026-12-10"
 ],
 "bot-cost-calculator.html": [
-"19b47e5e7d720108",
-"2026-11-29"
+"40b100f88c306845",
+"2026-12-10"
 ],
 "bot-development.html": [
-"32647d87b9495ed9",
-"2026-11-29"
+"02dae2b15aae9472",
+"2026-11-30"
 ],
 "bubble-development.html": [
-"ab494958e39007b1",
-"2026-11-21"
+"51b0011b95b668e6",
+"2026-12-10"
 ],
 "business-automation.html": [
-"4e1d41e7cc0bb7d1",
-"2026-11-28"
+"f118adee9fc3c319",
+"2026-12-07"
 ],
 "campground-software.html": [
 "b41dd81b20f7e3d1",
 "2026-11-29"
 ],
 "chrome-extension-development.html": [
-"5496645500197fbc",
-"2026-11-23"
+"38c88b2b2ad56dc0",
+"2026-12-04"
 ],
 "cloud-devops.html": [
-"ae41bd3439b670d4",
-"2026-11-27"
+"48a26a983484b95c",
+"2026-12-09"
 ],
 "computer-vision-development.html": [
-"d6b08e5a99177ab5",
-"2026-11-21"
+"ffa138ce980393a2",
+"2026-12-07"
 ],
 "contact.html": [
 "49a32b73838b93c2",
 "2026-11-22"
 ],
 "crypto-trading-bot-development.html": [
-"87a2f7aea9527a02",
-"2026-11-29"
+"ee4278271cec2d30",
+"2026-12-10"
 ],
 "ctrader-cbot-development.html": [
-"cd8d544735a9cebc",
-"2026-11-28"
+"e3d073fbb737ab4b",
+"2026-12-04"
 ],
 "custom-business-software.html": [
-"55c27ddc90ee4566",
-"2026-11-29"
+"e933469d48995274",
+"2026-12-11"
 ],
 "dashboard-development.html": [
-"e8ca47eb8a37b96f",
-"2026-11-27"
+"12973b9d74202ee2",
+"2026-12-07"
 ],
 "desktop-app-development.html": [
-"7f0d4732ecbcc8da",
-"2026-11-23"
+"9ad471a569be8685",
+"2026-12-05"
 ],
 "drupal-development.html": [
-"ae34a0a37faa1337",
-"2026-11-18"
+"27537bb44c82c520",
+"2026-12-06"
 ],
 "ecommerce-automation-bots.html": [
-"2a54f3d8fdd11ee3",
-"2026-11-28"
+"baf01c03213d088c",
+"2026-12-03"
 ],
 "embedded-firmware-development.html": [
-"8712b8f2aa3c321d",
-"2026-11-29"
+"e5bc34c99ecaefc0",
+"2026-12-08"
 ],
 "farm-management-software.html": [
 "c39600881942c939",
-"2026-11-21"
+"2026-12-07"
 ],
 "flutter-app-development.html": [
-"82b95afb1813271a",
-"2026-11-29"
+"7c3cb62b9836a11e",
+"2026-12-11"
 ],
 "freqtrade-vs-hummingbot.html": [
 "77d565e2b7c0bc17",
 "2026-11-28"
 ],
 "generative-ai-development.html": [
-"c10a1b8cca4e2a62",
-"2026-11-18"
+"65b38189eb58f06a",
+"2026-12-07"
 ],
 "hoa-management-software.html": [
 "bcdff41ea032c2c4",
 "2026-11-29"
 ],
 "index.html": [
-"a97512f923667615",
-"2026-11-28"
+"345df43df1435b47",
+"2026-12-06"
 ],
 "ios-app-development.html": [
-"43333cd209e0acb0",
-"2026-11-26"
+"7cb1e40321df03eb",
+"2026-12-07"
 ],
 "iot-embedded-development.html": [
-"00a7260313cd6b3b",
-"2026-11-21"
+"f4148f71d99ca8d3",
+"2026-12-07"
 ],
 "linux-server-administration.html": [
-"65e9e851c1493713",
-"2026-11-24"
+"60adc297c30dd591",
+"2026-12-06"
 ],
 "machine-learning-development.html": [
-"b82ecfc6b4c00a6e",
-"2026-11-18"
+"0783ee2b0e868061",
+"2026-12-07"
 ],
 "mcp-server-development.html": [
-"c09d21750e2bd560",
-"2026-11-27"
+"1378186774a69aa8",
+"2026-12-10"
 ],
 "microservices-development.html": [
-"2468d711be9b9190",
-"2026-11-27"
+"0ba9b27238688ded",
+"2026-12-09"
 ],
 "mobile-app-development.html": [
-"93c7bdfe70859509",
-"2026-11-21"
+"704246ad6ea956d0",
+"2026-12-07"
 ],
 "mt5-expert-advisor-development.html": [
-"0adfb210e3cfb673",
-"2026-11-28"
+"63fbc093ee7f121d",
+"2026-12-04"
 ],
 "mvp-development.html": [
-"8269a68f5f82572e",
-"2026-11-29"
+"1e11fa0ce3281c77",
+"2026-12-11"
 ],
 "nextjs-react-development.html": [
-"9b0bbb7c9d336efd",
-"2026-11-29"
+"05096a5df6d42295",
+"2026-12-10"
 ],
 "ninjatrader-strategy-development.html": [
-"14eba36335a6d91f",
-"2026-11-28"
+"7173dfe3a887583c",
+"2026-12-04"
 ],
 "nodejs-development.html": [
-"794b9cbcc3d8742f",
-"2026-11-27"
+"10ef21468dd1d63b",
+"2026-12-10"
 ],
 "php-laravel-development.html": [
-"7fde8ffa6eef822c",
-"2026-11-26"
+"06a106253b0f4fb8",
+"2026-12-08"
 ],
 "privacy.html": [
 "ab96f397645977dc",
 "2026-11-27"
 ],
 "python-development.html": [
-"7e42d3c303ac323f",
-"2026-11-27"
+"a1d2aee5f3409788",
+"2026-12-10"
 ],
 "qa-testing.html": [
-"c4c674b41a7b0ce3",
-"2026-11-24"
+"a5e9cb6613ccfcc6",
+"2026-12-08"
 ],
 "raspberry-pi-development.html": [
-"df74e6ee4915cdb2",
-"2026-11-21"
+"1c12ab2ebd1a117d",
+"2026-12-07"
 ],
 "react-native-development.html": [
-"25c17ea2b5a2c77b",
-"2026-11-29"
+"0d3e0eb95d572992",
+"2026-12-11"
 ],
 "services.html": [
-"bc184626248d147f",
-"2026-11-29"
+"f86266b55f183ecd",
+"2026-12-04"
 ],
 "shopify-development.html": [
-"d06ebb43f842a37f",
-"2026-11-27"
+"be1df79da76dd150",
+"2026-12-11"
 ],
 "software-house-lahore.html": [
 "c781b1d6cbee3970",
 "2026-11-27"
 ],
 "sports-analytics-app-development.html": [
-"86b00297ee7da0a7",
-"2026-11-21"
+"22990ea95fdbe23d",
+"2026-12-08"
 ],
 "stripe-payment-integration.html": [
-"cb68197d5477d819",
-"2026-11-29"
+"0980d6a65f853550",
+"2026-12-07"
+],
+"supabase-vs-firebase.html": [
+"4fa7b84043745524",
+"2026-12-11"
 ],
 "telegram-discord-bot-development.html": [
-"3c0939837bcd7e9a",
-"2026-11-29"
+"4ff5d1ad5a76061a",
+"2026-12-01"
 ],
 "terms.html": [
 "057d6e4ec22ff21f",
 "2026-11-27"
 ],
 "trade-copier-development.html": [
-"55db79ce218f9ded",
-"2026-11-28"
+"6cbf4c33f12d9a50",
+"2026-12-03"
 ],
 "trading-bot-development.html": [
-"5e67f97b5b287af5",
-"2026-11-29"
+"7f3767efdb809b46",
+"2026-12-07"
 ],
 "tradingview-webhook-bot-development.html": [
-"476c3da1d2c3e97f",
-"2026-11-28"
+"55b1c99941781036",
+"2026-12-04"
 ],
 "tree-service-estimating-app.html": [
 "216113eaeb8ee924",
-"2026-11-22"
+"2026-12-07"
 ],
 "ui-ux-design.html": [
-"080b2d0d9882b7e6",
-"2026-11-26"
+"cbd89017cffea1fa",
+"2026-12-09"
 ],
 "unity-game-development.html": [
-"9c5de28c6eceb92a",
-"2026-11-22"
+"e73ab68f13efe55d",
+"2026-12-07"
 ],
 "voice-ai-development.html": [
-"acbc2a241b3d07c5",
-"2026-11-29"
+"ccb01dec6abc9a5f",
+"2026-12-10"
 ],
 "web-saas-development.html": [
-"21b882d595997171",
-"2026-11-21"
+"b5c1c00c7373f2c9",
+"2026-12-11"
 ],
 "web-scraping-services.html": [
-"cbf77d2b3f81c46b",
-"2026-11-29"
+"f6b03ca2be2c6342",
+"2026-12-03"
 ],
 "website-cost-calculator.html": [
-"105f02fb17b81d17",
-"2026-11-27"
+"1663f5a611d50394",
+"2026-11-30"
 ],
 "website-development.html": [
-"0aee4fed339925ca",
-"2026-11-23"
+"9f71afb4d845b47a",
+"2026-12-11"
 ],
 "whatsapp-chatbot-development.html": [
-"5b27ce87c05eeecc",
-"2026-11-29"
+"6cadb98513d61307",
+"2026-11-30"
 ],
 "wordpress-development.html": [
-"6a23c0202299b989",
-"2026-11-26"
+"7e1e6052b16b0af9",
+"2026-12-08"
 ],
 "work-ai-image-generation-app.html": [
-"4f56db33fedac2be",
-"2026-11-17"
+"33fde4c517023915",
+"2026-12-07"
 ],
 "work-farm-management-app.html": [
-"5f983b0495c7dfb9",
-"2026-11-17"
+"19c5e96c16f41492",
+"2026-12-07"
+],
+"work-fleettrack-logistics.html": [
+"d1d7ca901ee3c796",
+"2026-12-07"
+],
+"work-insightops-bi.html": [
+"9464110fa7738617",
+"2026-12-07"
+],
+"work-kitwise-ppe-store.html": [
+"d75782c84f7b1b67",
+"2026-12-07"
+],
+"work-our-content-sites.html": [
+"6dc4da70fd421f7f",
+"2026-12-07"
 ],
 "work-padel-ball-tracking.html": [
-"1e61c7e272019d54",
-"2026-11-23"
+"6297dbe604e2e390",
+"2026-12-07"
+],
+"work-quickbite-delivery.html": [
+"d2f0cdd8d7128399",
+"2026-12-07"
+],
+"work-sentinel-soc.html": [
+"d3da2aca5f5f853f",
+"2026-12-07"
 ],
 "work-soft-skills-kids-app.html": [
 "021be666f6485572",
@@ -435,8 +515,20 @@
 "b93c39a8b222a47b",
 "2026-11-23"
 ],
+"work-vela-cloud-vps-hosting.html": [
+"ceb079a81ab71039",
+"2026-12-07"
+],
 "work.html": [
-"3738f6bcac4db167",
-"2026-11-17"
+"60bfb4735982e717",
+"2026-12-07"
+],
+"zatca-e-invoicing-integration-ar.html": [
+"dc182df3964b24bd",
+"2026-12-07"
+],
+"zatca-e-invoicing-integration.html": [
+"140f7f30a30e329c",
+"2026-12-07"
 ]
 }
