@@ -525,13 +525,20 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
     $("cb-weeks").textContent = wlo + " to " + whi + " weeks";
     var conv = Math.max(0, Math.min(1000000, parseInt($("cb-conv").value, 10) || 0));
     var pc = perConv[type] || perConv.docs;
-    var clo = pc[0] + (voice ? 0.03 : 0), chi = pc[1] + (voice ? 0.1 : 0);
-    var rlo = 20 + conv * clo, rhi = 100 + conv * chi;
+    var rlo = 20 + conv * pc[0], rhi = 100 + conv * pc[1];
     $("cb-run").textContent = money(rlo) + " to " + money(rhi);
+    var vmin = 0;
+    if ($("cb-voice-row")) {
+      $("cb-voice-row").hidden = !voice; $("cb-voice-out").hidden = !voice;
+      vmin = voice ? Math.max(0, Math.min(1000000, parseInt($("cb-min").value, 10) || 0)) : 0;
+      var v10 = function (n) { return "$" + (Math.round(n / 10) * 10).toLocaleString("en-US"); };
+      $("cb-vhost").textContent = v10(vmin * 0.10) + " to " + v10(vmin * 0.31);
+      $("cb-vcustom").textContent = v10(vmin * 0.046 + 160) + " to " + v10(vmin * 0.046 + 320);
+    }
     var mh = maint[type] || maint.docs;
     $("cb-maint").textContent = money(mh[0] * 50) + " to " + money(mh[1] * 50);
     var summary = "AI chatbot calculator estimate: " + $("cb-hours").textContent + " hours (" + usd + "), " + $("cb-weeks").textContent +
-      ".\nBot and extras: " + picked.join(", ") + (n ? ". Systems to connect: " + n : "") + ". About " + conv.toLocaleString("en-US") + " conversations a month.\n\nAbout my project: ";
+      ".\nBot and extras: " + picked.join(", ") + (n ? ". Systems to connect: " + n : "") + ". About " + conv.toLocaleString("en-US") + " conversations a month" + (vmin ? " and " + vmin.toLocaleString("en-US") + " voice minutes a month" : "") + ".\n\nAbout my project: ";
     try { localStorage.setItem("zawn-estimate", summary); } catch (e) {}
   }
   f.addEventListener("input", calc); f.addEventListener("change", calc);

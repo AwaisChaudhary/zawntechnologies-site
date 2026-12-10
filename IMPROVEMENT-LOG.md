@@ -749,3 +749,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence: SERP 'hire Django developer cost Django 6 upgrade 2026' (ecorpit DEP 20 article, codercops, Toptal, Second Talent, lemon.io rates calculator, weekday.works 20 Nov 2026); SERP 'vibe coded app security audit service hire developer' (~15 Fiverr gigs, 3 Upwork services, Contra listing) - repeat of 10 Dec run 2 demand.
 - Checks: JSON-LD parses on both pages; Playwright 1280/390 no page errors, no horizontal overflow; sitemap lastmod 2026-12-10 for both.
 - IndexNow pending https://www.zawntechnologies.com/python-development.html https://www.zawntechnologies.com/web-saas-development.html
+
+## 2026-12-10 run 4 (site improvement, no new pages)
+- ai-chatbot-cost-calculator.html: voice option now asks for call minutes per month and shows monthly voice cost on a hosted platform (Vapi/Retell, $0.10-0.31/min all-in) vs a custom pipeline ($0.046/min + $160-320 servers); new H2 #voice-cost with volume table and build-cost caveat; +2 FAQs (visible + FAQPage JSON-LD); estimate summary for the quote form includes voice minutes. JS in assets/main.js (chatbot IIFE); main.js ?v= bumped to 20261210vc on all pages. voice-ai-development #cost-per-minute links to the calculator.
+- web-saas-development.html: new H2 #supabase 'Hire a Supabase developer' (what we build, hours table at $50/h, market context, when Supabase fits, 6-point checklist), +2 FAQs (visible + JSON-LD), Supabase in tools list.
+- Why: voice agent cost calculators are a repeated search (raftlabs, softcery, Telnyx tools on page 1) and our calculator ignored call minutes; 'hire Supabase developer cost' is a buying-intent SERP of marketplaces/agencies and the site had no Supabase section despite many vibe-coded apps running on it.
+- Demand evidence: see DEMAND.md B101, B102.
+- Checks: node --check OK; JSON-LD parses; no duplicate ids; internal links resolve; Playwright 1280/390 no page errors, no overflow; calculator voice row hidden until Voice ticked, 2,000 -> 10,000 minutes changes hosted $200-$620 -> $1,000-$3,100. Sitemap lastmod 2026-12-10 for 3 pages.
+- IndexNow pending https://www.zawntechnologies.com/ai-chatbot-cost-calculator.html https://www.zawntechnologies.com/web-saas-development.html https://www.zawntechnologies.com/voice-ai-development.html
