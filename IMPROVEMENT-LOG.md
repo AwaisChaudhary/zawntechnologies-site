@@ -785,3 +785,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: buying-intent searches with marketplace-heavy SERPs and no matching section; both pages already rank for related terms. Demand evidence: DEMAND.md B107, B108.
 - Checks: JSON-LD parses, no duplicate ids, internal links resolve; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod already 2026-12-11 for both.
 - IndexNow pending https://www.zawntechnologies.com/custom-business-software.html https://www.zawntechnologies.com/mvp-development.html
+
+## 2026-12-11 run 4
+- computer-vision-development.html: new H2 #yolo 'Custom YOLO model training: steps, licence and cost' (6-step flow, AGPL-3.0/Enterprise/Roboflow/RF-DETR licence check, hours table at $50/h), +2 FAQs (HTML + FAQPage JSON-LD), meta description. Why: buyers search 'train custom YOLO model' / 'hire YOLO developer' and most closed-source buyers don't know trained Ultralytics models are AGPL-3.0. Evidence: Upwork /hire/yolo-specialists + YOLO training job, 6+ Fiverr custom-YOLO gigs, flexiple/secondtalent cost pages.
+- unity-game-development.html: new H2 #unity-6-upgrade (Unity support-date table from unity.com + endoflife.date, 5-step upgrade flow, hours table at $50/h), +2 FAQs (HTML + JSON-LD), meta description. Why: many projects still on 2021/2022 LTS (support ended 2025); 7+ Fiverr Unity upgrade gigs, Freelancer/PeoplePerHour upgrade jobs.
+- sitemap lastmod 2026-12-11 for both. No new pages (2 added today already).
+- IndexNow pending https://www.zawntechnologies.com/computer-vision-development.html https://www.zawntechnologies.com/unity-game-development.html
