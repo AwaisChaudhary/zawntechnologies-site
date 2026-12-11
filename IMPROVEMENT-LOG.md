@@ -771,3 +771,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Remaining / acceptable: .html URLs in canonicals/sitemap/links consistent site-wide (as before). /app/receptionist|campground|hoa demo + signup CTA links are server app routes not in the static repo (flagged by seo_audit.py as broken; still unconfirmed from the sandbox).
 - Checked 390px render: /website-development.html, /shopify-development.html, /blog-nextjs-vs-wordpress.html: no JS errors, no overflow.
 - IndexNow pending https://www.zawntechnologies.com/shopify-development.html https://www.zawntechnologies.com/custom-business-software.html https://www.zawntechnologies.com/website-development.html https://www.zawntechnologies.com/blog-nextjs-vs-wordpress.html
+
+## 2026-12-11 run 2 (site improvement, no new pages)
+- telegram-discord-bot-development.html: new H2 #openclaw (safe Telegram/Discord setup for an OpenClaw assistant: pairing/allowlist, group privacy mode and mention-only, token handling, polling vs webhook, sandbox and approvals; WhatsApp caveat; $50/h hours table), +2 FAQs (HTML + JSON-LD), duplicate Discord-cost FAQ removed, OpenClaw tag. Linked from bot-development.html and ai-agent-development.html#openclaw.
+- business-automation.html: new H2 #gohighlevel 'Hire a GoHighLevel developer' (developer vs specialist, what we build, $50/h hours table, market context, 5-point checklist), +2 FAQs (HTML + JSON-LD), GoHighLevel tag.
+- Why: buying-intent searches with marketplace-heavy SERPs and no section on our site; both pages already rank for related bot/automation terms. Demand evidence: DEMAND.md B105, B106.
+- Checks: JSON-LD parses, no duplicate ids, internal links and anchors resolve; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod 2026-12-11 for 4 pages.
+- IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/business-automation.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/ai-agent-development.html
