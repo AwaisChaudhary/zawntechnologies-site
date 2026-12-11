@@ -778,3 +778,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: buying-intent searches with marketplace-heavy SERPs and no section on our site; both pages already rank for related bot/automation terms. Demand evidence: DEMAND.md B105, B106.
 - Checks: JSON-LD parses, no duplicate ids, internal links and anchors resolve; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod 2026-12-11 for 4 pages.
 - IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/business-automation.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/ai-agent-development.html
+
+## 2026-12-11 run 3 (site improvement, no new pages)
+- custom-business-software.html: new H2 #odoo 'Hire an Odoo developer: custom modules and upgrades to Odoo 19 or 20' (version support table incl. Odoo 17 out of standard support since Sept 2026 and Odoo 20 requirements, 5-step upgrade flow, $50/h hours table, honest note on fixed-price upgrade gigs), +2 FAQs (HTML + JSON-LD), Odoo tag, meta description mentions Odoo.
+- mvp-development.html: new H3 #claude-code for apps written with Claude Code, Codex or Cursor agents (what we check, guardrails to keep using the agent safely), +1 FAQ (HTML + JSON-LD), link from the #ai-built intro.
+- Why: buying-intent searches with marketplace-heavy SERPs and no matching section; both pages already rank for related terms. Demand evidence: DEMAND.md B107, B108.
+- Checks: JSON-LD parses, no duplicate ids, internal links resolve; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod already 2026-12-11 for both.
+- IndexNow pending https://www.zawntechnologies.com/custom-business-software.html https://www.zawntechnologies.com/mvp-development.html
