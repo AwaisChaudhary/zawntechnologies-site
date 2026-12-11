@@ -791,3 +791,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - unity-game-development.html: new H2 #unity-6-upgrade (Unity support-date table from unity.com + endoflife.date, 5-step upgrade flow, hours table at $50/h), +2 FAQs (HTML + JSON-LD), meta description. Why: many projects still on 2021/2022 LTS (support ended 2025); 7+ Fiverr Unity upgrade gigs, Freelancer/PeoplePerHour upgrade jobs.
 - sitemap lastmod 2026-12-11 for both. No new pages (2 added today already).
 - IndexNow pending https://www.zawntechnologies.com/computer-vision-development.html https://www.zawntechnologies.com/unity-game-development.html
+
+## 2026-12-12 run 1
+- NEW n8n-vs-make-vs-zapier.html: comparison guide (how each tool counts usage, one workflow priced on all three, decision flow, AI steps, self-hosting n8n, $50/h build and migration table, 5 FAQs in FAQPage JSON-LD, TechArticle + breadcrumb via Business automation). Linked from business-automation.html (#n8n paragraph + Related reading) and ai-agent-development.html (Related reading). Sitemap priority 0.8.
+- web-scraping-services.html: new H2 #monthly-cost (own scraper vs scraping API vs managed service monthly costs with sourced 2026 prices, worked 100k-page example, maintenance share), +2 FAQs (HTML + JSON-LD), link from the cost table note, meta description.
+- Why: both match buying-research searches with crowded but agency-free SERPs; the comparison prices one real workflow on all three tools, which no page-one result does. Demand evidence: DEMAND.md B111, B112. 1 new page today (cap 3).
+- Checks: JSON-LD parses, no duplicate ids, internal links and anchors resolve, sitemap parses; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod 2026-12-12 for 4 pages.
+- IndexNow pending https://www.zawntechnologies.com/n8n-vs-make-vs-zapier.html https://www.zawntechnologies.com/web-scraping-services.html https://www.zawntechnologies.com/business-automation.html https://www.zawntechnologies.com/ai-agent-development.html
