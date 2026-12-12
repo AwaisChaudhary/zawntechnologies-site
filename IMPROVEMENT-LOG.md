@@ -819,3 +819,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: buyers post QuantConnect jobs and gigs (Upwork, Fiverr x2, onlinejobs.ph, Freelancer x2, QC forum) and the site had no QuantConnect content; strengthens an existing bot page instead of adding a new one.
 - Checks: JSON-LD parses; 3 pages render at 1280/390 with no errors or overflow. sitemap lastmod 2026-12-12.
 - IndexNow pending https://www.zawntechnologies.com/trading-bot-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/alpaca-vs-interactive-brokers-vs-schwab.html
+
+## 2026-12-12 run 4 (improvement run, no new page; 2 new pages today, cap 3)
+- mt5-expert-advisor-development.html: new H2 #tradelocker 'TradeLocker bots: when your prop firm does not offer MT5' (Studio vs public API table from TradeLocker's docs, order types, 4-step port flow with firm-rule check, $50/h hours table, honesty/compliance note, links to #topstepx and cTrader) + 2 FAQs (HTML + FAQPage JSON-LD); meta/og/twitter/Service description now mention TradeLocker (152 chars); TradeLocker API tag.
+- raspberry-pi-development.html: new H2 #trixie 'Moving a Raspberry Pi project from Bookworm to Trixie' (Raspberry Pi's no in-place upgrade advice, legacy Bookworm kernel fixes, 4-step rebuild/test/rollout, $50/h hours table) + 2 FAQs (HTML + JSON-LD); Trixie tag.
+- bot-development.html: Related reading link to #tradelocker.
+- Why: bot-cluster priority (prop traders on TradeLocker post MQL5/Fiverr jobs to automate strategies; the site had no TradeLocker content) and a real how-to demand around Trixie upgrades that a device-fleet service answers better than hobby guides. Demand evidence: DEMAND.md B116, B117.
+- Checks: JSON-LD parses, FAQ counts match (12/12, 8/8); Playwright 1280/390 no page errors, no overflow. Sitemap lastmod 2026-12-12 for 3 pages.
+- IndexNow pending https://www.zawntechnologies.com/mt5-expert-advisor-development.html https://www.zawntechnologies.com/raspberry-pi-development.html https://www.zawntechnologies.com/bot-development.html
