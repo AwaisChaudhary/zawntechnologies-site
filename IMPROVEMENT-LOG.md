@@ -812,3 +812,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot-cluster priority (futures prop traders want TopstepX automation and most gigs ignore Topstep's VPS/remote-server rule) and a buying-intent 'hire Power Automate developer' search with no matching section. Demand evidence: DEMAND.md B113, B114.
 - Checks: JSON-LD parses, FAQ counts match, no duplicate ids; Playwright 1280/390 no page errors, no overflow. Sitemap lastmod 2026-12-12 for 4 pages.
 - IndexNow pending https://www.zawntechnologies.com/tradingview-webhook-bot-development.html https://www.zawntechnologies.com/business-automation.html https://www.zawntechnologies.com/ninjatrader-strategy-development.html https://www.zawntechnologies.com/bot-development.html
+
+## 2026-12-12 run 3 (improvement run, no new page; 2 new pages today, cap 3)
+- trading-bot-development.html: new H2 #quantconnect 'Hire a QuantConnect developer' (QuantConnect plan table checked Dec 2026, live node note, supported brokers, 5-step how we work, hours table at $50/h, when QuantConnect is not the fit, risk wording) + 2 FAQs in HTML and FAQPage JSON-LD; meta/og/twitter description now mentions QuantConnect (156 chars).
+- bot-development.html, alpaca-vs-interactive-brokers-vs-schwab.html: Related reading link to #quantconnect.
+- Why: buyers post QuantConnect jobs and gigs (Upwork, Fiverr x2, onlinejobs.ph, Freelancer x2, QC forum) and the site had no QuantConnect content; strengthens an existing bot page instead of adding a new one.
+- Checks: JSON-LD parses; 3 pages render at 1280/390 with no errors or overflow. sitemap lastmod 2026-12-12.
+- IndexNow pending https://www.zawntechnologies.com/trading-bot-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/alpaca-vs-interactive-brokers-vs-schwab.html
