@@ -835,3 +835,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot-cluster priority (futures traders post Tradovate bot jobs on Tradovate's forum, Upwork, Fiverr, MQL5 and most don't know prop accounts can't get API access); buying-intent 'hire Airtable developer' search with hire pages on every marketplace and no Airtable content on the site. Demand evidence: DEMAND.md B118, B119.
 - Checks: JSON-LD parses, FAQ counts match (12/12, 17/17), no duplicate ids, sitemap parses; Playwright 1280/390 no page errors, no overflow on 5 pages. Sitemap lastmod 2026-12-13 for 5 pages.
 - IndexNow pending https://www.zawntechnologies.com/ninjatrader-strategy-development.html https://www.zawntechnologies.com/business-automation.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/tradingview-webhook-bot-development.html https://www.zawntechnologies.com/n8n-vs-make-vs-zapier.html
+
+## 2026-12-13 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (seo_audit.py + extended checks, 195 files / 133 indexable, sitemap 133 URLs): 0 issues. No duplicate titles/descriptions, no titles over 60, no descriptions outside 120-160, no pages with fewer than 3 internal links in, no images missing alt/width/height, FAQPage JSON-LD questions all visible, BreadcrumbList on every indexable page except home, robots.txt + sitemap.xml valid, no noindex on a sitemap URL, canonicals clean and on the right host, no broken internal links; .html canonicals consistent with sitemap and links.
+- Fixed: nothing needed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in the static repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px / and /ninjatrader-strategy-development.html: no JS errors, no overflow.
