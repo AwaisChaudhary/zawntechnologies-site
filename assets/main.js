@@ -764,3 +764,99 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
   var ta = document.querySelector("#quote textarea[data-prefill]");
   if (ta) try { ta.value = localStorage.getItem("zawn-estimate") || ""; } catch (e) {}
 })();
+/* ---------- version end-of-life checker: official dates checked Dec 2026; ZAWN upgrade hours at $50/hour, US dollars ---------- */
+(function () {
+  var f = document.getElementById("eol-form");
+  if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  /* [label, active support until or "", security fixes until ("" = ended long ago), shown date text, target, hours lo, hours hi] */
+  var D = {
+    php: { name: "PHP", t: "PHP 8.4 or 8.5", v: [
+      ["7.4 or older", "", "2022-11-28", "28 Nov 2022 (7.4)", 24, 80],
+      ["8.0", "", "2023-11-26", "26 Nov 2023", 16, 50],
+      ["8.1", "", "2025-12-31", "31 Dec 2025", 12, 40],
+      ["8.2", "2024-12-31", "2026-12-31", "31 Dec 2026", 8, 30],
+      ["8.3", "2025-12-31", "2027-12-31", "31 Dec 2027", 8, 24],
+      ["8.4", "2026-12-31", "2028-12-31", "31 Dec 2028", 0, 0],
+      ["8.5", "2027-12-31", "2029-12-31", "31 Dec 2029", 0, 0],
+      ["8.6", "2028-12-31", "2030-12-31", "31 Dec 2030", 0, 0]] },
+    laravel: { name: "Laravel", t: "Laravel 13", v: [
+      ["9 or older", "", "2024-02-06", "early 2024 or earlier", 40, 120],
+      ["10", "2024-08-06", "2025-02-04", "4 Feb 2025", 30, 80],
+      ["11", "2025-09-03", "2026-03-12", "12 Mar 2026", 24, 60],
+      ["12", "2026-08-13", "2027-02-24", "24 Feb 2027", 16, 40],
+      ["13", "", "2028-03-17", "17 Mar 2028", 0, 0]] },
+    python: { name: "Python", t: "Python 3.12 or 3.13", v: [
+      ["3.9 or older", "", "2025-10-31", "Oct 2025 (3.9)", 30, 80],
+      ["3.10", "", "2026-10-31", "31 Oct 2026", 16, 60],
+      ["3.11", "", "2027-10-31", "Oct 2027", 16, 50],
+      ["3.12", "", "2028-10-31", "Oct 2028", 0, 0],
+      ["3.13", "", "2029-10-31", "Oct 2029", 0, 0],
+      ["3.14", "", "2030-10-31", "Oct 2030", 0, 0]] },
+    django: { name: "Django", t: "Django 5.2 LTS or 6.1", v: [
+      ["3.2 or older", "", "2024-04-01", "Apr 2024 or earlier", 80, 240],
+      ["4.0 to 4.2 LTS", "", "2026-04-07", "7 Apr 2026 (4.2)", 40, 120],
+      ["5.0 or 5.1", "", "2025-12-03", "Dec 2025 (5.1)", 24, 60],
+      ["5.2 LTS", "", "2028-04-30", "Apr 2028", 0, 0],
+      ["6.0", "", "2027-04-30", "Apr 2027", 0, 0],
+      ["6.1", "", "2027-12-31", "Dec 2027", 0, 0]] },
+    node: { name: "Node.js", t: "Node.js 24 or 26 LTS", v: [
+      ["18 or older", "", "2025-04-30", "30 Apr 2025 (18)", 24, 80],
+      ["Odd-numbered (19, 21, 23, 25)", "", "2026-06-01", "these never get long-term support", 12, 60],
+      ["20", "", "2026-04-30", "30 Apr 2026", 12, 60],
+      ["22", "", "2027-04-30", "30 Apr 2027", 12, 40],
+      ["24", "", "2028-04-30", "Apr 2028", 0, 0],
+      ["26", "", "2029-04-30", "Apr 2029", 0, 0]] },
+    drupal: { name: "Drupal", t: "Drupal 11", v: [
+      ["7", "", "2025-01-05", "5 Jan 2025", 40, 300],
+      ["8 or 9", "", "2023-11-01", "2021 (8) and Nov 2023 (9)", 40, 120],
+      ["10", "", "2026-12-09", "9 Dec 2026", 10, 80],
+      ["11", "", "2028-12-01", "early Dec 2028", 0, 0]] }
+  };
+  var tech = function () { var r = f.querySelector('input[name="eol-tech"]:checked'); return r ? r.value : "php"; };
+  var usd = function (n) { var step = n >= 1000 ? 50 : 10; return "$" + (Math.round(n / step) * step).toLocaleString("en-US"); };
+  var day = 864e5, today = new Date(); today.setHours(0, 0, 0, 0);
+  var parse = function (s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); };
+  function fill() {
+    var d = D[tech()], sel = $("eol-ver"), html = "", def = 0;
+    d.v.forEach(function (v, i) { html += '<option value="' + i + '">' + d.name + " " + v[0] + "</option>"; if (v[4]) def = i; });
+    sel.innerHTML = html; sel.value = String(def);
+  }
+  function calc() {
+    var d = D[tech()], v = d.v[+$("eol-ver").value] || d.v[0];
+    var sec = parse(v[2]), act = v[1] ? parse(v[1]) : null, left = Math.round((sec - today) / day), st, when;
+    if (left < 0) { st = "End of life"; when = "Security fixes ended: " + v[3] + ". New vulnerabilities in this version are no longer fixed."; }
+    else if (act && act >= today) { st = "Fully supported"; when = "Bug and security fixes until " + act.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + ", then security fixes only until " + v[3] + "."; }
+    else if (left <= 365) { st = "Ends in " + (left < 62 ? left + " days" : Math.round(left / 30.4) + " months"); when = "Security fixes only, until " + v[3] + ". Plan the upgrade now."; }
+    else { st = act ? "Security fixes only" : "Supported"; when = "Security fixes until " + v[3] + " (about " + Math.round(left / 365 * 10) / 10 + " years left)."; }
+    $("eol-status").textContent = st;
+    $("eol-when").textContent = when;
+    var s = $("eol-size").value.split("|"), m = +$("eol-tests").value, lo = 0, hi = 0;
+    if (v[4]) {
+      var span = v[5] - v[4];
+      lo = Math.round((v[4] + span * +s[0]) * m); hi = Math.max(lo + 2, Math.round((v[4] + span * +s[1]) * m));
+      $("eol-target").textContent = d.t;
+      $("eol-hours").textContent = lo + " to " + hi;
+      $("eol-cost").textContent = "Upgrade cost: " + usd(lo * 50) + " to " + usd(hi * 50) + " at $50/hour. A code review first (8 to 16 hours) turns this into a fixed price.";
+      $("eol-note").textContent = left < 0 ? "This is past end of life: we would schedule it before any new feature work." : "Upgrading before the end date is cheaper than doing several versions at once later.";
+    } else {
+      $("eol-target").textContent = "Stay, keep patched";
+      $("eol-hours").textContent = "0 now";
+      $("eol-cost").textContent = "No upgrade needed yet. Keep applying minor and security releases, which is part of normal maintenance.";
+      $("eol-note").textContent = "Put the end date in your calendar and plan the next upgrade about six months before it.";
+    }
+    var summary = "End-of-life check: " + d.name + " " + v[0] + ": " + st + ". " + when +
+      (v[4] ? "\nSuggested target: " + d.t + ". Estimated upgrade: " + lo + " to " + hi + " hours (" + usd(lo * 50) + " to " + usd(hi * 50) + ")." : "") +
+      "\nApp size: " + $("eol-size").selectedOptions[0].textContent + ". Tests: " + $("eol-tests").selectedOptions[0].textContent + ".\n\nAbout my app: ";
+    try { localStorage.setItem("zawn-estimate", summary); } catch (e) {}
+  }
+  var used = false;
+  f.addEventListener("change", function (e) {
+    if (e.target.name === "eol-tech") fill();
+    calc();
+    if (!used && window.gtag) { used = true; gtag("event", "calculator_used", { calculator: "eol-form" }); }
+  });
+  fill(); calc();
+  var ta = document.querySelector("#quote textarea[data-prefill]");
+  if (ta) try { ta.value = localStorage.getItem("zawn-estimate") || ""; } catch (e) {}
+})();
