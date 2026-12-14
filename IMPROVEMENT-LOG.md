@@ -871,3 +871,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Weekly 10 heaviest HTML incl. inline (KB): work 70, business-automation 62, trading-bot-development 53, crypto-trading-bot-development 52, ai-agent-development 48, mt5-expert-advisor-development 47, custom-business-software 46, ninjatrader-strategy-development 46, telegram-discord-bot-development 46, tradingview-webhook-bot-development 43. None over 300 KB: no trim needed.
 - Remaining / acceptable: /app/receptionist demo + signup links are server app routes not in the static repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
 - IndexNow pending: none (no page changed).
+
+## 2026-12-15 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (seo_audit.py + extended checks, 197 files / 135 indexable, sitemap 135 URLs): 0 issues. No duplicate titles/descriptions, no titles over 60, no descriptions outside 120-160, no pages with fewer than 3 internal links in, no images missing alt/width/height, FAQPage JSON-LD questions all visible, BreadcrumbList on every indexable page except home, robots.txt + sitemap.xml valid, no noindex on a sitemap URL, canonicals clean and on the right host, no broken internal links (incl. subfolders; /go/ affiliate links resolve via _redirects).
+- Fixed: nothing needed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in the static repo (seo_audit.py flags them). .html canonicals are the site's URL convention; ZATCA EN/AR hreflang pair reciprocal. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- IndexNow pending: none (no page changed).
