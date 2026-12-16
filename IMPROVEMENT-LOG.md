@@ -885,3 +885,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot cluster first, then the weekly lead-capture focus on a service page with buying-intent cost searches. Demand evidence: DEMAND.md B125, B126.
 - Checks: JSON-LD parses, FAQ counts match (16/16, 7/7), links and anchors resolve, no duplicate ids; Playwright 1280/390 no page errors, no overflow on 7 pages. Form submission not tested (send.php is server-side).
 - IndexNow pending https://www.zawntechnologies.com/trading-bot-development.html https://www.zawntechnologies.com/farm-management-software.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/alpaca-vs-interactive-brokers-vs-schwab.html https://www.zawntechnologies.com/custom-business-software.html https://www.zawntechnologies.com/iot-embedded-development.html https://www.zawntechnologies.com/mobile-app-development.html
+
+## 2026-12-17 AUDIT (daily technical SEO pass, 04:19 PKT)
+- Found (198 files / 135 indexable, sitemap 135 URLs): ctrader-cbot-development.html: one FAQ JSON-LD answer did not match the visible answer (missing the 'converting Pine Script to a cBot' note). Otherwise clean: no duplicate titles/descriptions, titles 25-60, descriptions 120-160, every indexable page has 3+ internal links in, images have alt/width/height, FAQPage JSON-LD questions and answers visible, BreadcrumbList on every indexable page except home, robots.txt + sitemap.xml valid, no noindex on a sitemap URL, canonicals clean, #fragment links resolve.
+- Fixed: JSON-LD answer now matches the visible text.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. .html canonicals are the site's URL convention. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: JSON-LD parses, re-audit clean, Playwright 390px ctrader page + home: no page errors, no overflow. Live site not reachable from this session.
+- IndexNow pending https://www.zawntechnologies.com/ctrader-cbot-development.html
