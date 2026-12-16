@@ -877,3 +877,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Fixed: nothing needed.
 - Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in the static repo (seo_audit.py flags them). .html canonicals are the site's URL convention; ZATCA EN/AR hreflang pair reciprocal. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
 - IndexNow pending: none (no page changed).
+
+## 2026-12-17 run 1 (improvement run, no new page)
+- trading-bot-development.html#tastytrade: new H2 on tastytrade API bots (official docs facts, cost table at $50/h, risk note), broker table row, +2 FAQs (HTML + JSON-LD), meta.
+- farm-management-software.html: thin page rebuilt: quick answer, offline sync diagram, build or buy, US record rules, John Deere data, cost table, hire section, +4 FAQs, 24h quote form (data-lead farm_page), title/H1/meta. Removed the unsupported line "we have built for small operations as well as agribusinesses".
+- Links in: bot-development, alpaca-vs-interactive-brokers-vs-schwab -> #tastytrade; custom-business-software, iot-embedded-development, mobile-app-development -> farm page. Sitemap lastmod 2026-12-17 for 7 pages.
+- Why: bot cluster first, then the weekly lead-capture focus on a service page with buying-intent cost searches. Demand evidence: DEMAND.md B125, B126.
+- Checks: JSON-LD parses, FAQ counts match (16/16, 7/7), links and anchors resolve, no duplicate ids; Playwright 1280/390 no page errors, no overflow on 7 pages. Form submission not tested (send.php is server-side).
+- IndexNow pending https://www.zawntechnologies.com/trading-bot-development.html https://www.zawntechnologies.com/farm-management-software.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/alpaca-vs-interactive-brokers-vs-schwab.html https://www.zawntechnologies.com/custom-business-software.html https://www.zawntechnologies.com/iot-embedded-development.html https://www.zawntechnologies.com/mobile-app-development.html
