@@ -860,3 +860,28 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
   var ta = document.querySelector("#quote textarea[data-prefill]");
   if (ta) try { ta.value = localStorage.getItem("zawn-estimate") || ""; } catch (e) {}
 })();
+
+/* tree job price calculator (tree-service-estimating-app.html) */
+(function () {
+  var f = document.getElementById("tree-form");
+  if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var v = function (id) { var n = parseFloat($(id).value); return isFinite(n) && n > 0 ? n : 0; };
+  var usd = function (n) { return "$" + Math.round(n).toLocaleString("en-US"); };
+  function calc() {
+    var hour = v("tr-crew") * v("tr-rate"), over = 1 + v("tr-over") / 100, m = Math.min(v("tr-margin"), 90) / 100;
+    var cost = hour * v("tr-hours") + v("tr-equip") + v("tr-dump") + v("tr-other");
+    var be = cost * over, price = be / (1 - m), late = hour * over, profit = price - be;
+    $("tr-price").textContent = usd(price);
+    $("tr-cost").textContent = usd(cost);
+    $("tr-be").textContent = usd(be);
+    $("tr-profit").textContent = usd(profit);
+    $("tr-late").textContent = usd(late);
+    $("tr-note").textContent = !cost ? "Enter your crew, hours and costs." :
+      !profit ? "With no margin set, any delay puts this job at a loss." :
+      late ? "If the job runs over, this profit is gone after about " + Math.round(profit / late * 10) / 10 + " extra hours." : "";
+  }
+  var used = false;
+  f.addEventListener("input", function () { calc(); if (!used && window.gtag) { used = true; gtag("event", "calculator_used", { calculator: "tree-form" }); } });
+  calc();
+})();
