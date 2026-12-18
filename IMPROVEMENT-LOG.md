@@ -917,3 +917,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot cluster first (owner rule 4); B131 was the top OPEN bot item, B132 the open MultiCharts IDEA with repeated demand. Demand evidence: DEMAND.md B131, B132.
 - Checks: JSON-LD parses, FAQ HTML = JSON-LD on both changed pages, links and anchors resolve, no duplicate ids; Playwright 1280/390 on 10 pages: no page errors, no overflow. Not tested: the ACSIL sample was not compiled in Sierra Chart; form submission (send.php is server-side). Third-party MultiCharts prices (QuantVPS) as the official purchase page renders prices with JavaScript.
 - IndexNow pending https://www.zawntechnologies.com/sierra-chart-acsil-development.html https://www.zawntechnologies.com/tradestation-easylanguage-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/services.html https://www.zawntechnologies.com/
+
+## 2026-12-19 AUDIT (daily technical SEO pass, 04:25 PKT)
+- Found (202 files / 140 indexable, sitemap 140 URLs): no new issues. Checked: seo_audit.py plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical = .html URL convention, hreflang.
+- Fixed: nothing needed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- IndexNow pending: none (no page changed).
