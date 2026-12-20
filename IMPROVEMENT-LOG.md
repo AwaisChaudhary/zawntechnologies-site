@@ -939,3 +939,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot cluster first (owner rule 4), improving an existing page rather than adding one (quality rule 3). Demand evidence: DEMAND.md B135 (3 MotiveWave forum hire threads, Upwork MotiveWave backtesting job, Fiverr Pine-to-MotiveWave gig).
 - Checks: JSON-LD parses on 3 pages, FAQ HTML = JSON-LD (7/7), no duplicate ids; Playwright 1280/390 on 3 pages: no page errors, no overflow; calculator shows $1,250-$3,000 / 25-60 h when MotiveWave is picked. Not checked: MotiveWave edition/pricing pages (fetch blocked this run), so no edition or price claims were made.
 - IndexNow pending https://www.zawntechnologies.com/quantower-strategy-development.html https://www.zawntechnologies.com/bot-cost-calculator.html https://www.zawntechnologies.com/bot-development.html
+
+## 2026-12-21 AUDIT (daily technical SEO pass + Monday weekly CWV, 04:15 PKT)
+- Found (205 files / 143 indexable, sitemap 143 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang, internal .html links. (.html canonicals are the site's URL convention.)
+- Fixed: nothing needed. No page changed.
+- Weekly 10 heaviest HTML incl. inline (KB): /work 69, /business-automation 62, /trading-bot-development 60, /crypto-trading-bot-development 52, /ai-agent-development 48, /mt5-expert-advisor-development 47, /custom-business-software 46, /ninjatrader-strategy-development 46, /telegram-discord-bot-development 45, /tradingview-webhook-bot-development 43. None over 300 KB.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- IndexNow pending: none (no page changed).
