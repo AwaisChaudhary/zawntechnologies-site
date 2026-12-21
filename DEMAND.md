@@ -1,3 +1,6 @@
+## WEEKLY FOCUS 2026-12-21 (Monday scorecard) - READ FIRST
+Week 14-20 Dec: 194 sessions (7-13 Dec: 69). Google: 74 pages indexed (was 19), ~640-1,600 impressions a day but only a few clicks. ONE change this week: turn impressions into clicks. In Search Console, take the 10 pages with the most impressions and rewrite their title and meta description to match the query and promise a concrete answer (cost, timeline, platform). No new pages beyond what is already planned.
+
 ## WEEKLY FOCUS 2026-12-07 (Monday scorecard) - READ FIRST
 Goal (Awais 7 Dec): >= 5,000 visitors a month on every site (see /home/claude/GOALS.md).
 Add proof to the ZATCA page: our test invoice passed ZATCA's sandbox compliance check on 7 Dec (simplified invoice, PASS/REPORTED, compliance certificate issued). Use it in the Gulf LinkedIn pitches.
