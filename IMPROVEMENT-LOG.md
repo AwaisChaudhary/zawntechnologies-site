@@ -961,3 +961,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot cluster first (owner rule 4), improving an existing page (quality rule 3). Demand evidence: DEMAND.md B137, B138.
 - Checks: JSON-LD parses on 3 pages, FAQ HTML = JSON-LD (20/20), no duplicate ids; Playwright 1280/390 on 3 pages: no page errors, no overflow. Not checked: OANDA's full order-type list (order definitions page not read, so stop/trailing orders are not claimed); backtesting library licences (sources did not state them, so none claimed). No Search Console data in this run.
 - IndexNow pending https://www.zawntechnologies.com/trading-bot-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/mt5-expert-advisor-development.html
+
+## 2026-12-23 AUDIT (daily technical SEO pass, 09:11 PKT)
+- Found (208 files / 145 indexable, sitemap 145 URLs): 1 issue: business-automation.html FAQPage JSON-LD question had literal &quot; entities (rich result would show "&quot;" text). (.html canonicals are the site's URL convention.) Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang, internal links.
+- Fixed: JSON-LD question now uses escaped quotes (JSON parses, matches visible FAQ); sitemap lastmod 2026-12-23.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px business-automation and index: no page errors, no overflow.
+- IndexNow pending https://www.zawntechnologies.com/business-automation.html
