@@ -976,3 +976,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: bot cluster first (owner rule 4), improving existing pages (quality rule 3). Demand evidence: DEMAND.md B139, B140.
 - Checks: JSON-LD parses on 4 pages, FAQ HTML = JSON-LD (17/17, 14/14), no duplicate ids; Playwright 1280/390 on 4 pages: no page errors, no overflow. Not checked: Twitch send-message rate limits and the Chat Bot badge rules (pages not readable from this run, so none claimed). No Search Console data in this run.
 - IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/tradingview-webhook-bot-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/mt5-expert-advisor-development.html
+
+## 2026-12-24 AUDIT (daily technical SEO pass, 04:30 PKT)
+- Found (208 files / 146 indexable, sitemap 146 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url consistency, hreflang, internal links.
+- Fixed: nothing needed. No page changed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px index: 0 page errors, no overflow.
+- IndexNow pending: none (no page changed).
