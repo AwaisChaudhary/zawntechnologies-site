@@ -968,3 +968,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
 - Checks: Playwright 390px business-automation and index: no page errors, no overflow.
 - IndexNow pending https://www.zawntechnologies.com/business-automation.html
+
+## 2026-12-23 run (improvement run, 0 new pages; blog post was today's only new page)
+- telegram-discord-bot-development.html#twitch: new H2 'Hire a Twitch bot developer: chat bots on EventSub and the Twitch API' (how-it-works table from Twitch developer docs, IRC migration note, $50/h cost table, no view/follow bots), +2 FAQs (HTML + JSON-LD), meta/Service description name Twitch, platform rules line.
+- tradingview-webhook-bot-development.html#pineconnector: the 'ready-made connector' H2 now compares PineConnector with a custom TradingView to MT5 bridge (plan table from PineConnector's own pricing guide, decision table, honest 'subscription is often cheaper' advice, troubleshooting causes), +2 FAQs (HTML + JSON-LD).
+- Links in: bot-development Related reading (2 links), mt5-expert-advisor-development Related reading (1 link). Sitemap lastmod 2026-12-23 for 4 pages.
+- Why: bot cluster first (owner rule 4), improving existing pages (quality rule 3). Demand evidence: DEMAND.md B139, B140.
+- Checks: JSON-LD parses on 4 pages, FAQ HTML = JSON-LD (17/17, 14/14), no duplicate ids; Playwright 1280/390 on 4 pages: no page errors, no overflow. Not checked: Twitch send-message rate limits and the Chat Bot badge rules (pages not readable from this run, so none claimed). No Search Console data in this run.
+- IndexNow pending https://www.zawntechnologies.com/telegram-discord-bot-development.html https://www.zawntechnologies.com/tradingview-webhook-bot-development.html https://www.zawntechnologies.com/bot-development.html https://www.zawntechnologies.com/mt5-expert-advisor-development.html
