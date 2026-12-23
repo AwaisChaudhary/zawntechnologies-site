@@ -1,3 +1,12 @@
+## SAFETY RULES 24 Dec - 31 Dec 2026 (Christmas boost; Awais: "bring me traffic but I dont want adsense delay or another demotion")
+More runs this week does NOT mean more pages. Every run, whatever its brief says:
+1. NO new pages, no new sitemap URLs, no doorway or near-duplicate pages (blog runs: max 1 post per run, only if it is genuinely the best answer).
+2. Max 2 page improvements per run; never rework a page another run changed in the last 3 days (check git log for its file).
+3. Pruning stays capped at 5 noindex per run and only for pages with zero clicks; never noindex a page with clicks, a hub, a tool or the home page.
+4. Don't change the title/meta of a page that had Google clicks in the last 28 days unless its content changed a lot.
+5. Never touch AdSense code, ads.txt, consent or verification tags; never add or move ad slots; keep About, Contact and Privacy pages working (AdSense reviewers check them).
+6. Every change must leave the page more useful to a reader: verified facts (2+ trusted sources), own words, no filler, no keyword stuffing, no AI-sounding padding.
+
 ## WEEKLY FOCUS 2026-12-21 (Monday scorecard) - READ FIRST
 Week 14-20 Dec: 194 sessions (7-13 Dec: 69). Google: 74 pages indexed (was 19), ~640-1,600 impressions a day but only a few clicks. ONE change this week: turn impressions into clicks. In Search Console, take the 10 pages with the most impressions and rewrite their title and meta description to match the query and promise a concrete answer (cost, timeline, platform). No new pages beyond what is already planned.
 
