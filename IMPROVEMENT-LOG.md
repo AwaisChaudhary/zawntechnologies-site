@@ -997,3 +997,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Demand evidence 24 Dec: SERP 'wordpress version end of life php version supported 2026' = endoflife.date/wordpress, make.wordpress.org PHP support clarification (May 2026) + dropping PHP 7.2/7.3 posts, Kinsta, Pressable, Seahawk; SERP 'is my wordpress version still supported security updates older versions' = wordpress.org supported-versions doc, WordPress news on dropping 4.1-4.6, Search Engine Journal, support forum threads. Facts: wordpress.org/documentation/article/supported-versions, wordpress.org news 19 Jun 2025 + 5 Aug 2025, endoflife.date/wordpress, make.wordpress.org core posts 9 Jan 2026 and 22 May 2026.
 - Checks: node --check OK, JSON-LD parses, no page errors or overflow at 1280/390.
 - IndexNow pending https://www.zawntechnologies.com/version-end-of-life-checker.html https://www.zawntechnologies.com/wordpress-development.html
+
+## 2026-12-24 run 3 (improvement run, 0 new pages)
+- whatsapp-chatbot-development.html: new H2 "WhatsApp Flows: booking and order forms inside the chat" (#flows): how Flows work, live booking flow steps, hours table at $50/h, limits, +2 FAQs (HTML + FAQPage JSON-LD). Why: Fiverr/Freelancer/Upwork demand for WhatsApp Flow booking bots (24 Dec SERP) and the site had no Flows coverage; facts from Meta developer docs + 360dialog docs.
+- ai-chatbot-cost-calculator.html: new extra "In-chat booking or order form (WhatsApp Flows with live data)" 30-70 h, cost-driver bullet linking the new section, +1 FAQ. Tested: estimate moves $12,500-$25,500 -> $14,000-$29,000 when ticked.
+- Checked: JSON-LD parses, no page errors or overflow at 1280/390. Sitemap lastmod updated. No CSS/JS change.
+- IndexNow pending https://www.zawntechnologies.com/whatsapp-chatbot-development.html https://www.zawntechnologies.com/ai-chatbot-cost-calculator.html
