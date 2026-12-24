@@ -811,7 +811,15 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
       ["7", "", "2025-01-05", "5 Jan 2025", 40, 300],
       ["8 or 9", "", "2023-11-01", "2021 (8) and Nov 2023 (9)", 40, 120],
       ["10", "", "2026-12-09", "9 Dec 2026", 10, 80],
-      ["11", "", "2028-12-01", "early Dec 2028", 0, 0]] }
+      ["11", "", "2028-12-01", "early Dec 2028", 0, 0]] },
+    /* WordPress: only the latest major release is officially supported; 4.7+ get security backports as a courtesy (wordpress.org supported-versions); 4.1-4.6 dropped July 2025. Latest 7.2, 8 Dec 2026 (endoflife.date) */
+    wordpress: { name: "WordPress", t: "WordPress 7.2 on PHP 8.3 or 8.4", v: [
+      ["4.6 or older", "", "2025-07-01", "July 2025 (4.1 to 4.6) or earlier", 30, 120],
+      ["4.7 to 5.9", "", "2099-12-31", "", 24, 80, "c"],
+      ["6.0 to 6.8", "", "2099-12-31", "", 8, 30, "c"],
+      ["6.9", "", "2099-12-31", "", 6, 20, "c"],
+      ["7.0 or 7.1", "", "2099-12-31", "", 3, 10, "c"],
+      ["7.2 (latest)", "", "2099-12-31", "", 0, 0, "l"]] }
   };
   var tech = function () { var r = f.querySelector('input[name="eol-tech"]:checked'); return r ? r.value : "php"; };
   var usd = function (n) { var step = n >= 1000 ? 50 : 10; return "$" + (Math.round(n / step) * step).toLocaleString("en-US"); };
@@ -825,7 +833,9 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
   function calc() {
     var d = D[tech()], v = d.v[+$("eol-ver").value] || d.v[0];
     var sec = parse(v[2]), act = v[1] ? parse(v[1]) : null, left = Math.round((sec - today) / day), st, when;
-    if (left < 0) { st = "End of life"; when = "Security fixes ended: " + v[3] + ". New vulnerabilities in this version are no longer fixed."; }
+    if (v[6] === "c") { st = "Courtesy fixes only"; when = "Only the latest release (WordPress 7.2, 8 Dec 2026) is officially supported. Security fixes reach this branch only as a courtesy, with no guarantee and no end date announced in advance."; }
+    else if (v[6] === "l") { st = "Supported"; when = "This is the latest major release, the only one WordPress officially supports. Keep auto-updates for minor releases on and update to each new major release after a staging test."; }
+    else if (left < 0) { st = "End of life"; when = "Security fixes ended: " + v[3] + ". New vulnerabilities in this version are no longer fixed."; }
     else if (act && act >= today) { st = "Fully supported"; when = "Bug and security fixes until " + act.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + ", then security fixes only until " + v[3] + "."; }
     else if (left <= 365) { st = "Ends in " + (left < 62 ? left + " days" : Math.round(left / 30.4) + " months"); when = "Security fixes only, until " + v[3] + ". Plan the upgrade now."; }
     else { st = act ? "Security fixes only" : "Supported"; when = "Security fixes until " + v[3] + " (about " + Math.round(left / 365 * 10) / 10 + " years left)."; }
@@ -838,12 +848,12 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
       $("eol-target").textContent = d.t;
       $("eol-hours").textContent = lo + " to " + hi;
       $("eol-cost").textContent = "Upgrade cost: " + usd(lo * 50) + " to " + usd(hi * 50) + " at $50/hour. A code review first (8 to 16 hours) turns this into a fixed price.";
-      $("eol-note").textContent = left < 0 ? "This is past end of life: we would schedule it before any new feature work." : "Upgrading before the end date is cheaper than doing several versions at once later.";
+      $("eol-note").textContent = v[6] === "c" ? "Plugins and themes test against current WordPress and PHP, so an older branch also falls behind on plugin updates." : left < 0 ? "This is past end of life: we would schedule it before any new feature work." : "Upgrading before the end date is cheaper than doing several versions at once later.";
     } else {
       $("eol-target").textContent = "Stay, keep patched";
       $("eol-hours").textContent = "0 now";
       $("eol-cost").textContent = "No upgrade needed yet. Keep applying minor and security releases, which is part of normal maintenance.";
-      $("eol-note").textContent = "Put the end date in your calendar and plan the next upgrade about six months before it.";
+      $("eol-note").textContent = v[6] === "l" ? "Check the PHP version too: PHP 8.2 stops getting security fixes on 31 Dec 2026." : "Put the end date in your calendar and plan the next upgrade about six months before it.";
     }
     var summary = "End-of-life check: " + d.name + " " + v[0] + ": " + st + ". " + when +
       (v[4] ? "\nSuggested target: " + d.t + ". Estimated upgrade: " + lo + " to " + hi + " hours (" + usd(lo * 50) + " to " + usd(hi * 50) + ")." : "") +
