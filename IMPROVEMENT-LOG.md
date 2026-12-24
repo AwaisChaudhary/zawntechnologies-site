@@ -1010,3 +1010,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: strong hire demand and the site had no Instagram DM coverage. Demand evidence 24 Dec SERP 'hire developer Instagram DM automation Messenger chatbot official API custom' = Upwork /hire/instagram-api-developers + /hire/manychat-freelancers, Upwork job 'AI Chatbot Developer - Instagram DM Automation (ManyChat / Meta API + OpenAI)', Freelancer 'instagram reply bot' project + /hire/instagram-api, ~12 Fiverr Instagram DM / ManyChat / n8n chatbot gigs. Facts: developers.facebook.com Instagram private replies doc, Messenger Platform and IG Messaging API policy, Instagram API with Instagram Login messaging doc (Meta docs, cross-checked between the three pages); ManyChat help center (pricing model from 2 March 2026; no ManyChat prices quoted on the site because the pricing page could not be read).
 - Checks: JSON-LD parses (12 + 4 FAQ entries match visible FAQs), no page errors or overflow at 1280/390. No CSS/JS change.
 - IndexNow pending https://www.zawntechnologies.com/ai-chatbot-development.html https://www.zawntechnologies.com/blog-ai-chatbot-cost-2026.html
+
+## 2026-12-25 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (209 files / 147 indexable, sitemap 147 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang, internal links. (canonicals, sitemap and hreflang use .html consistently; zatca-e-invoicing-integration en/ar hreflang pair is reciprocal).
+- Fixed: nothing needed. No page changed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px /ai-receptionist: 0 page errors, no overflow.
+- IndexNow pending: none (no page changed).
