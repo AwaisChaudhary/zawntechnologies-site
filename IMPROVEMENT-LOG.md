@@ -983,3 +983,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
 - Checks: Playwright 390px index: 0 page errors, no overflow.
 - IndexNow pending: none (no page changed).
+
+## 2026-12-24 improvement run (bot/AI agent cluster, 0 new pages)
+- ai-agent-development.html: new H2 "Browser agent development: AI agents that work in websites with no API" (#browser-agents) with tools explained (Browser Use, Stagehand, Claude computer use), how we build them safely, hours/cost table at $50/h, honest limits, links to scraping, API integration, Chrome extension, automation and the AI agent calculator; +2 FAQs (HTML + FAQPage JSON-LD). Why: real hire demand (Upwork/arc.dev hire pages, Upwork/Freelancer/Guru jobs, Fiverr gigs on 24 Dec SERP) and the site had zero coverage. Title/meta unchanged (safety rule 4).
+- ai-agent-cost-calculator.html: "Browser agent" type (40-150 h), table row, +1 FAQ (HTML + JSON-LD). Tested: estimate changes when the type is picked.
+- sitemap lastmod 2026-12-24 for both. Checks: JSON-LD parses, no page errors or overflow at 1280/390.
+- IndexNow pending https://www.zawntechnologies.com/ai-agent-development.html https://www.zawntechnologies.com/ai-agent-cost-calculator.html
