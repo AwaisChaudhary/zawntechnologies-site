@@ -1070,3 +1070,15 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Why: cost calculators are a GSC priority; the app and website calculators got worked examples earlier today and this one had none. Searchers of "app maintenance cost" / "website maintenance cost per month" want concrete monthly figures.
 - Checks: JSON-LD parses, Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-25.
 - IndexNow pending https://www.zawntechnologies.com/app-maintenance-cost-calculator.html
+
+## 2026-12-26 AUDIT (daily technical SEO pass, 04:15 PKT)
+
+- Found (210 files / 147 indexable, sitemap 147 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in from indexable pages, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, JSON-LD parse, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang, internal links; plus html lang, viewport, og:title/description/image, missing local assets (css/js/img/pdf/ics) and og:image files. (canonicals, sitemap and hreflang use .html consistently; zatca-e-invoicing-integration en/ar hreflang pair is reciprocal).
+
+- Fixed: nothing needed. No page changed.
+
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+
+- Checks: Playwright 390px /app-maintenance-cost-calculator and /ai-trading-bot-with-claude (local HTTP): 0 page errors, no overflow.
+
+- IndexNow pending: none (no page changed).
