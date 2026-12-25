@@ -1017,3 +1017,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
 - Checks: Playwright 390px /ai-receptionist: 0 page errors, no overflow.
 - IndexNow pending: none (no page changed).
+
+## 2026-12-25 run 1 (improvement run, 0 new pages; 1 page per safety rule 2)
+- app-cost-calculator.html (cost calculator, last substantive change 30 Nov; was ~960 words, 4 FAQs): new H2 "Example app costs at $50 an hour" (#examples): 6 worked examples computed with the calculator's own hour ranges (simple web app $11,000-$19,500, first cross-platform MVP $19,500-$35,000, AI assistant app, offline field/farm app, marketplace, camera AI app) with hours and timelines, links to farm, tree estimating and computer vision pages; new H2 "Costs after launch" (#after-launch): Apple Developer Program $99/year, Google Play $25 one-time, hosting, paid APIs, maintenance with links to app maintenance calculator + app maintenance page; +3 FAQs (simple app cost, build time, yearly cost after launch) in HTML + FAQPage JSON-LD. Title/meta unchanged.
+- Why: "app development cost" searchers want concrete example prices and running costs, not just a tool; adds internal links from a calculator to 5 related service/tool pages.
+- Facts: store fees from developer.apple.com membership details + several 2026 publishing-cost guides (appradar, capgo, adalo); app-store commissions not quoted (terms changing). Example figures verified in Playwright (marketplace = $32,000 to $57,000, 640-1,140 h, 11-19 weeks).
+- Checks: JSON-LD parses (7 FAQs = 7 visible), Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-25.
+- IndexNow pending https://www.zawntechnologies.com/app-cost-calculator.html
