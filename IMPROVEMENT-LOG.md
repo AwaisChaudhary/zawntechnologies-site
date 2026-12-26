@@ -1139,3 +1139,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Facts: learn.microsoft.com smartscreen-reputation (EV no longer bypasses SmartScreen; reputation builds over weeks; Store apps not subject to download warnings) and code-signing-options (Artifact Signing ~$9.99/month, regions USA/Canada/EU/UK orgs, US/Canada individuals; OV $150-300/yr; EV $400+/yr; HSM since June 2023); DigiCert blog (460-day max from 1 Mar 2026); Electron code-signing docs (macOS notarisation, Apple Developer Program). Our hours are planning estimates.
 - Checks: JSON-LD parses on both pages (FAQ names = visible summaries), sitemap parses, Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-26 for both.
 - IndexNow pending https://www.zawntechnologies.com/desktop-app-development.html https://www.zawntechnologies.com/blog-desktop-app-vs-web-app.html
+
+## 2026-12-27 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (209 files / 147 indexable, sitemap 147 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in from indexable pages, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, JSON-LD parse, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang, html lang, viewport, missing local assets and og:image files (canonicals, sitemap and hreflang use .html consistently; zatca-e-invoicing-integration en/ar hreflang pair is reciprocal).
+- Fixed: nothing needed. No page changed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px /website-development (local HTTP): 0 page errors, no overflow.
+- IndexNow pending: none (no page changed).
