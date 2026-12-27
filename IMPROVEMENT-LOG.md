@@ -1205,3 +1205,11 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Checks: JSON-LD parses, FAQ names = visible summaries, internal links/anchors exist, sitemap parses, Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-27 for both.
 - IndexNow pending https://www.zawntechnologies.com/nextjs-react-development.html https://www.zawntechnologies.com/flutter-app-development.html
 - 2026-12-28 02:45 PKT (manual, Awais 'not doing enough on SEO'): product links from ZAWN to the 3 app domains on 6 relevant existing pages (ai-receptionist, ai-dental-receptionist -> getreceptionly.com; hoa-management-software -> duesdeskhq.com; campground-software -> rvparkpilot.com; voice-ai + web-saas 'Software we built and run' box). No new pages. IndexNow pending these 6.
+
+## 2026-12-28 AUDIT (daily technical SEO pass, 04:15 PKT)
+- Found (209 files / 147 indexable, sitemap 147 URLs): 0 new issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in from indexable pages, img alt/width/height, FAQPage JSON-LD vs visible text, BreadcrumbList, JSON-LD parse, robots.txt + sitemap.xml validity, noindex vs sitemap, canonical/og:url = clean URL, hreflang (zatca en/ar pair reciprocal, x-default to en), missing local assets.
+- Fixed: nothing needed. No page changed.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Weekly 10 heaviest HTML incl. inline (KB): /trading-bot-development 71, /work 69, /business-automation 62, /ai-agent-development 53, /crypto-trading-bot-development 52, /telegram-discord-bot-development 50, /tradingview-webhook-bot-development 48, /mt5-expert-advisor-development 47, /ninjatrader-strategy-development 46, /custom-business-software 46. None over 300 KB: no trim needed.
+- Checks: Playwright 390px /work and /telegram-discord-bot-development (local HTTP): 0 page errors, no overflow.
+- IndexNow pending: none (no page changed).
