@@ -1277,3 +1277,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Noted, not changed: blockchain page's Related work shows the Dunes.fun Solana token launchpad (tagged memecoin) next to the "no meme-coin launch tools" rule. Awais to decide whether that portfolio card stays on this page.
 - Checks: JSON-LD parses, FAQ names = visible summaries, in-page anchors exist, sitemap parses, Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-28 for both.
 - IndexNow pending https://www.zawntechnologies.com/blockchain-web3-development.html https://www.zawntechnologies.com/embedded-firmware-development.html
+
+## 2026-12-29 AUDIT (daily technical SEO pass, 09:11 PKT)
+- Found (209 files / 147 indexable, sitemap 147 URLs): 0 real issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in from indexable pages, img alt/width/height, FAQ JSON-LD vs visible FAQs, BreadcrumbList, robots.txt, sitemap.xml (parses; every URL indexable; every indexable page listed; loc = canonical), noindex on ranking pages, canonical = clean URL.
+- Fixed: nothing needed; no page edited.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT).
+- Checks: Playwright 390px / and /blockchain-web3-development (local HTTP): 0 page errors, no overflow.
+- IndexNow pending: none (no page changed).
