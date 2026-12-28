@@ -7,6 +7,9 @@ More runs this week does NOT mean more pages. Every run, whatever its brief says
 5. Never touch AdSense code, ads.txt, consent or verification tags; never add or move ad slots; keep About, Contact and Privacy pages working (AdSense reviewers check them).
 6. Every change must leave the page more useful to a reader: verified facts (2+ trusted sources), own words, no filler, no keyword stuffing, no AI-sounding padding.
 
+## WEEKLY FOCUS 2026-12-28 (Monday scorecard) - READ FIRST
+Week 21-27 Dec: 171 sessions (14-20 Dec: 194, holiday dip); Google organic sessions 13 -> 27. GSC 20-26 Dec: 18 clicks, 810-2,263 impressions/day, avg position 8.6-18.8. Last week's focus (rewrite titles/metas of the top-impression pages) was started (5 title/meta commits) and Google clicks doubled. ONE change this week: do the next 10 pages by impressions the same way, and for pages at position 8-15 add the missing answer the query asks (cost range, timeline, platform) high on the page. Blog stays at max 1 post/day.
+
 ## WEEKLY FOCUS 2026-12-21 (Monday scorecard) - READ FIRST
 Week 14-20 Dec: 194 sessions (7-13 Dec: 69). Google: 74 pages indexed (was 19), ~640-1,600 impressions a day but only a few clicks. ONE change this week: turn impressions into clicks. In Search Console, take the 10 pages with the most impressions and rewrite their title and meta description to match the query and promise a concrete answer (cost, timeline, platform). No new pages beyond what is already planned.
 
