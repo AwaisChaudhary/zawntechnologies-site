@@ -1,0 +1,32 @@
+# ZAWN Technologies on Netlify (static site, no server code)
+[build]
+  publish = "."
+  command = ""
+
+# keep internal working files private
+[[redirects]]
+  from = "/*.md"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/*.py"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/.deploy/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/send.php"
+  to = "/contact.html"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
