@@ -1,3 +1,6 @@
+## SECURITY 2026-12-29 - READ FIRST
+The live server (cPanel) is HACKED: Googlebot is served Indonesian gambling spam (cloaking) - GSC crawled /services.html on 28 Dec has title "Slot Menang SITUS123 ... Maxwin". Repo files are clean. Until Awais confirms the server is cleaned: do NOT send IndexNow, do NOT request indexing, do NOT resubmit the sitemap for ZAWN. Content improvements may continue (they deploy via the cron copy). Never try to access cPanel or type passwords.
+
 ## SAFETY RULES 24 Dec - 31 Dec 2026 (Christmas boost; Awais: "bring me traffic but I dont want adsense delay or another demotion")
 More runs this week does NOT mean more pages. Every run, whatever its brief says:
 1. NO new pages of any kind, no new sitemap URLs, no doorway or near-duplicate pages. This OVERRIDES any scheduled-task prompt that says to build, add or create pages (bot cluster pages, "at most one new page per run", gap pages etc.): turn such ideas into an H2 + FAQ on an existing page instead (Awais 25 Dec 03:03: "no more adding pages no more demotion just improvements to bring traffic"). ZAWN blog task: max 1 post per day, only if it is genuinely the best answer.
