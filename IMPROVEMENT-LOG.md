@@ -1338,3 +1338,10 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - 8 pages already improved today (mcp-server, microservices, ninjatrader, trade-copier, blog-app-development-cost-2026, sierra-chart, tradestation, ctrader; ios-app-development and custom-business-software got link-only edits); DEMAND.md cap is 8 pages per site per day. No page edited.
 - Checks only: JSON-LD parses on all 8 pages changed today; sitemap.xml parses.
 - IndexNow pending: none new (earlier 29 Dec URLs still held while the DEMAND.md security hold is active).
+
+## 2026-12-30 AUDIT (daily technical SEO pass, 04:14 PKT)
+- Found (209 files / 147 indexable, 62 noindex work-* + 404; sitemap 147 URLs): 0 real issues. Checked: seo_audit.py (https:// domain) plus duplicate titles/descriptions, title <=60 / description 120-160, 3+ internal links in from indexable pages, img alt/width/height, FAQ JSON-LD vs visible FAQs (both directions), BreadcrumbList, robots.txt, sitemap.xml (parses; no duplicates; every URL indexable; every indexable page listed; loc = canonical), noindex on ranking pages, canonical = clean .html URL, hreflang targets.
+- Fixed: nothing needed; no page edited.
+- Remaining / acceptable: /app/receptionist|campground|hoa demo + signup links are server app routes not in this repo. Still NEEDS AWAIS: real screenshots for portfolio projects + case-study galleries (see 7 Dec AUDIT); SECURITY hold in DEMAND.md (29 Dec: live server serving cloaked spam to Googlebot) still open - no IndexNow / indexing requests / sitemap resubmits until Awais confirms the server is cleaned.
+- Checks: Playwright 390px /mcp-server-development.html and /telegram-discord-bot-development.html (local HTTP): 0 page errors (only blocked third-party fonts/gtag requests), scrollWidth 390, no overflow.
+- IndexNow pending: none (no page changed; and IndexNow is on hold per DEMAND security note).
