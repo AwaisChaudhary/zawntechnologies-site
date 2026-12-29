@@ -1,0 +1,17 @@
+{
+  // ZAWN Technologies website on Cloudflare (replaces the Skyhost cPanel copy).
+  // Static pages are served from the repo; /send.php and /app/* go to the app server.
+  "name": "zawn-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  }
+  // Routes for www.zawntechnologies.com/* and zawntechnologies.com/* are added only after
+  // testing on workers.dev. They are routes, not a custom domain: @ and www stay proxied to the
+  // app server, so a pass-through fetch() for /send.php and /app/* reaches that server.
+}
