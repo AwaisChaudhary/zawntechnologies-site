@@ -1328,3 +1328,8 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Checks only: JSON-LD parses on all 8 pages changed today; sitemap.xml parses.
 - DEMAND.md security hold still active (live server serving cloaked gambling spam to Googlebot; repo clean): IndexNow NOT sent. Needs Awais to clean the server.
 - IndexNow pending: none new (earlier 29 Dec URLs still held).
+
+## 2026-12-29 run 6 (18:23 PKT, improvement run: DAILY CAP REACHED, 0 pages changed)
+- 8 pages already changed today (same list as run 5); DEMAND.md cap is 8 pages per site per day. No page edited.
+- Checks only: JSON-LD parses on all 8 pages changed today; sitemap.xml parses.
+- IndexNow pending: none new (earlier 29 Dec URLs still held while the DEMAND.md security hold is active).
