@@ -1322,3 +1322,9 @@ Main session: requests Google indexing for ~10 pages/day in Search Console (quot
 - Facts: AccessRights None/FullAccess behaviour, FullAccess start-up warning and SecurityException example from help.ctrader.com/ctrader-algo/guides/access-rights/ (read 29 Dec); CS0619 text from community job 1216. Other causes are standard cTrader API practice. Hours match the page's cost table and review FAQ. Title/description unchanged (in range).
 - Checks: JSON-LD parses, FAQ JSON-LD names = visible summaries in order, anchors exist, sitemap parses, Playwright 1280/390: no page errors, no overflow. No CSS/JS change. Sitemap lastmod 2026-12-29.
 - IndexNow pending https://www.zawntechnologies.com/ctrader-cbot-development.html (do NOT send while the DEMAND.md security hold is active)
+
+## 2026-12-29 run 5 (16:23 PKT, improvement run: DAILY CAP REACHED, 0 pages changed)
+- 8 pages already changed today (mcp-server, microservices, ninjatrader, trade-copier, blog-app-development-cost-2026, sierra-chart, tradestation, ctrader), which is the DEMAND.md cap of 8 pages per site per day. No page edited this run.
+- Checks only: JSON-LD parses on all 8 pages changed today; sitemap.xml parses.
+- DEMAND.md security hold still active (live server serving cloaked gambling spam to Googlebot; repo clean): IndexNow NOT sent. Needs Awais to clean the server.
+- IndexNow pending: none new (earlier 29 Dec URLs still held).
