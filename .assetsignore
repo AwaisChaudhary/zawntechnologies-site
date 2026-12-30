@@ -1,7 +1,11 @@
 .git
 .github
 .deploy
+.wrangler
 worker
 wrangler.jsonc
 .assetsignore
+.lastmod.json
 *.md
+*.py
+node_modules
