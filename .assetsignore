@@ -1,0 +1,7 @@
+.git
+.github
+.deploy
+worker
+wrangler.jsonc
+.assetsignore
+*.md
