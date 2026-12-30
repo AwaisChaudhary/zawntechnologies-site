@@ -12,6 +12,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // cPanel (2083) and webmail (2096) on the server's own ports: pass straight through.
+    if (url.port && url.port !== '443' && url.port !== '80') return fetch(request);
+
     if (url.hostname === 'zawntechnologies.com') {
       url.hostname = CANON;
       url.protocol = 'https:';
