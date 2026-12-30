@@ -27,7 +27,11 @@ export default {
       // The 3 apps run on the new server (Awais-Server-Only) since 31 Dec 2026.
       return fetch(request, { cf: { resolveOverride: APPS_HOST } });
     }
-    if (path === '/send.php') return toOrigin(request);
+    if (path === '/send.php') {
+      // Contact form: handled by app/contact/send.php on the new apps server since 31 Dec 2026.
+      const to = new URL('/app/contact/send.php', `https://${CANON}`);
+      return fetch(new Request(to, request), { cf: { resolveOverride: APPS_HOST } });
+    }
 
     if (path === '/' || path === '/index.html') {
       if (path === '/index.html') return Response.redirect(`https://${CANON}/`, 301);
