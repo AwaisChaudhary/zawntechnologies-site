@@ -10,8 +10,11 @@
     "html_handling": "none",
     "not_found_handling": "404-page",
     "run_worker_first": true
-  }
-  // Routes for www.zawntechnologies.com/* and zawntechnologies.com/* are added only after
-  // testing on workers.dev. They are routes, not a custom domain: @ and www stay proxied to the
-  // app server, so a pass-through fetch() for /send.php and /app/* reaches that server.
+  },
+  // Routes, not a custom domain: @ and www stay proxied to the old server, so a pass-through fetch()
+  // for /send.php reaches it. /app/* has its own, more specific route (edge/app-proxy.js in zawn-products).
+  "routes": [
+    { "pattern": "www.zawntechnologies.com/*", "zone_name": "zawntechnologies.com" },
+    { "pattern": "zawntechnologies.com/*", "zone_name": "zawntechnologies.com" }
+  ]
 }
