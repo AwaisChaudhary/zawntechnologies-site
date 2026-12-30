@@ -7,6 +7,7 @@
 // The Worker runs on routes; @ and www DNS records point at the app server, so a plain
 // fetch(request) for those paths goes straight to that server.
 const CANON = 'www.zawntechnologies.com';
+const APPS_HOST = 'apps.zawntechnologies.com'; // proxied A record -> new apps server
 
 export default {
   async fetch(request, env) {
@@ -22,9 +23,11 @@ export default {
     }
 
     const path = url.pathname;
-    if (path === '/send.php' || path.startsWith('/app/') || path === '/app') {
-      return toOrigin(request);
+    if (path.startsWith('/app/') || path === '/app') {
+      // The 3 apps run on the new server (Awais-Server-Only) since 31 Dec 2026.
+      return fetch(request, { cf: { resolveOverride: APPS_HOST } });
     }
+    if (path === '/send.php') return toOrigin(request);
 
     if (path === '/' || path === '/index.html') {
       if (path === '/index.html') return Response.redirect(`https://${CANON}/`, 301);
