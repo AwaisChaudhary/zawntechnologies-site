@@ -83,6 +83,7 @@
 <li><strong>Position drift.</strong> If a fill is partial or an order is rejected, the bot reads the actual position from the broker instead of trusting its own memory.</li>
 <li><strong>Tester versus live.</strong> Fees, spread, slippage and minimum order sizes are added so you can see how far live results may differ from the Strategy Tester.</li>
 </ul>
+<p>If your alerts reach MetaTrader 5 but the orders are rejected (invalid stops, filling type or volume), see <a href="mt5-expert-advisor-development.html#fix">common MT5 EA errors and what we change</a>.</p>
 
 <h2>Features we include as standard</h2>
 <ul><li>A per-bot secret token in the alert, never your exchange or broker keys</li><li>API keys on the server with trading-only permissions and withdrawals turned off</li><li>Maximum position size, maximum orders per day and a daily loss cap that stop the bot</li><li>Paper or demo trading first, then a small live size</li><li>A kill switch in Telegram or the dashboard that cancels open orders and pauses trading</li><li>Logs of every alert received and every order sent, kept for review</li></ul>
