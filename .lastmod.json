@@ -24,16 +24,16 @@
 "2026-12-09"
 ],
 "ai-dental-receptionist.html": [
-"0ffced293b22641d",
-"2026-12-08"
+"a13c10b00808412f",
+"2027-01-01"
 ],
 "ai-llm-integration.html": [
 "7f713605c56008c0",
 "2026-12-09"
 ],
 "ai-receptionist.html": [
-"fba38c40e13a00a0",
-"2026-12-09"
+"4a6cc179c8a476c1",
+"2027-01-01"
 ],
 "ai-trading-bot-with-claude.html": [
 "0673738a9311cb0a",
@@ -236,8 +236,8 @@
 "2026-12-07"
 ],
 "campground-software.html": [
-"b41dd81b20f7e3d1",
-"2026-11-29"
+"8831977fad6d2858",
+"2027-01-01"
 ],
 "chrome-extension-development.html": [
 "38c88b2b2ad56dc0",
@@ -304,12 +304,12 @@
 "2026-12-07"
 ],
 "hoa-management-software.html": [
-"bcdff41ea032c2c4",
-"2026-11-29"
+"e9d0401d93a226f7",
+"2027-01-01"
 ],
 "index.html": [
-"345df43df1435b47",
-"2026-12-06"
+"2f5ace8ec1549b42",
+"2027-01-01"
 ],
 "ios-app-development.html": [
 "7cb1e40321df03eb",
@@ -358,6 +358,10 @@
 "nodejs-development.html": [
 "10ef21468dd1d63b",
 "2026-12-10"
+],
+"partners.html": [
+"54cf098be19236f0",
+"2027-01-01"
 ],
 "php-laravel-development.html": [
 "06a106253b0f4fb8",
