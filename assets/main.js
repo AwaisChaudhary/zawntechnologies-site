@@ -853,7 +853,7 @@ window.ZAWN_FX = { USD: [1, "$", 500, "en-US"], GBP: [0.75, "\u00a3", 500, "en-G
       $("eol-target").textContent = "Stay, keep patched";
       $("eol-hours").textContent = "0 now";
       $("eol-cost").textContent = "No upgrade needed yet. Keep applying minor and security releases, which is part of normal maintenance.";
-      $("eol-note").textContent = v[6] === "l" ? "Check the PHP version too: PHP 8.2 stops getting security fixes on 31 Dec 2026." : "Put the end date in your calendar and plan the next upgrade about six months before it.";
+      $("eol-note").textContent = v[6] === "l" ? "Check the PHP version too: PHP 8.2 and older no longer get security fixes (8.2 ended on 31 Dec 2026)." : "Put the end date in your calendar and plan the next upgrade about six months before it.";
     }
     var summary = "End-of-life check: " + d.name + " " + v[0] + ": " + st + ". " + when +
       (v[4] ? "\nSuggested target: " + d.t + ". Estimated upgrade: " + lo + " to " + hi + " hours (" + usd(lo * 50) + " to " + usd(hi * 50) + ")." : "") +
