@@ -1,5 +1,6 @@
 ## SECURITY 2026-12-29 - READ FIRST
 The live server (cPanel) is HACKED: Googlebot is served Indonesian gambling spam (cloaking) - GSC crawled /services.html on 28 Dec has title "Slot Menang SITUS123 ... Maxwin". Repo files are clean. Until Awais confirms the server is cleaned: do NOT send IndexNow, do NOT request indexing, do NOT resubmit the sitemap for ZAWN. Content improvements may continue (they deploy via the cron copy). Never try to access cPanel or type passwords.
+- 2 Jan 2027 update (scheduled SEO brief): the site moved off the hacked Skyhost server to Awais's clean server and live pages match GitHub main, so IndexNow pings resumed on 2 Jan. Keep checking site:zawntechnologies.com for gambling titles (see HACK CLEANUP PENDING in IMPROVEMENT-LOG.md).
 
 ## SAFETY RULES 24 Dec - 31 Dec 2026 (Christmas boost; Awais: "bring me traffic but I dont want adsense delay or another demotion")
 More runs this week does NOT mean more pages. Every run, whatever its brief says:
